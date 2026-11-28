@@ -1,16 +1,52 @@
 {
-  "generated_utc": "2026-11-28T19:06Z",
+  "generated_utc": "2026-11-28T20:06Z",
   "version": 4.0,
   "list": "brak",
   "groups_checked": ["(from:DowOperSZ OR from:RCB_RP OR from:MON_GOV_PL OR from:Straz_Graniczna)", "(from:PolskaPolicja OR from:PAPinformacje OR from:rmf24pl OR from:tvn24)"],
   "handles_checked": ["DowOperSZ", "RCB_RP", "MON_GOV_PL", "Straz_Graniczna", "PolskaPolicja", "PAPinformacje", "rmf24pl", "tvn24"],
   "handles_not_checked": [],
   "searches": {
-    "(from:DowOperSZ OR from:RCB_RP OR from:MON_GOV_PL OR from:Straz_Graniczna) within_time:75m -filter:replies": 0,
-    "(from:PolskaPolicja OR from:PAPinformacje OR from:rmf24pl OR from:tvn24) within_time:75m -filter:replies": 8
+    "(from:DowOperSZ OR from:RCB_RP OR from:MON_GOV_PL OR from:Straz_Graniczna) within_time:75m -filter:replies": 2,
+    "(from:PolskaPolicja OR from:PAPinformacje OR from:rmf24pl OR from:tvn24) within_time:75m -filter:replies": 7
   },
   "error": "brak listy",
   "items": [
+    {
+      "post_id": "2126768714255106496",
+      "handle": "RCB_RP",
+      "posted_utc": "2026-11-28T20:02Z",
+      "text": "‼️Uwaga! Alert RCB‼️ „UWAGA! Zakończył się atak powietrzny na Ukrainę. Brak zagrożenia na terenie Polski.” Alert RCB został wysłany do odbiorców na terenie części województwa lubelskiego - powiaty: włodawski, łęczyński, świdnicki, Chełm, chełmski, krasnostawski, hrubieszowski, Zamość, zamojski, tomaszowski, biłgorajski.",
+      "category": "bezpieczeństwo",
+      "urgency_hint": "ważne",
+      "confidence": "wysoka",
+      "location": "województwo lubelskie, Polska",
+      "cluster": "rcb-alert-lubelskie-atak-ua",
+      "media": "zdjęcie"
+    },
+    {
+      "post_id": "2126768003698262132",
+      "handle": "tvn24",
+      "posted_utc": "2026-11-28T19:59Z",
+      "text": "#PILNE | Część mieszkańców województwa lubelskiego otrzymała w sobotę wieczorem ostrzeżenie o rosyjskim ataku powietrznym na Ukrainie.",
+      "category": "bezpieczeństwo",
+      "urgency_hint": "ważne",
+      "confidence": "średnia",
+      "location": "województwo lubelskie, Polska",
+      "cluster": "rcb-alert-lubelskie-atak-ua"
+    },
+    {
+      "post_id": "2126765256034627736",
+      "handle": "RCB_RP",
+      "posted_utc": "2026-11-28T19:48Z",
+      "text": "‼️Uwaga! Alert RCB‼️ „UWAGA! Rosyjski atak powietrzny na Ukrainie. Sytuacja jest monitorowana. Podniesiono gotowość Systemu Obrony Powietrznej RP. Oczekuj dalszych komunikatów.” Alert RCB został wysłany do odbiorców na terenie części województwa lubelskiego - powiaty: włodawski, łęczyński, świdnicki, Chełm, chełmski, krasnostawski, hrubieszowski, Zamość, zamojski, tomaszowski, biłgorajski.",
+      "category": "bezpieczeństwo",
+      "urgency_hint": "pilne",
+      "confidence": "wysoka",
+      "location": "województwo lubelskie, Polska",
+      "indicator": "PL_RCB_ALERT_AIR",
+      "cluster": "rcb-alert-lubelskie-atak-ua",
+      "media": "zdjęcie"
+    },
     {
       "post_id": "2126751316521394347",
       "handle": "rmf24pl",
@@ -21,17 +57,6 @@
       "confidence": "średnia",
       "location": "Siedlce, Polska",
       "cluster": "zatrzymanie-mezczyzna-bron-siedlce"
-    },
-    {
-      "post_id": "2126739183997944276",
-      "handle": "tvn24",
-      "posted_utc": "2026-11-28T18:05Z",
-      "text": "Drugi raz w ciągu tygodnia rafineria w Nowoszachtyńsku była celem ukraińskiego ataku dronowego. https://tvn24.pl/swiat/ukraina-zaatakowala-kolejny-raz-te-sama-rafinerie-w-rosji-st9362884",
-      "category": "wojna",
-      "urgency_hint": "ważne",
-      "confidence": "średnia",
-      "location": "Rosja",
-      "cluster": "atak-dronowy-rafineria-nowoszachtynsk"
     }
   ]
 }
