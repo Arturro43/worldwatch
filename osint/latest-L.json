@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-11-29T05:07Z",
+  "generated_utc": "2026-11-29T07:10Z",
   "version": 4.0,
-  "instance": "A",
+  "instance": "B",
   "list": "brak",
   "groups_checked": ["(from:DowOperSZ OR from:RCB_RP OR from:PAPinformacje)"],
   "handles_checked": ["DowOperSZ", "RCB_RP", "PAPinformacje"],
@@ -9,8 +9,16 @@
   "searches": {
     "from:DowOperSZ within_time:45m -filter:replies": 0,
     "from:RCB_RP within_time:45m -filter:replies": 0,
-    "from:PAPinformacje within_time:45m -filter:replies": 0
+    "from:PAPinformacje within_time:45m -filter:replies": 1
   },
   "error": "brak pliku instrukcji GROK-INSTRUKCJA.md, wykonano fallback",
-  "items": []
+  "items": [
+    {
+      "id": "2126929710827376776",
+      "author": "PAPinformacje",
+      "timestamp": "2026-11-29T06:42:14Z",
+      "content": "Dzi\u015b drugi konkurs Pucharu \u015awiata w skokach narciarskich #PAPinformacje https://www.pap.pl/aktualnosci/dzis-drugi-konkurs-pucharu-swiata-w-skokach-narciarskich",
+      "url": "https://x.com/PAPinformacje/status/2126929710827376776"
+    }
+  ]
 }
