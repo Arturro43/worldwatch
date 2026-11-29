@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-11-29T16:13Z",
+  "generated_utc": "2026-11-29T17:08Z",
   "version": 4.0,
-  "instance": "B",
+  "instance": "A",
   "list": "brak",
   "groups_checked": ["(from:DowOperSZ OR from:RCB_RP OR from:PAPinformacje)"],
   "handles_checked": ["DowOperSZ", "RCB_RP", "PAPinformacje"],
@@ -9,8 +9,20 @@
   "searches": {
     "from:DowOperSZ within_time:45m -filter:replies": 0,
     "from:RCB_RP within_time:45m -filter:replies": 0,
-    "from:PAPinformacje within_time:45m -filter:replies": 0
+    "from:PAPinformacje within_time:45m -filter:replies": 1
   },
   "error": "brak pliku instrukcji GROK-INSTRUKCJA.md, wykonano fallback",
-  "items": []
+  "items": [
+    {
+      "post_id": "2127082764734501263",
+      "handle": "PAPinformacje",
+      "posted_utc": "2026-11-29T16:50Z",
+      "text": "Papież Leon XIV oficjalnie zainaugurował Adwent, ciepło przywitał Polaków [WIDEO] #PAPinformacje https://www.pap.pl/aktualnosci/papiez-leon-xiv-oficjalnie-zainaugurowal-adwent-cieplo-przywital-polakow",
+      "category": "religia",
+      "urgency_hint": "dziennik",
+      "confidence": "wysoka",
+      "location": "Watykan",
+      "media": "wideo"
+    }
+  ]
 }
