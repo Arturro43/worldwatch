@@ -1,0 +1,16 @@
+{
+  "generated_utc": "2026-11-29T03:06Z",
+  "version": 4.0,
+  "instance": "B",
+  "list": "brak",
+  "groups_checked": ["(from:DowOperSZ OR from:RCB_RP OR from:PAPinformacje)"],
+  "handles_checked": ["DowOperSZ", "RCB_RP", "PAPinformacje"],
+  "handles_not_checked": [],
+  "searches": {
+    "from:DowOperSZ within_time:45m -filter:replies": 0,
+    "from:RCB_RP within_time:45m -filter:replies": 0,
+    "from:PAPinformacje within_time:45m -filter:replies": 0
+  },
+  "error": "brak pliku instrukcji GROK-INSTRUKCJA.md, wykonano fallback",
+  "items": []
+}
