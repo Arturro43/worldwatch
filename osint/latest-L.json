@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-11-29T12:10Z",
+  "generated_utc": "2026-11-29T13:11Z",
   "version": 4.0,
   "instance": "A",
   "list": "brak",
@@ -9,16 +9,8 @@
   "searches": {
     "from:DowOperSZ within_time:45m -filter:replies": 0,
     "from:RCB_RP within_time:45m -filter:replies": 0,
-    "from:PAPinformacje within_time:45m -filter:replies": 1
+    "from:PAPinformacje within_time:45m -filter:replies": 0
   },
   "error": "brak pliku instrukcji GROK-INSTRUKCJA.md, wykonano fallback",
-  "items": [
-    {
-      "id": "2127003863018574151",
-      "author": "@PAPinformacje",
-      "timestamp": "2026-11-29T11:36:53Z",
-      "content": "Marina Abramović kończy 80 lat. „Nie nazywajcie mnie babcią performance’u, tylko wojowniczką” #PAPinformacje https://www.pap.pl/aktualnosci/marina-abramovic-konczy-80-lat-nie-nazywajcie-mnie-babcia-performanceu-tylko",
-      "engagement": {"likes": 2, "reposts": 0, "replies": 0, "views": 996}
-    }
-  ]
+  "items": []
 }
