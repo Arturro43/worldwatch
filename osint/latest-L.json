@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-11-29T21:05Z",
+  "generated_utc": "2026-11-29T22:07Z",
   "version": 4.0,
   "instance": "A",
   "list": "brak",
@@ -9,20 +9,8 @@
   "searches": {
     "from:DowOperSZ within_time:45m -filter:replies": 0,
     "from:RCB_RP within_time:45m -filter:replies": 0,
-    "from:PAPinformacje within_time:45m -filter:replies": 1
+    "from:PAPinformacje within_time:45m -filter:replies": 0
   },
   "error": "brak pliku instrukcji GROK-INSTRUKCJA.md, wykonano fallback",
-  "items": [
-    {
-      "post_id": "2127144745281507385",
-      "handle": "PAPinformacje",
-      "posted_utc": "2026-11-29T20:56Z",
-      "text": "Przydacz: Prezydent Trump potwierdził w niedzielnej rozmowie z prezydentem Nawrockim zobowiązania wynikające z art. 5 NATO, zapewniając, że Polska jest i będzie bezpieczna. (PAP) #PAPinformacje",
-      "category": "polityka",
-      "urgency_hint": "dziennik",
-      "confidence": "wysoka",
-      "location": "Polska",
-      "media": "wideo"
-    }
-  ]
+  "items": []
 }
