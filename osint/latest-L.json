@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-11-29T17:08Z",
+  "generated_utc": "2026-11-29T17:11Z",
   "version": 4.0,
-  "instance": "A",
+  "instance": "B",
   "list": "brak",
   "groups_checked": ["(from:DowOperSZ OR from:RCB_RP OR from:PAPinformacje)"],
   "handles_checked": ["DowOperSZ", "RCB_RP", "PAPinformacje"],
@@ -17,7 +17,7 @@
       "post_id": "2127082764734501263",
       "handle": "PAPinformacje",
       "posted_utc": "2026-11-29T16:50Z",
-      "text": "Papież Leon XIV oficjalnie zainaugurował Adwent, ciepło przywitał Polaków [WIDEO] #PAPinformacje https://www.pap.pl/aktualnosci/papiez-leon-xiv-oficjalnie-zainaugurowal-adwent-cieplo-przywital-polakow",
+      "text": "Papie\u017c Leon XIV oficjalnie zainaugurowa\u0142 Adwent, ciep\u0142o przywita\u0142 Polak\u00f3w [WIDEO] #PAPinformacje https://www.pap.pl/aktualnosci/papiez-leon-xiv-oficjalnie-zainaugurowal-adwent-cieplo-przywital-polakow",
       "category": "religia",
       "urgency_hint": "dziennik",
       "confidence": "wysoka",
