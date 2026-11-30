@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-11-30T13:17Z",
+  "generated_utc": "2026-11-30T14:17Z",
   "version": 4.0,
   "instance": "B",
   "list": "brak",
@@ -16,43 +16,8 @@
     "from:DowOperSZ within_time:45m": 0,
     "from:RCB_RP within_time:45m": 0,
     "from:PAPinformacje within_time:45m": 0,
-    "from:PAPinformacje within_time:1h": 2
+    "from:PAPinformacje within_time:2h": 3
   },
-  "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404), wykonano fallback 45min; posty PAP w oknie ~55min",
-  "items": [
-    {
-      "id": "2127377803083657473",
-      "author": "Polska Agencja Prasowa/Polish Press Agency (PAP)",
-      "handle": "PAPinformacje",
-      "timestamp": "Mon, 30 Nov 2026 12:22:47 GMT",
-      "content": "Pozna\u0144skie WZM z umow\u0105 na serwisowanie i remonty Abrams\u00f3w dla wojska [ZDJ\u0118CIA]\n#PAPinformacje \nhttps://www.pap.pl/aktualnosci/w-poznaniu-powstaje-centrum-serwisowe-dla-czolgow-abrams-polska-zamowila-ponad-350",
-      "engagement": {
-        "likes": 3,
-        "reposts": 1,
-        "quotes": 0,
-        "replies": 1,
-        "bookmarks": 0,
-        "views": 1237
-      },
-      "media": false,
-      "url": "https://x.com/PAPinformacje/status/2127377803083657473"
-    },
-    {
-      "id": "2127377674578305042",
-      "author": "Polska Agencja Prasowa/Polish Press Agency (PAP)",
-      "handle": "PAPinformacje",
-      "timestamp": "Mon, 30 Nov 2026 12:22:17 GMT",
-      "content": "Po pora\u017cce w wyborach Sanchez zrezygnowa\u0142 z funkcji lidera partii\n#PAPinformacje \nhttps://www.pap.pl/aktualnosci/hiszpania-po-porazce-w-wyborach-sanchez-podal-sie-do-dymisji-jako-lider-psoe",
-      "engagement": {
-        "likes": 9,
-        "reposts": 1,
-        "quotes": 0,
-        "replies": 0,
-        "bookmarks": 0,
-        "views": 1030
-      },
-      "media": false,
-      "url": "https://x.com/PAPinformacje/status/2127377674578305042"
-    }
-  ]
+  "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404, uzyto Arturro43/worldwatch), wykonano fallback 45min; brak postow w oknie 45min",
+  "items": []
 }
