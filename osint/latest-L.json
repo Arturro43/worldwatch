@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-11-30T02:07Z",
+  "generated_utc": "2026-11-30T04:06Z",
   "version": 4.0,
   "instance": "B",
   "list": "brak",
@@ -7,10 +7,28 @@
   "handles_checked": ["DowOperSZ", "RCB_RP", "PAPinformacje"],
   "handles_not_checked": [],
   "searches": {
-    "from:DowOperSZ within_time:45m -filter:replies": 0,
+    "from:DowOperSZ within_time:45m -filter:replies": 1,
     "from:RCB_RP within_time:45m -filter:replies": 0,
     "from:PAPinformacje within_time:45m -filter:replies": 0
   },
   "error": "brak pliku instrukcji GROK-INSTRUKCJA.md, wykonano fallback",
-  "items": []
+  "items": [
+    {
+      "id": "2127250079148802144",
+      "author": "Dowództwo Operacyjne RSZ",
+      "handle": "DowOperSZ",
+      "timestamp": "Mon, 30 Nov 2026 03:55:15 GMT",
+      "content": "❗️ Uwaga. W związku z uderzeniami Federacji Rosyjskiej na cele na terytorium Ukrainy, prowadzonym z wykorzystaniem środków napadu powietrznego, uruchomiono poprzez Centrum Operacji Powietrznych – Dowództwo Komponentu Powietrznego niezbędne siły i środki Systemu Obrony Powietrznej RP.\n\nDziałania mają charakter prewencyjny i są ukierunkowane na zabezpieczenie i ochronę polskiej przestrzeni powietrznej, zwłaszcza w rejonach przyległych do zagrożonych obszarów.\n\nDowództwo Operacyjne RSZ na bieżąco monitoruje rozwój sytuacji, a podległe siły i środki pozostają w gotowości do natychmiastowej reakcji.\n\n#PołączeniDlaBezpieczeństwa 🤝 #JointForSecurity",
+      "engagement": {
+        "likes": 21,
+        "reposts": 1,
+        "quotes": 1,
+        "replies": 10,
+        "bookmarks": 1,
+        "views": 2446
+      },
+      "media": true,
+      "url": "https://x.com/DowOperSZ/status/2127250079148802144"
+    }
+  ]
 }
