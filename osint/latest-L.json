@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-11-30T07:09Z",
+  "generated_utc": "2026-11-30T08:11Z",
   "version": 4.0,
   "instance": "B",
   "list": "brak",
@@ -7,21 +7,41 @@
   "handles_checked": ["DowOperSZ", "RCB_RP", "PAPinformacje"],
   "handles_not_checked": [],
   "searches": {
-    "from:DowOperSZ within_time:45m -filter:replies": 0,
-    "from:RCB_RP within_time:45m -filter:replies": 0,
-    "from:PAPinformacje within_time:45m -filter:replies": 1
+    "from:DowOperSZ since_time:1796023597": 0,
+    "from:RCB_RP since_time:1796023597": 0,
+    "from:PAPinformacje since_time:1796023597": 3
   },
   "error": "brak pliku instrukcji GROK-INSTRUKCJA.md, wykonano fallback",
   "items": [
     {
-      "id": "2127296579711459584",
+      "id": "2127313737262461138",
       "author": "Polska Agencja Prasowa/Polish Press Agency (PAP)",
       "handle": "PAPinformacje",
-      "timestamp": "Mon, 30 Nov 2026 07:00:02 GMT",
-      "content": "Niemal 400 zg\u0142osze\u0144, 20 nominowanych i jeden fina\u0142owy werdykt.\n\nPodczas gali 8. edycji Nagrody PAP im. Ryszarda Kapu\u015bci\u0144skiego poznamy laureat\u00f3w w kategoriach: tekst, audio, foto i wideo.\n\nPo raz drugi z rz\u0119du og\u0142oszony zostanie tak\u017ce laureat Nagrody Specjalnej za \u201eObja\u015bnianie \u015awiata\u201d. Wyj\u0105tkowo w tym roku podczas gali wr\u0119czona zostanie r\u00f3wnie\u017c Nagroda im. Beaty Pawlak.\n\nTransmisja od godz. 19.00 na https://t.co/P9gTi9cY42\n\nWyniki b\u0119dziemy publikowa\u0107 na bie\u017c\u0105co r\u00f3wnie\u017c w serwisach PAP, platformach spo\u0142eczno\u015bciowych i na stronie konkursu:",
-      "engagement": {"likes": 0, "reposts": 0, "quotes": 0, "replies": 0, "bookmarks": 0, "views": 464},
-      "media": true,
-      "url": "https://x.com/PAPinformacje/status/2127296579711459584"
+      "timestamp": "Mon, 30 Nov 2026 08:08:13 GMT",
+      "content": "Radiolog: w Polsce brakuje infrastruktury do ma\u0142oinwazyjnego leczenia pacjent\u00f3w\n#PAPinformacje \nhttps://www.pap.pl/aktualnosci/radiolog-w-polsce-brakuje-infrastruktury-do-maloinwazyjnego-leczenia-pacjentow",
+      "engagement": {"likes": 0, "reposts": 0, "quotes": 0, "replies": 0, "bookmarks": 0, "views": 361},
+      "media": false,
+      "url": "https://x.com/PAPinformacje/status/2127313737262461138"
+    },
+    {
+      "id": "2127306937012253036",
+      "author": "Polska Agencja Prasowa/Polish Press Agency (PAP)",
+      "handle": "PAPinformacje",
+      "timestamp": "Mon, 30 Nov 2026 07:41:11 GMT",
+      "content": "Ceny benzyny na stacjach ni\u017csze, diesel w g\u00f3r\u0119\n#PAPinformacje \nhttps://www.pap.pl/aktualnosci/ceny-benzyny-na-stacjach-nizsze-diesel-w-gore",
+      "engagement": {"likes": 1, "reposts": 0, "quotes": 0, "replies": 0, "bookmarks": 0, "views": 944},
+      "media": false,
+      "url": "https://x.com/PAPinformacje/status/2127306937012253036"
+    },
+    {
+      "id": "2127306830212984920",
+      "author": "Polska Agencja Prasowa/Polish Press Agency (PAP)",
+      "handle": "PAPinformacje",
+      "timestamp": "Mon, 30 Nov 2026 07:40:46 GMT",
+      "content": "Wybory w Hiszpanii. Druga najwy\u017csza frekwencja od czasu \u015bmierci gen. Franco\n#PAPinformacje \nhttps://www.pap.pl/aktualnosci/hiszpania-druga-najwyzsza-frekwencja-w-wyborach-od-czasu-smierci-gen-franco",
+      "engagement": {"likes": 5, "reposts": 1, "quotes": 0, "replies": 1, "bookmarks": 0, "views": 968},
+      "media": false,
+      "url": "https://x.com/PAPinformacje/status/2127306830212984920"
     }
   ]
 }
