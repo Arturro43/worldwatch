@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-11-30T22:10Z",
+  "generated_utc": "2026-11-30T23:08Z",
   "version": 4.0,
   "list": "brak",
   "groups_checked": ["(from:DowOperSZ OR from:RCB_RP OR from:MON_GOV_PL OR from:Straz_Graniczna)", "(from:PolskaPolicja OR from:PAPinformacje)", "(from:rmf24pl OR from:tvn24)"],
@@ -7,30 +7,9 @@
   "handles_not_checked": [],
   "searches": {
     "(from:DowOperSZ OR from:RCB_RP OR from:MON_GOV_PL OR from:Straz_Graniczna) within_time:75m -filter:replies": 0,
-    "(from:PolskaPolicja OR from:PAPinformacje) within_time:75m -filter:replies": 2,
-    "(from:rmf24pl OR from:tvn24) within_time:75m -filter:replies": 2,
-    "from:DowOperSZ within_time:75m -filter:replies": 0,
-    "from:RCB_RP within_time:75m -filter:replies": 0,
-    "from:MON_GOV_PL within_time:75m -filter:replies": 0,
-    "from:Straz_Graniczna within_time:75m -filter:replies": 0,
-    "from:PolskaPolicja within_time:75m -filter:replies": 0,
-    "from:PAPinformacje within_time:75m -filter:replies": 2,
-    "from:rmf24pl within_time:75m -filter:replies": 2,
-    "from:tvn24 within_time:75m -filter:replies": 1
+    "(from:PolskaPolicja OR from:PAPinformacje) within_time:75m -filter:replies": 1,
+    "(from:rmf24pl OR from:tvn24) within_time:75m -filter:replies": 1
   },
   "error": "brak listy",
-  "items": [
-    {
-      "post_id": "2127509192474825178",
-      "handle": "rmf24pl",
-      "posted_utc": "2026-11-30T21:04Z",
-      "text": "Przejścia graniczne z Rosją zamknęły się w poniedziałek o godz. 18.00 (czasu polskiego). Od 1 grudnia, kiedy wchodzi w życie decyzja estońskiego rządu, nie zostaną otwarte przez co najmniej sześć miesięcy. To odpowiedź rządu Estonii na niedawną próbę podpalenia estońskiej firmy zbrojeniowej Threod Systems, produkującej drony, którą Tallin przypisał rosyjskiemu wywiadowi wojskowemu GRU.",
-      "category": "bezpieczeństwo",
-      "urgency_hint": "ważne",
-      "confidence": "średnia",
-      "location": "Estonia",
-      "media": "wideo",
-      "cluster": "zamkniecie-granicy-estonia-rosja"
-    }
-  ]
+  "items": []
 }
