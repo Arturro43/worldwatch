@@ -1,47 +1,40 @@
 {
-  "generated_utc": "2026-11-30T08:11Z",
+  "generated_utc": "2026-11-30T09:06Z",
   "version": 4.0,
-  "instance": "B",
+  "instance": "A",
   "list": "brak",
-  "groups_checked": ["(from:DowOperSZ OR from:RCB_RP OR from:PAPinformacje)"],
-  "handles_checked": ["DowOperSZ", "RCB_RP", "PAPinformacje"],
+  "groups_checked": [
+    "(from:DowOperSZ OR from:RCB_RP OR from:PAPinformacje)"
+  ],
+  "handles_checked": [
+    "DowOperSZ",
+    "RCB_RP",
+    "PAPinformacje"
+  ],
   "handles_not_checked": [],
   "searches": {
-    "from:DowOperSZ since_time:1796023597": 0,
-    "from:RCB_RP since_time:1796023597": 0,
-    "from:PAPinformacje since_time:1796023597": 3
+    "from:DowOperSZ within_time:45m": 0,
+    "from:RCB_RP within_time:45m": 0,
+    "from:PAPinformacje within_time:45m": 1
   },
-  "error": "brak pliku instrukcji GROK-INSTRUKCJA.md, wykonano fallback",
+  "error": "brak pliku instrukcji GROK-INSTRUKCJA.md, wykonano fallback 45min",
   "items": [
     {
-      "id": "2127313737262461138",
+      "id": "2127324337564741785",
       "author": "Polska Agencja Prasowa/Polish Press Agency (PAP)",
       "handle": "PAPinformacje",
-      "timestamp": "Mon, 30 Nov 2026 08:08:13 GMT",
-      "content": "Radiolog: w Polsce brakuje infrastruktury do ma\u0142oinwazyjnego leczenia pacjent\u00f3w\n#PAPinformacje \nhttps://www.pap.pl/aktualnosci/radiolog-w-polsce-brakuje-infrastruktury-do-maloinwazyjnego-leczenia-pacjentow",
-      "engagement": {"likes": 0, "reposts": 0, "quotes": 0, "replies": 0, "bookmarks": 0, "views": 361},
+      "timestamp": "Mon, 30 Nov 2026 08:50:20 GMT",
+      "content": "Inflacja CPI w listopadzie. GUS poda\u0142 dane\n#PAPinformacje \nhttps://www.pap.pl/aktualnosci/inflacja-cpi-w-listopadzie-rdr-wyniosla-31-proc-mdm-02-proc-gus",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 764
+      },
       "media": false,
-      "url": "https://x.com/PAPinformacje/status/2127313737262461138"
-    },
-    {
-      "id": "2127306937012253036",
-      "author": "Polska Agencja Prasowa/Polish Press Agency (PAP)",
-      "handle": "PAPinformacje",
-      "timestamp": "Mon, 30 Nov 2026 07:41:11 GMT",
-      "content": "Ceny benzyny na stacjach ni\u017csze, diesel w g\u00f3r\u0119\n#PAPinformacje \nhttps://www.pap.pl/aktualnosci/ceny-benzyny-na-stacjach-nizsze-diesel-w-gore",
-      "engagement": {"likes": 1, "reposts": 0, "quotes": 0, "replies": 0, "bookmarks": 0, "views": 944},
-      "media": false,
-      "url": "https://x.com/PAPinformacje/status/2127306937012253036"
-    },
-    {
-      "id": "2127306830212984920",
-      "author": "Polska Agencja Prasowa/Polish Press Agency (PAP)",
-      "handle": "PAPinformacje",
-      "timestamp": "Mon, 30 Nov 2026 07:40:46 GMT",
-      "content": "Wybory w Hiszpanii. Druga najwy\u017csza frekwencja od czasu \u015bmierci gen. Franco\n#PAPinformacje \nhttps://www.pap.pl/aktualnosci/hiszpania-druga-najwyzsza-frekwencja-w-wyborach-od-czasu-smierci-gen-franco",
-      "engagement": {"likes": 5, "reposts": 1, "quotes": 0, "replies": 1, "bookmarks": 0, "views": 968},
-      "media": false,
-      "url": "https://x.com/PAPinformacje/status/2127306830212984920"
+      "url": "https://x.com/PAPinformacje/status/2127324337564741785"
     }
   ]
 }
