@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-11-30T20:09Z",
+  "generated_utc": "2026-11-30T21:08Z",
   "version": 4.0,
   "instance": "A",
   "list": "brak",
@@ -15,34 +15,22 @@
   "searches": {
     "from:DowOperSZ within_time:45m": 0,
     "from:RCB_RP within_time:45m": 0,
-    "from:PAPinformacje within_time:45m": 2,
-    "(from:DowOperSZ OR from:RCB_RP OR from:PAPinformacje) within_time:45m": 2
+    "from:PAPinformacje within_time:45m": 1,
+    "(from:DowOperSZ OR from:RCB_RP OR from:PAPinformacje) within_time:45m": 1
   },
   "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404, uzyto Arturro43/worldwatch), wykonano fallback 45min",
   "items": [
     {
-      "id": "2127495175186297267",
+      "id": "2127506027947901025",
       "author": "PAPinformacje",
-      "timestamp": "Mon, 30 Nov 2026 20:09:11 GMT",
-      "content": "Za nami gala 8. edycji Nagrody Polska Agencja Prasowa im. Ryszarda Kapuścińskiego. Wyróżnienie to jest przyznawane za najwyższą jakość rzetelność i warsztat dziennikarski.\n\n📌 W kategorii Wideo nagrodę otrzymała Ewa Galica za reportaż „Flota cieni” („Superwizjer” @tvn24 ), który odsłania mechanizmy rosyjskiej machiny obchodzenia zachodnich sankcji na Morzu Bałtyckim.\n\n📌 Za Audio nagrodę otrzymały Dorota Salus i Agnieszka Szwajgier. Ich reportaż„Miłość w czasach AI” (@radio_357 ) opowiada historię Katarzyny, która zakochała się w sztucznej inteligencji i mówi, że z żadnym człowiekiem nie była tak blisko.\n\n📌 W kategorii Foto zwyciężyła Simona Supino z fotoreportażem „Wind of Change (2015–2026)“, który jest zapisem dekady życia w cieniu wojny w Ukrainie.\n\n📌 Za najlepszy tekst nagrodzona została Nina Lussa. Jej reportaż „Opowieść czarno-biała. O górniku z gorączką polarną” (https://t.co/A3h7wpP9T4) przedstawia historię młodego górnika z Bierunia, którego droga prowadzi ze Śląska na Spitsbergen i Antarktydę.\n\n📌 Nagroda za Objaśnianie Świata została przyznana Sylwii Czubkowskiej! Współautorka podcastu „Techstorie” i autorka książki „Chińczycy trzymają nas mocno” od lat pomaga odbiorcom lepiej rozumieć, jak technologie, sztuczna inteligencja i globalna gospodarka zmieniają współczesny świat.\n\n📌 W tym roku wręczona została również Nagroda im. Beaty Pawlak, którą otrzymała Emilia Sułek. Jej „Baranie oko. Reportaż z Kirgistanu” to wielowymiarowy portret współczesnego Kirgistanu, widzianego oczami mieszkańców, bez uproszczeń i egzotyzacji. Po raz pierwszy nagrodę wręczyliśmy wspólnie z Fundacją im. Stefana Batorego.\n\n👏 Gratulujemy laureatom i wszystkim nominowanym!",
-      "likes": 0,
-      "reposts": 0,
+      "timestamp": "Mon, 30 Nov 2026 20:52:18 GMT",
+      "content": "– Dziennikarstwo nie jest łatwym zawodem, dlatego że człowiek cały czas jest w epicentrum różnych konfliktów i zawsze jest pokusa, żeby się zapisać do jakiejś drużyny – powiedział Andrzej Poczobut (@poczobut ) podczas gali wręczenia 8. Nagrody PAP im. Ryszarda Kapuścińskiego. Podkreślił, że nagrody i konkursy dziennikarskie pomagają wskazać kierunek pracy dziennikarzy.",
+      "likes": 1,
+      "reposts": 1,
       "replies": 0,
-      "views": 141,
+      "views": 556,
       "media": true,
-      "url": "https://x.com/PAPinformacje/status/2127495175186297267"
-    },
-    {
-      "id": "2127484946050625690",
-      "author": "PAPinformacje",
-      "timestamp": "Mon, 30 Nov 2026 19:28:32 GMT",
-      "content": "Emilia Sułek laureatką Nagrody im. Beaty Pawlak\n#PAPinformacje \nhttps://www.pap.pl/aktualnosci/emilia-sulek-laureatka-nagrody-im-beaty-pawlak",
-      "likes": 0,
-      "reposts": 0,
-      "replies": 1,
-      "views": 1165,
-      "media": false,
-      "url": "https://x.com/PAPinformacje/status/2127484946050625690"
+      "url": "https://x.com/PAPinformacje/status/2127506027947901025"
     }
   ]
 }
