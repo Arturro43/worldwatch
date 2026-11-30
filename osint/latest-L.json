@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-11-30T17:08Z",
+  "generated_utc": "2026-11-30T18:07Z",
   "version": 4.0,
-  "instance": "B",
+  "instance": "A",
   "list": "brak",
   "groups_checked": [
     "(from:DowOperSZ OR from:RCB_RP OR from:PAPinformacje)"
@@ -13,24 +13,24 @@
   ],
   "handles_not_checked": [],
   "searches": {
-    "from:DowOperSZ within_time:45m": 0,
+    "from:DowOperSZ within_time:45m": 1,
     "from:RCB_RP within_time:45m": 0,
-    "from:PAPinformacje within_time:45m": 1,
+    "from:PAPinformacje within_time:45m": 0,
     "(from:DowOperSZ OR from:RCB_RP OR from:PAPinformacje) within_time:45m": 1
   },
   "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404, uzyto Arturro43/worldwatch), wykonano fallback 45min",
   "items": [
     {
-      "id": "2127440709674221619",
-      "author": "PAPinformacje",
-      "timestamp": "Mon, 30 Nov 2026 16:32:45 GMT",
-      "content": "Weta prezydenta w sprawie przepisów dotyczących aborcji\n#PAPinformacje \nhttps://www.pap.pl/aktualnosci/weta-prezydenta-w-sprawie-przepisow-dotyczacych-aborcji",
-      "likes": 1,
-      "reposts": 0,
-      "replies": 0,
-      "views": 1324,
-      "media": false,
-      "url": "https://x.com/PAPinformacje/status/2127440709674221619"
+      "id": "2127460641531195579",
+      "author": "DowOperSZ",
+      "timestamp": "Mon, 30 Nov 2026 17:51:57 GMT",
+      "content": "#OperacjaHORYZONT przed\u0142u\u017cona \ud83c\uddf5\ud83c\uddf1\n\nNa mocy Postanowienia Prezydenta RP oraz na podstawie Decyzji Ministra Obrony Narodowej, w okresie od 1 grudnia 2026 r. do 28 lutego 2027 r. Si\u0142y Zbrojne RP b\u0119d\u0105 kontynuowa\u0107 wsparcie dla Policji ukierunkowane na wzmocnienie ochrony infrastruktury krytycznej, zapewnienie bezpiecze\u0144stwa na kolei oraz zapobieganie sabota\u017com i dywersji.\n\nW ramach operacji HORYZONT, \u017co\u0142nierze Wojska Polskiego wspieraj\u0105 dzia\u0142ania s\u0142u\u017cb odpowiedzialnych za bezpiecze\u0144stwo pa\u0144stwa, prowadz\u0105c patrole i obserwacj\u0119 infrastruktury kolejowej. Do realizacji tych zada\u0144 \u017co\u0142nierze Wojsk Obrony Terytorialnej wykorzystuj\u0105 nowoczesne systemy bezza\u0142ogowe, zapewniaj\u0105c sta\u0142y i precyzyjny monitoring infrastruktury krytycznej, co pozwala szybko i skutecznie reagowa\u0107 na potencjalne zagro\u017cenia.\n\nWsp\u00f3lne dzia\u0142ania #WojskoPolskie i @PolskaPolicja s\u0105 przyk\u0142adem \u015bcis\u0142ej wsp\u00f3\u0142pracy instytucji odpowiedzialnych za bezpiecze\u0144stwo pa\u0144stwa. Po\u0142\u0105czenie do\u015bwiadczenia, nowoczesnych technologii oraz kompetencji obu formacji wzmacnia ochron\u0119 kluczowej infrastruktury i zwi\u0119ksza poziom bezpiecze\u0144stwa obywateli.",
+      "likes": 18,
+      "reposts": 5,
+      "replies": 2,
+      "views": 2340,
+      "media": true,
+      "url": "https://x.com/DowOperSZ/status/2127460641531195579"
     }
   ]
 }
