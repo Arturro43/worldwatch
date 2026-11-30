@@ -1,74 +1,41 @@
 {
-  "generated_utc": "2026-11-30T19:06Z",
+  "generated_utc": "2026-11-30T20:13Z",
   "version": 4.0,
   "list": "brak",
   "groups_checked": ["(from:DowOperSZ OR from:RCB_RP OR from:MON_GOV_PL OR from:Straz_Graniczna)", "(from:PolskaPolicja OR from:PAPinformacje)", "(from:rmf24pl OR from:tvn24)"],
   "handles_checked": ["DowOperSZ", "RCB_RP", "MON_GOV_PL", "Straz_Graniczna", "PolskaPolicja", "PAPinformacje", "rmf24pl", "tvn24"],
   "handles_not_checked": [],
   "searches": {
-    "(from:DowOperSZ OR from:RCB_RP OR from:MON_GOV_PL OR from:Straz_Graniczna) within_time:135m -filter:replies": 1,
-    "(from:PolskaPolicja OR from:PAPinformacje) within_time:135m -filter:replies": 6,
-    "(from:rmf24pl OR from:tvn24) within_time:135m -filter:replies": 10
+    "(from:DowOperSZ OR from:RCB_RP OR from:MON_GOV_PL OR from:Straz_Graniczna) within_time:75m -filter:replies": 0,
+    "(from:PolskaPolicja OR from:PAPinformacje) within_time:75m -filter:replies": 5,
+    "(from:rmf24pl OR from:tvn24) within_time:75m -filter:replies": 10,
+    "from:rmf24pl within_time:75m -filter:replies": 10,
+    "from:tvn24 within_time:75m -filter:replies": 3,
+    "from:PAPinformacje within_time:75m -filter:replies": 5
   },
   "error": "brak listy",
   "items": [
     {
-      "post_id": "2127467488493396119",
+      "post_id": "2127491522140533170",
       "handle": "rmf24pl",
-      "posted_utc": "2026-11-30T18:19Z",
-      "text": "Przejścia graniczne z Rosją zamknęły się w poniedziałek o godz. 18.00 (czasu polskiego). Od 1 grudnia, kiedy wchodzi w życie decyzja estońskiego rządu, nie zostaną otwarte przez co najmniej sześć miesięcy. To odpowiedź rządu Estonii na niedawną próbę podpalenia estońskiej firmy zbrojeniowej Threod Systems, produkującej drony, którą Tallin przypisał rosyjskiemu wywiadowi wojskowemu GRU.",
+      "posted_utc": "2026-11-30T19:54Z",
+      "text": "To już drugi wypadek lawinowy tej zimy w słowackich Tatrach https://www.rmf24.pl/fakty/swiat/news-w-slowackich-tatrach-lawina-porwala-skialpiniste-ranny-mezcz,nIdn,1028347",
+      "category": "katastrofa",
+      "urgency_hint": "dziennik",
+      "confidence": "średnia",
+      "location": "Słowacja, Tatry",
+      "cluster": "lawina-tatry-slowacja"
+    },
+    {
+      "post_id": "2127485614979518632",
+      "handle": "rmf24pl",
+      "posted_utc": "2026-11-30T19:31Z",
+      "text": "Ponad 3200 migrantów w ciągu zaledwie czterech dni dotarło na Kretę https://www.rmf24.pl/fakty/swiat/news-ponad-3-tys-imigrantow-w-cztery-dni-ciezka-sytuacja-na-kreci,nIdn,1028343",
       "category": "bezpieczeństwo",
       "urgency_hint": "ważne",
       "confidence": "średnia",
-      "location": "Estonia, granica z Rosją",
-      "cluster": "estonia-zamkniecie-granicy-rosja"
-    },
-    {
-      "post_id": "2127467043230290018",
-      "handle": "PAPinformacje",
-      "posted_utc": "2026-11-30T18:17Z",
-      "text": "Estonia zamyka granicę z Rosją. Oskarżenia z Moskwy o budowę „nowej żelaznej kurtyny” [WIDEO]",
-      "category": "bezpieczeństwo",
-      "urgency_hint": "ważne",
-      "confidence": "wysoka",
-      "location": "Estonia, granica z Rosją",
-      "media": ["wideo"],
-      "cluster": "estonia-zamkniecie-granicy-rosja"
-    },
-    {
-      "post_id": "2127462394729312711",
-      "handle": "tvn24",
-      "posted_utc": "2026-11-30T17:58Z",
-      "text": "Dwóch obywateli Turcji podejrzanych o podpalenie stacji Starlink w Polsce zostanie wydanych stronie polskiej w najbliższych dniach - podała prokuratura generalna w Stuttgarcie. Do aktu sabotażu doszło we wrześniu. Podpalenie miały zlecić rosyjskie służby.",
-      "category": "bezpieczeństwo",
-      "urgency_hint": "ważne",
-      "confidence": "średnia",
-      "location": "Polska",
-      "cluster": "starlink-sabotaz-ekstradycja"
-    },
-    {
-      "post_id": "2127460641531195579",
-      "handle": "DowOperSZ",
-      "posted_utc": "2026-11-30T17:51Z",
-      "text": "#OperacjaHORYZONT przedłużona. Na mocy Postanowienia Prezydenta RP oraz Decyzji Ministra Obrony Narodowej, od 1 grudnia 2026 r. do 28 lutego 2027 r. Siły Zbrojne RP będą kontynuować wsparcie dla Policji ukierunkowane na wzmocnienie ochrony infrastruktury krytycznej, bezpieczeństwa na kolei oraz zapobieganie sabotażom i dywersji.",
-      "category": "bezpieczeństwo",
-      "urgency_hint": "ważne",
-      "confidence": "wysoka",
-      "location": "Polska",
-      "media": ["zdjęcie"],
-      "cluster": "operacja-horyzont-przedluzenie"
-    },
-    {
-      "post_id": "2127450262444937586",
-      "handle": "PAPinformacje",
-      "posted_utc": "2026-11-30T17:10Z",
-      "text": "Estonia/ Przejścia graniczne z Rosją zamknęły się w poniedziałek o godz. 18.00 (czasu polskiego) i od 1 grudnia, kiedy wchodzi w życie decyzja estońskiego rządu, nie zostaną otwarte przez co najmniej sześć miesięcy",
-      "category": "bezpieczeństwo",
-      "urgency_hint": "ważne",
-      "confidence": "wysoka",
-      "location": "Estonia, granica z Rosją",
-      "media": ["wideo"],
-      "cluster": "estonia-zamkniecie-granicy-rosja"
+      "location": "Grecja, Kreta",
+      "cluster": "migranci-kreta"
     }
   ]
 }
