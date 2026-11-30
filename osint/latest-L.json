@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-11-30T21:09Z",
+  "generated_utc": "2026-11-30T22:12Z",
   "version": 4.0,
   "instance": "B",
   "list": "brak",
@@ -15,22 +15,34 @@
   "searches": {
     "from:DowOperSZ within_time:45m": 0,
     "from:RCB_RP within_time:45m": 0,
-    "from:PAPinformacje within_time:45m": 1,
-    "(from:DowOperSZ OR from:RCB_RP OR from:PAPinformacje) within_time:45m": 1
+    "from:PAPinformacje within_time:45m": 2,
+    "(from:DowOperSZ OR from:RCB_RP OR from:PAPinformacje) within_time:45m": 2
   },
   "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404, uzyto Arturro43/worldwatch), wykonano fallback 45min",
   "items": [
     {
-      "id": "2127506027947901025",
+      "id": "2127525407016747153",
       "author": "PAPinformacje",
-      "timestamp": "Mon, 30 Nov 2026 20:52:18 GMT",
-      "content": "– Dziennikarstwo nie jest łatwym zawodem, dlatego że człowiek cały czas jest w epicentrum różnych konfliktów i zawsze jest pokusa, żeby się zapisać do jakiejś drużyny – powiedział Andrzej Poczobut (@poczobut ) podczas gali wręczenia 8. Nagrody PAP im. Ryszarda Kapuścińskiego. Podkreślił, że nagrody i konkursy dziennikarskie pomagają wskazać kierunek pracy dziennikarzy.",
-      "likes": 1,
-      "reposts": 1,
+      "timestamp": "Mon, 30 Nov 2026 22:09:19 GMT",
+      "content": "– Dziennikarstwo wolne, oparte na faktach, opisujące świat, ale też oddające ludzkie emocje, dziennikarstwo jakościowe, rzetelne, obiektywne, poparte świetnym dziennikarskim warsztatem, jest tym, czego potrzebujemy jako dziennikarze, jako społeczeństwo, jako opinia publiczna – powiedział szef @PAPinformacje Marek Błoński podczas gali wręczenia 8. Nagrody PAP im. Ryszarda Kapuścińskiego.",
+      "likes": 0,
+      "reposts": 0,
       "replies": 0,
-      "views": 597,
+      "views": 482,
       "media": true,
-      "url": "https://x.com/PAPinformacje/status/2127506027947901025"
+      "url": "https://x.com/PAPinformacje/status/2127525407016747153"
+    },
+    {
+      "id": "2127520693340516582",
+      "author": "PAPinformacje",
+      "timestamp": "Mon, 30 Nov 2026 21:50:35 GMT",
+      "content": "Nina Lussa, Ewa Galica, Dorota Salus, Agnieszka Szwajgier i Simona Supino zostały laureatkami 8. Nagrody @PAPinformacje im. Ryszarda Kapuścińskiego. Sylwia Czubkowska otrzymała nagrodę specjalną „Za objaśnianie świata”, a Nagroda im. Beaty Pawlak powędrowała do Emilii Sułek.",
+      "likes": 0,
+      "reposts": 0,
+      "replies": 0,
+      "views": 1036,
+      "media": true,
+      "url": "https://x.com/PAPinformacje/status/2127520693340516582"
     }
   ]
 }
