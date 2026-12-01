@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-01T18:09Z",
+  "generated_utc": "2026-12-01T19:11Z",
   "version": 4.0,
   "instance": "B",
   "list": "brak",
@@ -15,22 +15,8 @@
   "searches": {
     "from:DowOperSZ within_time:45m": 0,
     "from:RCB_RP within_time:45m": 0,
-    "from:PAPinformacje within_time:45m": 1
+    "from:PAPinformacje within_time:45m": 0
   },
-  "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404, uzyto Arturro43/worldwatch, plik nie istnieje), wykonano fallback 45min",
-  "items": [
-    {
-      "id": "2127825757665624444",
-      "author": "PAPinformacje",
-      "timestamp": "2026-12-01T18:02:48Z",
-      "content": "Odszed\u0142 legendarny aktor Michael Caine #PAPinformacje \nhttps://www.pap.pl/aktualnosci/nie-zyje-legendarny-aktor-michael-caine-odszedl-w-wieku-93-lat",
-      "url": "https://x.com/PAPinformacje/status/2127825757665624444",
-      "engagement": {
-        "likes": 6,
-        "reposts": 0,
-        "replies": 0,
-        "views": 634
-      }
-    }
-  ]
+  "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404, uzyto Arturro43/worldwatch, plik nie istnieje), wykonano fallback 45min - brak postów",
+  "items": []
 }
