@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-01T20:08Z",
+  "generated_utc": "2026-12-01T23:09Z",
   "version": 4.0,
   "instance": "B",
   "list": "brak",
@@ -15,24 +15,8 @@
   "searches": {
     "from:DowOperSZ within_time:45m": 0,
     "from:RCB_RP within_time:45m": 0,
-    "from:PAPinformacje within_time:45m": 1
+    "from:PAPinformacje within_time:45m": 0
   },
   "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404, uzyto Arturro43/worldwatch, plik nie istnieje), wykonano fallback 45min",
-  "items": [
-    {
-      "id": "2127857394751320297",
-      "author": "PAPinformacje",
-      "timestamp": "Tue, 01 Dec 2026 20:08:31 GMT",
-      "content": "Orlen: Poczta Polska jedyną spółką, która może negocjować ws. ewentualnego zakupu Orlen Paczki. (PAP)\n#PAPInformacje",
-      "url": "https://x.com/PAPinformacje/status/2127857394751320297",
-      "engagement": {
-        "likes": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "replies": 0,
-        "views": 255
-      },
-      "media": true
-    }
-  ]
+  "items": []
 }
