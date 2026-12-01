@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-01T12:07Z",
+  "generated_utc": "2026-12-01T12:10Z",
   "version": 4.0,
-  "instance": "A",
+  "instance": "B",
   "list": "brak",
   "groups_checked": [
     "(from:DowOperSZ OR from:RCB_RP OR from:PAPinformacje) within_time:45m"
@@ -27,7 +27,7 @@
       "url": "https://x.com/PAPinformacje/status/2127736558363021418",
       "likes": 0,
       "reposts": 0,
-      "views": null,
+      "views": 340,
       "media": true
     },
     {
@@ -36,9 +36,9 @@
       "timestamp": "2026-12-01T11:49:13Z",
       "content": "Premier: mam prawo i obowi\u0105zek zwr\u00f3ci\u0107 si\u0119 do TK ws. ustawy przywracaj\u0105cej kompromis aborcyjny; b\u0119d\u0119 wsp\u00f3\u0142pracowa\u0142 z marsza\u0142kiem Sejmu w czasie tych prac. (PAP)\n#PAPinformacje",
       "url": "https://x.com/PAPinformacje/status/2127731742304026756",
-      "likes": 33,
-      "reposts": 6,
-      "views": 2173,
+      "likes": 37,
+      "reposts": 7,
+      "views": 2515,
       "media": true
     }
   ]
