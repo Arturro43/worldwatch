@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-01T11:09Z",
+  "generated_utc": "2026-12-01T12:07Z",
   "version": 4.0,
-  "instance": "B",
+  "instance": "A",
   "list": "brak",
   "groups_checked": [
     "(from:DowOperSZ OR from:RCB_RP OR from:PAPinformacje) within_time:45m"
@@ -15,19 +15,30 @@
   "searches": {
     "from:DowOperSZ within_time:45m": 0,
     "from:RCB_RP within_time:45m": 0,
-    "from:PAPinformacje within_time:45m": 1
+    "from:PAPinformacje within_time:45m": 2
   },
   "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404, uzyto Arturro43/worldwatch, plik nie istnieje), wykonano fallback 45min",
   "items": [
     {
-      "id": "2127716223429271778",
+      "id": "2127736558363021418",
       "author": "PAPinformacje",
-      "timestamp": "2026-12-01T10:47:33Z",
-      "content": "Marszałek Sejmu: w grudniu złożę do TK dwa wnioski dot. stwierdzenia niezgodności z Konstytucją przepisów dot. aborcji. (PAP)\n#PAPinformacje",
-      "url": "https://x.com/PAPinformacje/status/2127716223429271778",
-      "likes": 23,
-      "reposts": 3,
-      "views": 1409,
+      "timestamp": "2026-12-01T12:08:21Z",
+      "content": "Minister Energii: w \u015brod\u0119 litr benzyny 95 ma kosztowa\u0107 nie wi\u0119cej ni\u017c 5,86 z\u0142, benzyny 98 \u2013 6,49 z\u0142, a diesla - 7,22 z\u0142. (PAP)\n#PAPinformacje",
+      "url": "https://x.com/PAPinformacje/status/2127736558363021418",
+      "likes": 0,
+      "reposts": 0,
+      "views": null,
+      "media": true
+    },
+    {
+      "id": "2127731742304026756",
+      "author": "PAPinformacje",
+      "timestamp": "2026-12-01T11:49:13Z",
+      "content": "Premier: mam prawo i obowi\u0105zek zwr\u00f3ci\u0107 si\u0119 do TK ws. ustawy przywracaj\u0105cej kompromis aborcyjny; b\u0119d\u0119 wsp\u00f3\u0142pracowa\u0142 z marsza\u0142kiem Sejmu w czasie tych prac. (PAP)\n#PAPinformacje",
+      "url": "https://x.com/PAPinformacje/status/2127731742304026756",
+      "likes": 33,
+      "reposts": 6,
+      "views": 2173,
       "media": true
     }
   ]
