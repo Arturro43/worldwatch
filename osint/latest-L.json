@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-01T10:07Z",
+  "generated_utc": "2026-12-01T10:06Z",
   "version": 4.0,
-  "instance": "A",
+  "instance": "B",
   "list": "brak",
   "groups_checked": [
     "(from:DowOperSZ OR from:RCB_RP OR from:PAPinformacje) within_time:45m"
@@ -27,7 +27,7 @@
       "url": "https://x.com/PAPinformacje/status/2127703734600020053",
       "likes": 2,
       "reposts": 0,
-      "views": 545,
+      "views": 552,
       "media": true
     }
   ]
