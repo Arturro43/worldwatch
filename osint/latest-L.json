@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-01T12:10Z",
+  "generated_utc": "2026-12-01T13:15Z",
   "version": 4.0,
   "instance": "B",
   "list": "brak",
@@ -15,31 +15,20 @@
   "searches": {
     "from:DowOperSZ within_time:45m": 0,
     "from:RCB_RP within_time:45m": 0,
-    "from:PAPinformacje within_time:45m": 2
+    "from:PAPinformacje within_time:45m": 1
   },
   "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404, uzyto Arturro43/worldwatch, plik nie istnieje), wykonano fallback 45min",
   "items": [
     {
-      "id": "2127736558363021418",
+      "id": "2127749064498241926",
       "author": "PAPinformacje",
-      "timestamp": "2026-12-01T12:08:21Z",
-      "content": "Minister Energii: w \u015brod\u0119 litr benzyny 95 ma kosztowa\u0107 nie wi\u0119cej ni\u017c 5,86 z\u0142, benzyny 98 \u2013 6,49 z\u0142, a diesla - 7,22 z\u0142. (PAP)\n#PAPinformacje",
-      "url": "https://x.com/PAPinformacje/status/2127736558363021418",
+      "timestamp": "2026-12-01T12:58:03Z",
+      "content": "W \u015brod\u0119 maksymalne ceny benzyny na stacjach b\u0119d\u0105 wy\u017csze ni\u017c we wtorek, a diesla - ni\u017csze\n#PAPinformacje\nhttps://www.pap.pl/aktualnosci/maksymalne-stawki-za-paliwa-w-srode-benzyna-w-gore-lepiej-z-dieslem",
+      "url": "https://x.com/PAPinformacje/status/2127749064498241926",
       "likes": 0,
       "reposts": 0,
-      "views": 340,
-      "media": true
-    },
-    {
-      "id": "2127731742304026756",
-      "author": "PAPinformacje",
-      "timestamp": "2026-12-01T11:49:13Z",
-      "content": "Premier: mam prawo i obowi\u0105zek zwr\u00f3ci\u0107 si\u0119 do TK ws. ustawy przywracaj\u0105cej kompromis aborcyjny; b\u0119d\u0119 wsp\u00f3\u0142pracowa\u0142 z marsza\u0142kiem Sejmu w czasie tych prac. (PAP)\n#PAPinformacje",
-      "url": "https://x.com/PAPinformacje/status/2127731742304026756",
-      "likes": 37,
-      "reposts": 7,
-      "views": 2515,
-      "media": true
+      "views": 898,
+      "media": false
     }
   ]
 }
