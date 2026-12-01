@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-01T08:10Z",
+  "generated_utc": "2026-12-01T09:07Z",
   "version": 4.0,
   "instance": "A",
   "list": "brak",
@@ -13,42 +13,31 @@
   ],
   "handles_not_checked": [],
   "searches": {
-    "from:DowOperSZ within_time:45m": 1,
+    "from:DowOperSZ within_time:45m": 0,
     "from:RCB_RP within_time:45m": 0,
     "from:PAPinformacje within_time:45m": 2
   },
   "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404, uzyto Arturro43/worldwatch, plik nie istnieje), wykonano fallback 45min",
   "items": [
     {
-      "id": "2127672189784637614",
+      "id": "2127689816032628893",
       "author": "PAPinformacje",
-      "timestamp": "2026-12-01T07:52:34Z",
-      "content": "El. piłkarskich MŚ kobiet. Polki walczą o historyczny sukces\n#PAPinformacje \nhttps://www.pap.pl/aktualnosci/el-pilkarskich-ms-kobiet-polki-walcza-o-historyczny-sukces",
-      "url": "https://x.com/PAPinformacje/status/2127672189784637614",
-      "likes": 0,
-      "reposts": 0,
-      "views": 624
-    },
-    {
-      "id": "2127672066350690460",
-      "author": "PAPinformacje",
-      "timestamp": "2026-12-01T07:52:05Z",
-      "content": "Prace rozbiórkowe wieżowca Intraco w Warszawie [WIDEO]\n#PAPinformacje \nhttps://www.pap.pl/aktualnosci/prace-rozbiorkowe-wiezowca-intraco-w-warszawie-wideo",
-      "url": "https://x.com/PAPinformacje/status/2127672066350690460",
+      "timestamp": "2026-12-01T09:02:37Z",
+      "content": "Sylwia Czubkowska: szefowie big techów mają się za bogów [WYWIAD]\n#PAPinformacje \nhttps://www.pap.pl/aktualnosci/sylwia-czubkowska-szefowie-big-techow-maja-sie-za-bogow-wywiad",
+      "url": "https://x.com/PAPinformacje/status/2127689816032628893",
       "likes": 1,
       "reposts": 0,
-      "views": 662
+      "views": 420
     },
     {
-      "id": "2127668273244189099",
-      "author": "DowOperSZ",
-      "timestamp": "2026-12-01T07:37:01Z",
-      "content": "🇵🇱 🤝 🇨🇿 Ponad rok zaangażowania, trzy typy śmigłowców i jeden wspólny cel – bezpieczeństwo sojuszniczej przestrzeni powietrznej. Czeskie śmigłowce kończą misję w Polsce. Dziękujemy za Waszą służbę, profesjonalizm i wsparcie!\n\nRepublika Czeska była jednym z państw sojuszniczych, które we wrześniu 2025 roku odpowiedziały na naruszenie polskiej przestrzeni powietrznej przez rosyjskie bezzałogowe statki powietrzne, kierując do Polski dodatkowe siły i środki. Śmigłowce Mi-171ŠM, następnie UH-1Y Venom, a w ostatnich miesiącach AH-1Z Viper, wspierały zadania realizowane w ramach wielowarstwowego systemu obrony powietrznej #NATO.\n\nSkuteczność Sojuszu Północnoatlantyckiego opiera się na jedności, gotowości do działania oraz zdolności do szybkiego reagowania na zmieniające się zagrożenia. Zaangażowanie czeskich żołnierzy w Polsce jest praktycznym potwierdzeniem tych zdolności oraz wspólnej odpowiedzialności za bezpieczeństwo wschodniej flanki NATO.\n\n#PołączeniDlaBezpieczeństwa🤝#JointForSecurity\n📷 6th TF Heli Unit",
-      "url": "https://x.com/DowOperSZ/status/2127668273244189099",
-      "likes": 35,
-      "reposts": 4,
-      "views": 2502,
-      "media": true
+      "id": "2127689722604490939",
+      "author": "PAPinformacje",
+      "timestamp": "2026-12-01T09:02:15Z",
+      "content": "Zimowe ograniczenia na szlakach turystycznych w Tatrach [WIDEO]\n#PAPinformacje \nhttps://www.pap.pl/aktualnosci/tatry-zimowe-ograniczenia-na-szlakach-turystycznych",
+      "url": "https://x.com/PAPinformacje/status/2127689722604490939",
+      "likes": 0,
+      "reposts": 0,
+      "views": 368
     }
   ]
 }
