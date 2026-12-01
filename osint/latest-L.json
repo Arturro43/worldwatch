@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-01T13:15Z",
+  "generated_utc": "2026-12-01T16:10Z",
   "version": 4.0,
-  "instance": "B",
+  "instance": "A",
   "list": "brak",
   "groups_checked": [
     "(from:DowOperSZ OR from:RCB_RP OR from:PAPinformacje) within_time:45m"
@@ -20,15 +20,15 @@
   "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404, uzyto Arturro43/worldwatch, plik nie istnieje), wykonano fallback 45min",
   "items": [
     {
-      "id": "2127749064498241926",
+      "id": "2127796645685252437",
       "author": "PAPinformacje",
-      "timestamp": "2026-12-01T12:58:03Z",
-      "content": "W \u015brod\u0119 maksymalne ceny benzyny na stacjach b\u0119d\u0105 wy\u017csze ni\u017c we wtorek, a diesla - ni\u017csze\n#PAPinformacje\nhttps://www.pap.pl/aktualnosci/maksymalne-stawki-za-paliwa-w-srode-benzyna-w-gore-lepiej-z-dieslem",
-      "url": "https://x.com/PAPinformacje/status/2127749064498241926",
+      "timestamp": "2026-12-01T16:07:07Z",
+      "content": "S\u0105d w Londynie zgodzi\u0142 si\u0119 we wtorek na ekstradycj\u0119 do Polski Micha\u0142a Kuczmierowskiego, by\u0142ego szefa Rz\u0105dowej Agencji Rezerw Strategicznych (RARS). Kuczmierowski zapowiedzia\u0142, \u017ce b\u0119dzie chcia\u0142 odwo\u0142a\u0107 si\u0119 od tej decyzji.\n\nS\u0119dzia Paul Goldspring stwierdzi\u0142 w uzasadnieniu decyzji, \u017ce cho\u0107 sprawa ma polityczny kontekst, to nie oznacza to automatycznie politycznej motywacji.",
+      "url": "https://x.com/PAPinformacje/status/2127796645685252437",
       "likes": 0,
       "reposts": 0,
-      "views": 898,
-      "media": false
+      "views": 414,
+      "media": true
     }
   ]
 }
