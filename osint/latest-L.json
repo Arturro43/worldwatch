@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-01T17:11Z",
+  "generated_utc": "2026-12-01T17:17Z",
   "version": 4.0,
-  "instance": "A",
+  "instance": "B",
   "list": "brak",
   "groups_checked": [
     "(from:DowOperSZ OR from:RCB_RP OR from:PAPinformacje) within_time:45m"
@@ -15,8 +15,22 @@
   "searches": {
     "from:DowOperSZ within_time:45m": 0,
     "from:RCB_RP within_time:45m": 0,
-    "from:PAPinformacje within_time:45m": 0
+    "from:PAPinformacje within_time:45m": 1
   },
   "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404, uzyto Arturro43/worldwatch, plik nie istnieje), wykonano fallback 45min",
-  "items": []
+  "items": [
+    {
+      "id": "2127813385962373609",
+      "author": "PAPinformacje",
+      "timestamp": "2026-12-01T17:13:38Z",
+      "content": "Rosyjski samolot przechwycony nad Ba\u0142tykiem 50 km od Ustki. Szef MON zabra\u0142 g\u0142os\n#PAPinformacje \nhttps://www.pap.pl/aktualnosci/rosyjski-samolot-przechwycony-nad-baltykiem-50-km-od-ustki-szef-mon-zabral-glos",
+      "url": "https://x.com/PAPinformacje/status/2127813385962373609",
+      "engagement": {
+        "likes": 1,
+        "reposts": 1,
+        "replies": 0,
+        "views": 369
+      }
+    }
+  ]
 }
