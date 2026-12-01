@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-01T09:07Z",
+  "generated_utc": "2026-12-01T09:08Z",
   "version": 4.0,
-  "instance": "A",
+  "instance": "B",
   "list": "brak",
   "groups_checked": [
     "(from:DowOperSZ OR from:RCB_RP OR from:PAPinformacje) within_time:45m"
@@ -27,7 +27,7 @@
       "url": "https://x.com/PAPinformacje/status/2127689816032628893",
       "likes": 1,
       "reposts": 0,
-      "views": 420
+      "views": 452
     },
     {
       "id": "2127689722604490939",
@@ -37,7 +37,7 @@
       "url": "https://x.com/PAPinformacje/status/2127689722604490939",
       "likes": 0,
       "reposts": 0,
-      "views": 368
+      "views": 415
     }
   ]
 }
