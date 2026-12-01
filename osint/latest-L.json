@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-01T03:06Z",
+  "generated_utc": "2026-12-01T04:05Z",
   "version": 4.0,
-  "instance": "B",
+  "instance": "A",
   "list": "brak",
   "groups_checked": [
     "(from:DowOperSZ OR from:RCB_RP OR from:PAPinformacje)"
@@ -16,7 +16,7 @@
     "from:DowOperSZ within_time:45m": 0,
     "from:RCB_RP within_time:45m": 0,
     "from:PAPinformacje within_time:45m": 0,
-    "(from:DowOperSZ OR from:RCB_RP OR from:PAPinformacje) within_time:45m": 0
+    "(from:DowOperSZ OR from:RCB_RP OR from:PAPinformacje) since:2026-12-01_03:20:00_UTC": 0
   },
   "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404, uzyto Arturro43/worldwatch, plik nie istnieje), wykonano fallback 45min - brak postów",
   "items": []
