@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-01T09:08Z",
+  "generated_utc": "2026-12-01T10:07Z",
   "version": 4.0,
-  "instance": "B",
+  "instance": "A",
   "list": "brak",
   "groups_checked": [
     "(from:DowOperSZ OR from:RCB_RP OR from:PAPinformacje) within_time:45m"
@@ -15,29 +15,20 @@
   "searches": {
     "from:DowOperSZ within_time:45m": 0,
     "from:RCB_RP within_time:45m": 0,
-    "from:PAPinformacje within_time:45m": 2
+    "from:PAPinformacje within_time:45m": 1
   },
   "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404, uzyto Arturro43/worldwatch, plik nie istnieje), wykonano fallback 45min",
   "items": [
     {
-      "id": "2127689816032628893",
+      "id": "2127703734600020053",
       "author": "PAPinformacje",
-      "timestamp": "2026-12-01T09:02:37Z",
-      "content": "Sylwia Czubkowska: szefowie big techów mają się za bogów [WYWIAD]\n#PAPinformacje \nhttps://www.pap.pl/aktualnosci/sylwia-czubkowska-szefowie-big-techow-maja-sie-za-bogow-wywiad",
-      "url": "https://x.com/PAPinformacje/status/2127689816032628893",
-      "likes": 1,
+      "timestamp": "2026-12-01T09:57:55Z",
+      "content": "Chiny/ Tradycja Wigilii Bo\u017cego Narodzenia w Polsce, Ukrainie i na Litwie wpisana na List\u0119 Reprezentatywn\u0105 Niematerialnego Dziedzictwa Kulturowego Ludzko\u015bci UNESCO. (PAP)\n#PAPinformacje",
+      "url": "https://x.com/PAPinformacje/status/2127703734600020053",
+      "likes": 2,
       "reposts": 0,
-      "views": 452
-    },
-    {
-      "id": "2127689722604490939",
-      "author": "PAPinformacje",
-      "timestamp": "2026-12-01T09:02:15Z",
-      "content": "Zimowe ograniczenia na szlakach turystycznych w Tatrach [WIDEO]\n#PAPinformacje \nhttps://www.pap.pl/aktualnosci/tatry-zimowe-ograniczenia-na-szlakach-turystycznych",
-      "url": "https://x.com/PAPinformacje/status/2127689722604490939",
-      "likes": 0,
-      "reposts": 0,
-      "views": 415
+      "views": 545,
+      "media": true
     }
   ]
 }
