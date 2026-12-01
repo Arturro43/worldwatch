@@ -1,7 +1,7 @@
 {
   "generated_utc": "2026-12-01T18:09Z",
   "version": 4.0,
-  "instance": "A",
+  "instance": "B",
   "list": "brak",
   "groups_checked": [
     "(from:DowOperSZ OR from:RCB_RP OR from:PAPinformacje) within_time:45m"
@@ -26,10 +26,10 @@
       "content": "Odszed\u0142 legendarny aktor Michael Caine #PAPinformacje \nhttps://www.pap.pl/aktualnosci/nie-zyje-legendarny-aktor-michael-caine-odszedl-w-wieku-93-lat",
       "url": "https://x.com/PAPinformacje/status/2127825757665624444",
       "engagement": {
-        "likes": 4,
+        "likes": 6,
         "reposts": 0,
         "replies": 0,
-        "views": 512
+        "views": 634
       }
     }
   ]
