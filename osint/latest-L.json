@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-02T16:12Z",
+  "generated_utc": "2026-12-02T17:11Z",
   "version": 4.0,
-  "instance": "B",
+  "instance": "A",
   "list": "brak",
   "groups_checked": [
     "(from:DowOperSZ OR from:RCB_RP OR from:PAPinformacje) within_time:45m"
@@ -14,18 +14,9 @@
   "handles_not_checked": [],
   "searches": {
     "from:DowOperSZ within_time:45m": 0,
-    "from:RCB_RP within_time:45m": 1,
+    "from:RCB_RP within_time:45m": 0,
     "from:PAPinformacje within_time:45m": 0
   },
   "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404, uzyto Arturro43/worldwatch, plik nie istnieje), wykonano fallback 45min",
-  "items": [
-    {
-      "id": "2128160055031992790",
-      "author": "RCB_RP",
-      "timestamp": "2026-12-02T16:11:11Z",
-      "content": "‼️Uwaga! Alert RCB‼️\n\n\"ĆWICZENIA: Jutro (03.12) w godz. 08:00-15:00 na terenie powiatu strzeleckiego odbędzie się trening systemu alarmowania z wykorzystaniem syren. Zachowaj spokój.\"\n\nAlert RCB został wysłany do odbiorców na terenie powiatu strzeleckiego (woj. opolskie).",
-      "media": ["https://pbs.twimg.com/media/HYi-R4fWoAAlqE6.jpg"],
-      "url": "https://x.com/RCB_RP/status/2128160055031992790"
-    }
-  ]
+  "items": []
 }
