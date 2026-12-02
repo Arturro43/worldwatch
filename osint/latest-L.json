@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-02T09:06Z",
+  "generated_utc": "2026-12-02T11:06Z",
   "version": 4.0,
   "instance": "A",
   "list": "brak",
@@ -15,57 +15,17 @@
   "searches": {
     "from:DowOperSZ within_time:45m": 0,
     "from:RCB_RP within_time:45m": 0,
-    "from:PAPinformacje within_time:45m": 6
+    "from:PAPinformacje within_time:45m": 1
   },
   "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404, uzyto Arturro43/worldwatch, plik nie istnieje), wykonano fallback 45min",
   "items": [
     {
-      "id": "2128051122942468195",
+      "id": "2128072488307540309",
       "author": "PAPinformacje",
-      "timestamp": "2026-12-02T08:58:19Z",
-      "content": "Mity na temat grypy: szczepionki nie wywołują choroby, a antybiotyki jej nie leczą 👇\n#PAPInformacje \nhttps://www.pap.pl/aktualnosci/mity-na-temat-grypy-szczepionki-nie-wywoluja-choroby-antybiotyki-jej-nie-lecza",
+      "timestamp": "2026-12-02T10:23:13Z",
+      "content": "Żurek o inwigilacji Pegasusem: śledzono m,in. najbliższych Donalda Tuska\n#PAPinformacje \nhttps://www.pap.pl/aktualnosci/zurek-pegasusem-inwigilowano-min-radoslawa-sikorskiego-oraz-najblizszych-donalda-tuska",
       "media": [],
-      "url": "https://x.com/PAPinformacje/status/2128051122942468195"
-    },
-    {
-      "id": "2128050915902963748",
-      "author": "PAPinformacje",
-      "timestamp": "2026-12-02T08:57:30Z",
-      "content": "Cztery dzielnice bez ogrzewania i ciepłej wody na dobę. Awaria ciepłownicza w Gdańsku 👇\n#PAPInformacje \nhttps://www.pap.pl/aktualnosci/cztery-dzielnice-bez-ogrzewania-i-cieplej-wody-na-dobe-awaria-cieplownicza-w-gdansku",
-      "media": [],
-      "url": "https://x.com/PAPinformacje/status/2128050915902963748"
-    },
-    {
-      "id": "2128050666375692411",
-      "author": "PAPinformacje",
-      "timestamp": "2026-12-02T08:56:30Z",
-      "content": "W Rzymie rusza szczyt laureatów Pokojowej Nagrody Nobla. Będzie na nim m,in. Lech Wałęsa 👇\n#PAPInformacje \nhttps://www.pap.pl/aktualnosci/w-rzymie-rusza-szczyt-laureatow-pokojowej-nagrody-nobla-bedzie-na-nim-min-lech-walesa",
-      "media": [],
-      "url": "https://x.com/PAPinformacje/status/2128050666375692411"
-    },
-    {
-      "id": "2128050263483441411",
-      "author": "PAPinformacje",
-      "timestamp": "2026-12-02T08:54:54Z",
-      "content": "Papież rozważa udział w Forum Ekonomicznym w Davos? Byłby to pierwszy taki przypadek w historii 👇\n#PAPInformacje \nhttps://www.pap.pl/aktualnosci/papiez-rozwaza-udzial-w-forum-ekonomicznym-w-davos-bylby-pierwszy-taki-przypadek-w",
-      "media": [],
-      "url": "https://x.com/PAPinformacje/status/2128050263483441411"
-    },
-    {
-      "id": "2128049634798948557",
-      "author": "PAPinformacje",
-      "timestamp": "2026-12-02T08:52:24Z",
-      "content": "Cyberatak na rządowe sieci informatyczne w Kanadzie. Hakerzy uzyskali dostęp do 125 tys. dokumentów 👇\n#PAPInformacje \nhttps://www.pap.pl/aktualnosci/cyberatak-na-rzadowe-sieci-informatyczne-w-kanadzie-hakerzy-uzyskali-dostep-do-125-tys",
-      "media": [],
-      "url": "https://x.com/PAPinformacje/status/2128049634798948557"
-    },
-    {
-      "id": "2128049276194541734",
-      "author": "PAPinformacje",
-      "timestamp": "2026-12-02T08:50:59Z",
-      "content": "Sikorski w Brukseli: powinniśmy przewidywać sposoby neutralizacji zagrożeń 👇\n#PAPInformacje \nhttps://www.pap.pl/aktualnosci/sikorski-w-brukseli-powinnismy-przewidywac-sposoby-neutralizacji-zagrozen",
-      "media": [],
-      "url": "https://x.com/PAPinformacje/status/2128049276194541734"
+      "url": "https://x.com/PAPinformacje/status/2128072488307540309"
     }
   ]
 }
