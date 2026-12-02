@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-02T08:10Z",
+  "generated_utc": "2026-12-02T09:06Z",
   "version": 4.0,
-  "instance": "B",
+  "instance": "A",
   "list": "brak",
   "groups_checked": [
     "(from:DowOperSZ OR from:RCB_RP OR from:PAPinformacje) within_time:45m"
@@ -14,20 +14,58 @@
   "handles_not_checked": [],
   "searches": {
     "from:DowOperSZ within_time:45m": 0,
-    "from:RCB_RP within_time:45m": 1,
-    "from:PAPinformacje within_time:45m": 0
+    "from:RCB_RP within_time:45m": 0,
+    "from:PAPinformacje within_time:45m": 6
   },
   "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404, uzyto Arturro43/worldwatch, plik nie istnieje), wykonano fallback 45min",
   "items": [
     {
-      "id": "2128029606858969535",
-      "author": "RCB_RP",
-      "timestamp": "2026-12-02T07:32:49Z",
-      "content": "🌫️ Dziś, 2 grudnia, prognozowana jest zła jakość powietrza w powiecie krakowskim, oświęcimskim oraz nowotarskim z wyłączeniem gminy Rabki-Zdrój (woj. małopolskie)\n\n🏠 Ogranicz przebywanie na zewnątrz.\n🏃 Unikaj wysiłku fizycznego na świeżym powietrzu.\n🪟 Ogranicz wietrzenie pomieszczeń.\n🚌 W miarę możliwości wybieraj komunikację publiczną.\n\n🌐 Aktualną jakość powietrza w swojej okolicy możesz sprawdzić na stronie:",
-      "media": [
-        "https://pbs.twimg.com/media/HYhHouVW4AAn4vk.jpg"
-      ],
-      "url": "https://x.com/RCB_RP/status/2128029606858969535"
+      "id": "2128051122942468195",
+      "author": "PAPinformacje",
+      "timestamp": "2026-12-02T08:58:19Z",
+      "content": "Mity na temat grypy: szczepionki nie wywołują choroby, a antybiotyki jej nie leczą 👇\n#PAPInformacje \nhttps://www.pap.pl/aktualnosci/mity-na-temat-grypy-szczepionki-nie-wywoluja-choroby-antybiotyki-jej-nie-lecza",
+      "media": [],
+      "url": "https://x.com/PAPinformacje/status/2128051122942468195"
+    },
+    {
+      "id": "2128050915902963748",
+      "author": "PAPinformacje",
+      "timestamp": "2026-12-02T08:57:30Z",
+      "content": "Cztery dzielnice bez ogrzewania i ciepłej wody na dobę. Awaria ciepłownicza w Gdańsku 👇\n#PAPInformacje \nhttps://www.pap.pl/aktualnosci/cztery-dzielnice-bez-ogrzewania-i-cieplej-wody-na-dobe-awaria-cieplownicza-w-gdansku",
+      "media": [],
+      "url": "https://x.com/PAPinformacje/status/2128050915902963748"
+    },
+    {
+      "id": "2128050666375692411",
+      "author": "PAPinformacje",
+      "timestamp": "2026-12-02T08:56:30Z",
+      "content": "W Rzymie rusza szczyt laureatów Pokojowej Nagrody Nobla. Będzie na nim m,in. Lech Wałęsa 👇\n#PAPInformacje \nhttps://www.pap.pl/aktualnosci/w-rzymie-rusza-szczyt-laureatow-pokojowej-nagrody-nobla-bedzie-na-nim-min-lech-walesa",
+      "media": [],
+      "url": "https://x.com/PAPinformacje/status/2128050666375692411"
+    },
+    {
+      "id": "2128050263483441411",
+      "author": "PAPinformacje",
+      "timestamp": "2026-12-02T08:54:54Z",
+      "content": "Papież rozważa udział w Forum Ekonomicznym w Davos? Byłby to pierwszy taki przypadek w historii 👇\n#PAPInformacje \nhttps://www.pap.pl/aktualnosci/papiez-rozwaza-udzial-w-forum-ekonomicznym-w-davos-bylby-pierwszy-taki-przypadek-w",
+      "media": [],
+      "url": "https://x.com/PAPinformacje/status/2128050263483441411"
+    },
+    {
+      "id": "2128049634798948557",
+      "author": "PAPinformacje",
+      "timestamp": "2026-12-02T08:52:24Z",
+      "content": "Cyberatak na rządowe sieci informatyczne w Kanadzie. Hakerzy uzyskali dostęp do 125 tys. dokumentów 👇\n#PAPInformacje \nhttps://www.pap.pl/aktualnosci/cyberatak-na-rzadowe-sieci-informatyczne-w-kanadzie-hakerzy-uzyskali-dostep-do-125-tys",
+      "media": [],
+      "url": "https://x.com/PAPinformacje/status/2128049634798948557"
+    },
+    {
+      "id": "2128049276194541734",
+      "author": "PAPinformacje",
+      "timestamp": "2026-12-02T08:50:59Z",
+      "content": "Sikorski w Brukseli: powinniśmy przewidywać sposoby neutralizacji zagrożeń 👇\n#PAPInformacje \nhttps://www.pap.pl/aktualnosci/sikorski-w-brukseli-powinnismy-przewidywac-sposoby-neutralizacji-zagrozen",
+      "media": [],
+      "url": "https://x.com/PAPinformacje/status/2128049276194541734"
     }
   ]
 }
