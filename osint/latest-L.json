@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-02T11:06Z",
+  "generated_utc": "2026-12-02T13:17Z",
   "version": 4.0,
-  "instance": "A",
+  "instance": "B",
   "list": "brak",
   "groups_checked": [
     "(from:DowOperSZ OR from:RCB_RP OR from:PAPinformacje) within_time:45m"
@@ -20,12 +20,12 @@
   "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404, uzyto Arturro43/worldwatch, plik nie istnieje), wykonano fallback 45min",
   "items": [
     {
-      "id": "2128072488307540309",
+      "id": "2128105148421705963",
       "author": "PAPinformacje",
-      "timestamp": "2026-12-02T10:23:13Z",
-      "content": "Żurek o inwigilacji Pegasusem: śledzono m,in. najbliższych Donalda Tuska\n#PAPinformacje \nhttps://www.pap.pl/aktualnosci/zurek-pegasusem-inwigilowano-min-radoslawa-sikorskiego-oraz-najblizszych-donalda-tuska",
+      "timestamp": "2026-12-02T12:33:00Z",
+      "content": "Wybuch w instytucie badawczym w Warszawie. Są poszkodowani ⤵️\n#PAPInformacje \nhttps://www.pap.pl/aktualnosci/wybuch-w-instytucie-badawczym-w-warszawie-sa-poszkodowani",
       "media": [],
-      "url": "https://x.com/PAPinformacje/status/2128072488307540309"
+      "url": "https://x.com/PAPinformacje/status/2128105148421705963"
     }
   ]
 }
