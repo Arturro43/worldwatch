@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-02T15:11Z",
+  "generated_utc": "2026-12-02T16:12Z",
   "version": 4.0,
   "instance": "B",
   "list": "brak",
@@ -14,26 +14,18 @@
   "handles_not_checked": [],
   "searches": {
     "from:DowOperSZ within_time:45m": 0,
-    "from:RCB_RP within_time:45m": 0,
-    "from:PAPinformacje within_time:45m": 2
+    "from:RCB_RP within_time:45m": 1,
+    "from:PAPinformacje within_time:45m": 0
   },
   "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404, uzyto Arturro43/worldwatch, plik nie istnieje), wykonano fallback 45min",
   "items": [
     {
-      "id": "2128144495711834353",
-      "author": "PAPinformacje",
-      "timestamp": "2026-12-02T15:09:21Z",
-      "content": "Rada Polityki Pieniężnej nie zmieniła stóp procentowych\n#PAPinformacje\nhttps://www.pap.pl/aktualnosci/rada-polityki-pienieznej-zdecydowala-ws-stop-procentowych-0",
-      "media": [],
-      "url": "https://x.com/PAPinformacje/status/2128144495711834353"
-    },
-    {
-      "id": "2128137675295301902",
-      "author": "PAPinformacje",
-      "timestamp": "2026-12-02T14:42:15Z",
-      "content": "RPP nie zmieniła stóp procentowych, stopa referencyjna nadal wynosi 3,75 proc. (PAP)\n#PAPinformacje",
-      "media": ["https://video.twimg.com/tweet_video/HYip7dsW8AAPahc.mp4"],
-      "url": "https://x.com/PAPinformacje/status/2128137675295301902"
+      "id": "2128160055031992790",
+      "author": "RCB_RP",
+      "timestamp": "2026-12-02T16:11:11Z",
+      "content": "‼️Uwaga! Alert RCB‼️\n\n\"ĆWICZENIA: Jutro (03.12) w godz. 08:00-15:00 na terenie powiatu strzeleckiego odbędzie się trening systemu alarmowania z wykorzystaniem syren. Zachowaj spokój.\"\n\nAlert RCB został wysłany do odbiorców na terenie powiatu strzeleckiego (woj. opolskie).",
+      "media": ["https://pbs.twimg.com/media/HYi-R4fWoAAlqE6.jpg"],
+      "url": "https://x.com/RCB_RP/status/2128160055031992790"
     }
   ]
 }
