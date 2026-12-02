@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-02T19:31Z",
+  "generated_utc": "2026-12-02T20:11Z",
   "version": 4.0,
   "instance": "A",
   "list": "brak",
@@ -15,20 +15,8 @@
   "searches": {
     "from:DowOperSZ within_time:45m": 0,
     "from:RCB_RP within_time:45m": 0,
-    "from:PAPinformacje within_time:45m": 1
+    "from:PAPinformacje within_time:45m": 0
   },
   "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404, uzyto Arturro43/worldwatch, plik nie istnieje), wykonano fallback 45min",
-  "items": [
-    {
-      "post_id": "2128205643706507280",
-      "handle": "PAPinformacje",
-      "posted_utc": "2026-12-02T19:12Z",
-      "text": "Hipotermia, czyli zagrażający życiu stan skrajnego wychłodzenia organizmu, może pojawić się już po 15-20 minutach spędzonych w lodowatej wodzie i kilku-kilkunastu godzinach \"na lądzie\" - powiedział PAP Sylweriusz Kosiński – specjalista anestezjologii i intensywnej terapii, naczelny lekarz TOPR. Dodał, że najlepszą profilaktyką hipotermii jest unikanie przegrzania podczas aktywności fizycznej na świeżym powietrzu.",
-      "category": "zdrowie",
-      "urgency_hint": "informacyjny",
-      "confidence": "wysoka",
-      "location": "Polska",
-      "media": "wideo"
-    }
-  ]
+  "items": []
 }
