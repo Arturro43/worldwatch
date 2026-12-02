@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-02T07:15Z",
+  "generated_utc": "2026-12-02T08:10Z",
   "version": 4.0,
   "instance": "B",
   "list": "brak",
@@ -13,24 +13,21 @@
   ],
   "handles_not_checked": [],
   "searches": {
-    "from:DowOperSZ within_time:45m": 1,
-    "from:RCB_RP within_time:45m": 0,
+    "from:DowOperSZ within_time:45m": 0,
+    "from:RCB_RP within_time:45m": 1,
     "from:PAPinformacje within_time:45m": 0
   },
   "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404, uzyto Arturro43/worldwatch, plik nie istnieje), wykonano fallback 45min",
   "items": [
     {
-      "id": "2128018553538216391",
-      "author": "DowOperSZ",
-      "timestamp": "2026-12-02T06:48:54Z",
-      "content": "Cho\u0107 misja Polskiego Kontyngentu Wojskowego w Republice Liba\u0144skiej \ud83c\uddf1\ud83c\udde7 dobiega ko\u0144ca, \u017co\u0142nierze XIII zmiany #PKWUNIFIL \ud83c\uddf5\ud83c\uddf1 udowadniaj\u0105, \u017ce profesjonalizm i zaanga\u017cowanie nie maj\u0105 terminu wa\u017cno\u015bci. Ka\u017cdy dzie\u0144 w rejonie odpowiedzialno\u015bci to nieustanna, wymagaj\u0105ca s\u0142u\u017cba na rzecz pokoju i stabilizacji w po\u0142udniowym Libanie.\n\nPolskie za\u0142ogi niezmiennie zaznaczaj\u0105 swoj\u0105 obecno\u015b\u0107 w terenie, prowadz\u0105c regularne patrole wzd\u0142u\u017c tzw. niebieskiej linii. Spotykaj\u0105 si\u0119 z lokaln\u0105 spo\u0142eczno\u015bci\u0105 oraz realizuj\u0105 jedno z najwa\u017cniejszych aktualnie zada\u0144 misji \u2013 bezpieczne konwojowanie transport\u00f3w z pomoc\u0105 humanitarn\u0105 i \u017cywno\u015bci\u0105, dzi\u0119ki kt\u00f3rym niezb\u0119dne wsparcie dociera tam, gdzie jest najbardziej potrzebne.\n\nObecno\u015b\u0107 bia\u0142o-czerwonej \ud83c\uddf5\ud83c\uddf1 flagi w rejonie operacji to wyra\u017any sygna\u0142 dla lokalnej spo\u0142eczno\u015bci oraz sojusznik\u00f3w, \u017ce #WojskoPolskie wywi\u0105zuje si\u0119 ze swoich zobowi\u0105za\u0144 w stu procentach \u2013 od pierwszego do ostatniego dnia zmiany.\n\n#Po\u0142\u0105czeniDlaBezpiecze\u0144stwa\ud83e\udd1d#JointForSecurity",
+      "id": "2128029606858969535",
+      "author": "RCB_RP",
+      "timestamp": "2026-12-02T07:32:49Z",
+      "content": "🌫️ Dziś, 2 grudnia, prognozowana jest zła jakość powietrza w powiecie krakowskim, oświęcimskim oraz nowotarskim z wyłączeniem gminy Rabki-Zdrój (woj. małopolskie)\n\n🏠 Ogranicz przebywanie na zewnątrz.\n🏃 Unikaj wysiłku fizycznego na świeżym powietrzu.\n🪟 Ogranicz wietrzenie pomieszczeń.\n🚌 W miarę możliwości wybieraj komunikację publiczną.\n\n🌐 Aktualną jakość powietrza w swojej okolicy możesz sprawdzić na stronie:",
       "media": [
-        "https://pbs.twimg.com/media/HYg887jXcAAq_U2.jpg",
-        "https://pbs.twimg.com/media/HYg8_cJW4AEVdsf.jpg",
-        "https://pbs.twimg.com/media/HYg9FcjXAAArZSv.jpg",
-        "https://pbs.twimg.com/media/HYg9Gz_WwAAmoqF.jpg"
+        "https://pbs.twimg.com/media/HYhHouVW4AAn4vk.jpg"
       ],
-      "url": "https://x.com/DowOperSZ/status/2128018553538216391"
+      "url": "https://x.com/RCB_RP/status/2128029606858969535"
     }
   ]
 }
