@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-02T13:17Z",
+  "generated_utc": "2026-12-02T15:10Z",
   "version": 4.0,
-  "instance": "B",
+  "instance": "A",
   "list": "brak",
   "groups_checked": [
     "(from:DowOperSZ OR from:RCB_RP OR from:PAPinformacje) within_time:45m"
@@ -15,17 +15,25 @@
   "searches": {
     "from:DowOperSZ within_time:45m": 0,
     "from:RCB_RP within_time:45m": 0,
-    "from:PAPinformacje within_time:45m": 1
+    "from:PAPinformacje within_time:45m": 2
   },
   "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404, uzyto Arturro43/worldwatch, plik nie istnieje), wykonano fallback 45min",
   "items": [
     {
-      "id": "2128105148421705963",
+      "id": "2128144495711834353",
       "author": "PAPinformacje",
-      "timestamp": "2026-12-02T12:33:00Z",
-      "content": "Wybuch w instytucie badawczym w Warszawie. Są poszkodowani ⤵️\n#PAPInformacje \nhttps://www.pap.pl/aktualnosci/wybuch-w-instytucie-badawczym-w-warszawie-sa-poszkodowani",
+      "timestamp": "2026-12-02T15:09:21Z",
+      "content": "Rada Polityki Pieniężnej nie zmieniła stóp procentowych\n#PAPinformacje\nhttps://www.pap.pl/aktualnosci/rada-polityki-pienieznej-zdecydowala-ws-stop-procentowych-0",
       "media": [],
-      "url": "https://x.com/PAPinformacje/status/2128105148421705963"
+      "url": "https://x.com/PAPinformacje/status/2128144495711834353"
+    },
+    {
+      "id": "2128137675295301902",
+      "author": "PAPinformacje",
+      "timestamp": "2026-12-02T14:42:15Z",
+      "content": "RPP nie zmieniła stóp procentowych, stopa referencyjna nadal wynosi 3,75 proc. (PAP)\n#PAPinformacje",
+      "media": ["https://video.twimg.com/tweet_video/HYip7dsW8AAPahc.mp4"],
+      "url": "https://x.com/PAPinformacje/status/2128137675295301902"
     }
   ]
 }
