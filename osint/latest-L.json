@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-02T05:06Z",
+  "generated_utc": "2026-12-02T06:06Z",
   "version": 4.0,
-  "instance": "B",
+  "instance": "A",
   "list": "brak",
   "groups_checked": [
     "(from:DowOperSZ OR from:RCB_RP OR from:PAPinformacje) within_time:45m"
@@ -14,9 +14,26 @@
   "handles_not_checked": [],
   "searches": {
     "from:DowOperSZ within_time:45m": 0,
-    "from:RCB_RP within_time:45m": 0,
-    "from:PAPinformacje within_time:45m": 0
+    "from:RCB_RP within_time:45m": 1,
+    "from:PAPinformacje within_time:45m": 1
   },
   "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404, uzyto Arturro43/worldwatch, plik nie istnieje), wykonano fallback 45min",
-  "items": []
+  "items": [
+    {
+      "id": "2128006018424623392",
+      "author": "RCB_RP",
+      "timestamp": "2026-12-02T05:59:05Z",
+      "content": "‼️Uwaga! Alert RCB‼️\n\n„ĆWICZENIA: Dziś (02.12) w godz. 09:00-11:00 na terenie miasta Gliwice odbędzie się trening systemu alarmowania z wykorzystaniem syren. Zachowaj spokój.” \n\nAlert RCB został wysłany do odbiorców na terenie miasta Gliwice (woj. śląskie).",
+      "media": ["https://pbs.twimg.com/media/HYgyHFpXcAAlgp9.jpg"],
+      "url": "https://x.com/RCB_RP/status/2128006018424623392"
+    },
+    {
+      "id": "2128005463824384034",
+      "author": "PAPinformacje",
+      "timestamp": "2026-12-02T05:56:53Z",
+      "content": "Barbórka i tradycje górnicze na liście UNESCO [WIDEO]\n#PAPinformacje \nhttps://www.pap.pl/aktualnosci/chiny-barborka-i-tradycje-gornicze-na-liscie-niematerialnego-dziedzictwa-unesco",
+      "media": [],
+      "url": "https://x.com/PAPinformacje/status/2128005463824384034"
+    }
+  ]
 }
