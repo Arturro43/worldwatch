@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-03T19:10Z",
+  "generated_utc": "2026-12-03T19:24Z",
   "version": 4.0,
-  "instance": "A",
+  "instance": "B",
   "list": "brak",
   "groups_checked": [
     "(from:DowOperSZ OR from:RCB_RP OR from:PAPinformacje) within_time:45m"
@@ -15,20 +15,8 @@
   "searches": {
     "from:DowOperSZ within_time:45m": 0,
     "from:RCB_RP within_time:45m": 0,
-    "from:PAPinformacje within_time:45m": 1
+    "from:PAPinformacje within_time:45m": 0
   },
   "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404, Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min",
-  "items": [
-    {
-      "post_id": "2128552934954975364",
-      "handle": "PAPinformacje",
-      "posted_utc": "2026-12-03T18:12:20Z",
-      "text": "Sejm uchwalił ustawę, która zamraża ceny gazu ziemnego w 2027 r. dla odbiorców chronionych, w tym gospodarstw domowych. (PAP) #PAPInformacje",
-      "category": "polityka",
-      "urgency_hint": "dziennik",
-      "confidence": "wysoka",
-      "location": "Polska",
-      "media": "wideo"
-    }
-  ]
+  "items": []
 }
