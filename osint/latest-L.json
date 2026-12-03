@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-03T19:24Z",
+  "generated_utc": "2026-12-03T20:06Z",
   "version": 4.0,
-  "instance": "B",
+  "instance": "A",
   "list": "brak",
   "groups_checked": [
     "(from:DowOperSZ OR from:RCB_RP OR from:PAPinformacje) within_time:45m"
