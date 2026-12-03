@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-03T18:10Z",
+  "generated_utc": "2026-12-03T19:10Z",
   "version": 4.0,
-  "instance": "B",
+  "instance": "A",
   "list": "brak",
   "groups_checked": [
     "(from:DowOperSZ OR from:RCB_RP OR from:PAPinformacje) within_time:45m"
@@ -15,39 +15,20 @@
   "searches": {
     "from:DowOperSZ within_time:45m": 0,
     "from:RCB_RP within_time:45m": 0,
-    "from:PAPinformacje within_time:45m": 3
+    "from:PAPinformacje within_time:45m": 1
   },
   "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404, Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min",
   "items": [
     {
-      "post_id": "2128547646050550062",
+      "post_id": "2128552934954975364",
       "handle": "PAPinformacje",
-      "posted_utc": "2026-12-03T17:51:19Z",
-      "text": "Sejm uchwalił nowelizację znoszącą dwukadencyjność w samorządach (PAP) #PAPInformacje",
+      "posted_utc": "2026-12-03T18:12:20Z",
+      "text": "Sejm uchwalił ustawę, która zamraża ceny gazu ziemnego w 2027 r. dla odbiorców chronionych, w tym gospodarstw domowych. (PAP) #PAPInformacje",
       "category": "polityka",
       "urgency_hint": "dziennik",
       "confidence": "wysoka",
       "location": "Polska",
       "media": "wideo"
-    },
-    {
-      "post_id": "2128544274455077019",
-      "handle": "PAPinformacje",
-      "posted_utc": "2026-12-03T17:37:56Z",
-      "text": "Sikorski dla PAP: wystąpiliśmy o agrément dla kandydata na ambasadora przy Stolicy Apostolskiej ↩ #PAPInformacje",
-      "category": "polityka",
-      "urgency_hint": "dziennik",
-      "confidence": "wysoka"
-    },
-    {
-      "post_id": "2128543794849350016",
-      "handle": "PAPinformacje",
-      "posted_utc": "2026-12-03T17:36:01Z",
-      "text": "Kraków. Policjant Artur Morański wyszedł ze szpitala ↩ #PAPInformacje",
-      "category": "bezpieczeństwo",
-      "urgency_hint": "dziennik",
-      "confidence": "wysoka",
-      "location": "Kraków"
     }
   ]
 }
