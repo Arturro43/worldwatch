@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-03T05:07Z",
+  "generated_utc": "2026-12-03T07:08Z",
   "version": 4.0,
-  "instance": "B",
+  "instance": "A",
   "list": "brak",
   "groups_checked": [
     "(from:DowOperSZ OR from:RCB_RP OR from:PAPinformacje) within_time:45m"
@@ -15,8 +15,16 @@
   "searches": {
     "from:DowOperSZ within_time:45m": 0,
     "from:RCB_RP within_time:45m": 0,
-    "from:PAPinformacje within_time:45m": 0
+    "from:PAPinformacje within_time:45m": 1
   },
   "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404, uzyto Arturro43/worldwatch, plik nie istnieje), wykonano fallback 45min",
-  "items": []
+  "items": [
+    {
+      "id": "2128379793322496109",
+      "author": "PAPinformacje",
+      "text": "IMGW ostrzega przed marznącymi opadami i gołoledzią w 14 województwach\n#PAPinformacje  \nhttps://www.pap.pl/aktualnosci/imgw-ostrzega-przed-marznacymi-opadami-i-gololedzia-w-14-wojewodztwach-0",
+      "timestamp": "Thu, 03 Dec 2026 06:44:20 GMT",
+      "url": "https://x.com/PAPinformacje/status/2128379793322496109"
+    }
+  ]
 }
