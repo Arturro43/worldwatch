@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-03T13:17Z",
+  "generated_utc": "2026-12-03T14:20Z",
   "version": 4.0,
   "instance": "B",
   "list": "brak",
@@ -15,16 +15,30 @@
   "searches": {
     "from:DowOperSZ within_time:45m": 0,
     "from:RCB_RP within_time:45m": 0,
-    "from:PAPinformacje within_time:45m": 1
+    "from:PAPinformacje within_time:45m": 3
   },
   "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404, Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min",
   "items": [
     {
-      "id": "2128468173678592146",
+      "id": "2128489551718957326",
       "author": "PAPinformacje",
-      "text": "\u201eWsz\u0119dzie tam, gdzie s\u0105 rosyjskie interesy, Ukrai\u0144cy potrafi\u0105 wywo\u0142a\u0107 chaos\u201d. Kij\u00f3w otworzy\u0142 nowy front daleko od swoich granic\n#PAPinformacje \nhttps://www.pap.pl/aktualnosci/wszedzie-tam-gdzie-sa-rosyjskie-interesy-ukraincy-potrafia-wywolac-chaos-kijow-otworzyl",
-      "timestamp": "Thu, 03 Dec 2026 12:35:32 GMT",
-      "url": "https://x.com/PAPinformacje/status/2128468173678592146"
+      "text": "Marine Le Pen: wycofam si\u0119 z uznania Palestyny, je\u015bli wygram wybory prezydenckie \u2935\ufe0f\n#PAPInformacje \nhttps://www.pap.pl/aktualnosci/marine-le-pen-wycofam-sie-z-uznania-palestyny-jesli-wygram-wybory-prezydenckie",
+      "timestamp": "Thu, 03 Dec 2026 14:00:29 GMT",
+      "url": "https://x.com/PAPinformacje/status/2128489551718957326"
+    },
+    {
+      "id": "2128489496668729556",
+      "author": "PAPinformacje",
+      "text": "S\u0105d Najwy\u017cszy pozostawi\u0142 bez rozpoznania kasacj\u0119 w zakresie wyroku uniewinniaj\u0105cego ws. zab\u00f3jstwa gen. Marka Papa\u0142y w 1998 r. z powodu wniesienia jej po terminie. (PAP)\n#PAPinformacje",
+      "timestamp": "Thu, 03 Dec 2026 14:00:16 GMT",
+      "url": "https://x.com/PAPinformacje/status/2128489496668729556"
+    },
+    {
+      "id": "2128489300744667381",
+      "author": "PAPinformacje",
+      "text": "Nowo\u015b\u0107 w poci\u0105gach Pendolino. Pasa\u017cerowie b\u0119d\u0105 mogli odprawi\u0107 si\u0119 zdalnie \u2935\ufe0f\n#PAPInformacje \nhttps://www.pap.pl/aktualnosci/nowosc-w-pociagach-pendolino-pasazerowie-beda-mogli-odprawic-sie-zdalnie",
+      "timestamp": "Thu, 03 Dec 2026 13:59:29 GMT",
+      "url": "https://x.com/PAPinformacje/status/2128489300744667381"
     }
   ]
 }
