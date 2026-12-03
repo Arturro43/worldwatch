@@ -1,10 +1,10 @@
 {
-  "generated_utc": "2026-12-03T11:10Z",
+  "generated_utc": "2026-12-03T12:10Z",
   "version": 4.0,
-  "instance": "B",
+  "instance": "A",
   "list": "brak",
   "groups_checked": [
-    "(from:DowOperSZ OR from:RCB_RP OR from:PAPinformacje) within_time:45m"
+    "(from:DowOperSZ OR from:RCB_RP OR from:PAPinformacje) since:2026-12-03_11:24:00_UTC"
   ],
   "handles_checked": [
     "DowOperSZ",
@@ -13,25 +13,60 @@
   ],
   "handles_not_checked": [],
   "searches": {
-    "from:DowOperSZ within_time:45m": 0,
-    "from:RCB_RP within_time:45m": 0,
-    "from:PAPinformacje within_time:45m": 2
+    "from:DowOperSZ since:2026-12-03_11:24:00_UTC": 0,
+    "from:RCB_RP since:2026-12-03_11:24:00_UTC": 0,
+    "from:PAPinformacje since:2026-12-03_11:24:00_UTC": 7
   },
   "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404, uzyto Arturro43/worldwatch, plik nie istnieje), wykonano fallback 45min",
   "items": [
     {
-      "id": "2128445067602137275",
+      "id": "2128457998909792440",
       "author": "PAPinformacje",
-      "text": "Frekwencja na mszach i liczba przyst\u0119puj\u0105cych do komunii lekko wzros\u0142y\n#PAPinformacje \nhttps://www.pap.pl/aktualnosci/rocznik-kosciola-2025-frekwencja-na-mszach-i-liczba-przystepujacych-do-komunii-lekko",
-      "timestamp": "Thu, 03 Dec 2026 11:03:43 GMT",
-      "url": "https://x.com/PAPinformacje/status/2128445067602137275"
+      "text": "Rozpocz\u0105\u0142 si\u0119 proces ws. Collegium Humanum. W\u015br\u00f3d oskar\u017conych rektorzy uczelni, wyk\u0142adowcy i politycy \u21a9\ufe0f\n#PAPInformacje \nhttps://www.pap.pl/aktualnosci/rozpoczal-sie-proces-ws-collegium-humanum-wsrod-oskarzonych-rektorzy-uczelni-wykladowcy",
+      "timestamp": "Thu, 03 Dec 2026 11:55:06 GMT",
+      "url": "https://x.com/PAPinformacje/status/2128457998909792440"
     },
     {
-      "id": "2128437751909630135",
+      "id": "2128453100642205721",
       "author": "PAPinformacje",
-      "text": "Pi\u0142karski PP. Trener pi\u0142karzy Polonii Warszawa: Rak\u00f3w by\u0142 lepszy, ale wielkie brawa dla mojej dru\u017cyny za awans\n#PAPinformacje  \nhttps://www.pap.pl/aktualnosci/pilkarski-pp-stokowiec-rakow-byl-lepszy-ale-wielkie-brawa-dla-mojej-druzyny-za-awans",
-      "timestamp": "Thu, 03 Dec 2026 10:34:39 GMT",
-      "url": "https://x.com/PAPinformacje/status/2128437751909630135"
+      "text": "Rafa\u0142 Komarewicz opuszcza koalicj\u0119 rz\u0105dz\u0105c\u0105. \"Dalsza wsp\u00f3\u0142praca by\u0142aby trudna\" \u21a9\ufe0f\n#PAPInformacje \nhttps://www.pap.pl/aktualnosci/rafal-komarewicz-opuszcza-koalicje-rzadzaca-dalsza-wspolpraca-bylaby-trudna",
+      "timestamp": "Thu, 03 Dec 2026 11:35:38 GMT",
+      "url": "https://x.com/PAPinformacje/status/2128453100642205721"
+    },
+    {
+      "id": "2128452479683592264",
+      "author": "PAPinformacje",
+      "text": "Losowanie eliminacji ME 2028. Polscy pi\u0142karze poznaj\u0105 w niedziel\u0119 swoich rywali \u21a9\ufe0f\n#PAPInformacje \nhttps://www.pap.pl/aktualnosci/losowanie-eliminacji-me-2028-polscy-pilkarze-poznaja-w-niedziele-swoich-rywali",
+      "timestamp": "Thu, 03 Dec 2026 11:33:10 GMT",
+      "url": "https://x.com/PAPinformacje/status/2128452479683592264"
+    },
+    {
+      "id": "2128452222195237260",
+      "author": "PAPinformacje",
+      "text": "Warszawa. Szklanka na ulicach, chodniki jak lodowiska. Ratusz apeluje o ostro\u017cno\u015b\u0107 \u21a9\ufe0f\n#PAPInformacje \nhttps://www.pap.pl/aktualnosci/warszawa-szklanka-na-ulicach-chodniki-jak-lodowiska-ratusz-apeluje-o-ostroznosc",
+      "timestamp": "Thu, 03 Dec 2026 11:32:09 GMT",
+      "url": "https://x.com/PAPinformacje/status/2128452222195237260"
+    },
+    {
+      "id": "2128452094399070595",
+      "author": "PAPinformacje",
+      "text": "Szef MSZ w Szwajcarii: Rosja \u0142amie wszystkie zasady OBWE \u21a9\ufe0f\n#PAPInformacje \nhttps://www.pap.pl/aktualnosci/szef-msz-w-szwajcarii-rosja-lamie-wszystkie-zasady-obwe",
+      "timestamp": "Thu, 03 Dec 2026 11:31:38 GMT",
+      "url": "https://x.com/PAPinformacje/status/2128452094399070595"
+    },
+    {
+      "id": "2128451484689817904",
+      "author": "PAPinformacje",
+      "text": "Pa\u0144stwa UE porozumia\u0142y si\u0119 w sprawie zwolnienia Polski z wk\u0142adu solidarno\u015bciowego w ramach paktu migracyjnego na 2027 rok. (PAP)\n#PAPInformacje",
+      "timestamp": "Thu, 03 Dec 2026 11:29:13 GMT",
+      "url": "https://x.com/PAPinformacje/status/2128451484689817904"
+    },
+    {
+      "id": "2128451307036090466",
+      "author": "PAPinformacje",
+      "text": "Minister Energii: w pi\u0105tek litr benzyny 95 ma kosztowa\u0107 nie wi\u0119cej ni\u017c 5,99 z\u0142, benzyny 98 \u2013 6,63 z\u0142, a diesla - 7,28 z\u0142. (PAP)\n#PAPInformacje",
+      "timestamp": "Thu, 03 Dec 2026 11:28:30 GMT",
+      "url": "https://x.com/PAPinformacje/status/2128451307036090466"
     }
   ]
 }
