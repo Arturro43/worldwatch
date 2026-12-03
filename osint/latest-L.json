@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-03T18:09Z",
+  "generated_utc": "2026-12-03T18:10Z",
   "version": 4.0,
-  "instance": "A",
+  "instance": "B",
   "list": "brak",
   "groups_checked": [
     "(from:DowOperSZ OR from:RCB_RP OR from:PAPinformacje) within_time:45m"
@@ -34,7 +34,7 @@
       "post_id": "2128544274455077019",
       "handle": "PAPinformacje",
       "posted_utc": "2026-12-03T17:37:56Z",
-      "text": "Sikorski dla PAP: wystąpiliśmy o agrément dla kandydata na ambasadora przy Stolicy Apostolskiej ↩️ #PAPInformacje",
+      "text": "Sikorski dla PAP: wystąpiliśmy o agrément dla kandydata na ambasadora przy Stolicy Apostolskiej ↩ #PAPInformacje",
       "category": "polityka",
       "urgency_hint": "dziennik",
       "confidence": "wysoka"
@@ -43,7 +43,7 @@
       "post_id": "2128543794849350016",
       "handle": "PAPinformacje",
       "posted_utc": "2026-12-03T17:36:01Z",
-      "text": "Kraków. Policjant Artur Morański wyszedł ze szpitala ↩️ #PAPInformacje",
+      "text": "Kraków. Policjant Artur Morański wyszedł ze szpitala ↩ #PAPInformacje",
       "category": "bezpieczeństwo",
       "urgency_hint": "dziennik",
       "confidence": "wysoka",
