@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-03T20:06Z",
+  "generated_utc": "2026-12-03T22:10Z",
   "version": 4.0,
-  "instance": "A",
+  "instance": "B",
   "list": "brak",
   "groups_checked": [
     "(from:DowOperSZ OR from:RCB_RP OR from:PAPinformacje) within_time:45m"
@@ -15,8 +15,21 @@
   "searches": {
     "from:DowOperSZ within_time:45m": 0,
     "from:RCB_RP within_time:45m": 0,
-    "from:PAPinformacje within_time:45m": 0
+    "from:PAPinformacje within_time:45m": 1
   },
   "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404, Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min",
-  "items": []
+  "items": [
+    {
+      "post_id": "2128607711336206495",
+      "handle": "PAPinformacje",
+      "posted_utc": "2026-12-03T21:50Z",
+      "text": "📌 Reprezentacje Turcji, Rumunii i Algierii będą rywalami polskich siatkarzy w fazie grupowej mistrzostw świata, które w 2027 roku odbędą się w Polsce. Losowanie odbyło się w czwartek w Kopalni Soli w Wieliczce. Mistrzostwa świata rozegrane zostaną w dniach 9 - 26 września 2027 roku w Gdańsku, gdzie fazę grupową rozegrają Polacy, Katowicach, Olsztynie, Łodzi oraz Krakowie, gdzie zaplanowano mecze o medale.",
+      "category": "sport",
+      "urgency_hint": "niska",
+      "confidence": "wysoka",
+      "location": "Polska",
+      "cluster": "siatkowka-ms-2027",
+      "media": "wideo"
+    }
+  ]
 }
