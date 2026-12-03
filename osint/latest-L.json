@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-03T09:09Z",
+  "generated_utc": "2026-12-03T11:10Z",
   "version": 4.0,
   "instance": "B",
   "list": "brak",
@@ -14,17 +14,24 @@
   "handles_not_checked": [],
   "searches": {
     "from:DowOperSZ within_time:45m": 0,
-    "from:RCB_RP within_time:45m": 1,
-    "from:PAPinformacje within_time:45m": 0
+    "from:RCB_RP within_time:45m": 0,
+    "from:PAPinformacje within_time:45m": 2
   },
   "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404, uzyto Arturro43/worldwatch, plik nie istnieje), wykonano fallback 45min",
   "items": [
     {
-      "id": "2128408734343045518",
-      "author": "RCB_RP",
-      "text": "\u2757\uFE0FUwaga! Alert RCB\u2757\uFE0F\n\n\"KOMUNIKAT: Dzi\u015b (03.12) prognozowana z\u0142a jako\u015b\u0107 powietrza - SMOG (py\u0142 zawieszony - PM10). Je\u015bli mo\u017cesz, unikaj aktywno\u015bci na zewn\u0105trz i nie wietrz pomieszcze\u0144.\"\n\nAlert RCB zosta\u0142 wys\u0142any do odbiorc\u00f3w na terenie powiatu kieleckiego (woj. \u015bwi\u0119tokrzyskie).",
-      "timestamp": "Thu, 03 Dec 2026 08:39:20 GMT",
-      "url": "https://x.com/RCB_RP/status/2128408734343045518"
+      "id": "2128445067602137275",
+      "author": "PAPinformacje",
+      "text": "Frekwencja na mszach i liczba przyst\u0119puj\u0105cych do komunii lekko wzros\u0142y\n#PAPinformacje \nhttps://www.pap.pl/aktualnosci/rocznik-kosciola-2025-frekwencja-na-mszach-i-liczba-przystepujacych-do-komunii-lekko",
+      "timestamp": "Thu, 03 Dec 2026 11:03:43 GMT",
+      "url": "https://x.com/PAPinformacje/status/2128445067602137275"
+    },
+    {
+      "id": "2128437751909630135",
+      "author": "PAPinformacje",
+      "text": "Pi\u0142karski PP. Trener pi\u0142karzy Polonii Warszawa: Rak\u00f3w by\u0142 lepszy, ale wielkie brawa dla mojej dru\u017cyny za awans\n#PAPinformacje  \nhttps://www.pap.pl/aktualnosci/pilkarski-pp-stokowiec-rakow-byl-lepszy-ale-wielkie-brawa-dla-mojej-druzyny-za-awans",
+      "timestamp": "Thu, 03 Dec 2026 10:34:39 GMT",
+      "url": "https://x.com/PAPinformacje/status/2128437751909630135"
     }
   ]
 }
