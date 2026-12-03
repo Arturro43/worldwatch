@@ -1,10 +1,10 @@
 {
-  "generated_utc": "2026-12-03T12:10Z",
+  "generated_utc": "2026-12-03T12:13Z",
   "version": 4.0,
-  "instance": "A",
+  "instance": "B",
   "list": "brak",
   "groups_checked": [
-    "(from:DowOperSZ OR from:RCB_RP OR from:PAPinformacje) since:2026-12-03_11:24:00_UTC"
+    "(from:DowOperSZ OR from:RCB_RP OR from:PAPinformacje) within_time:45m"
   ],
   "handles_checked": [
     "DowOperSZ",
@@ -13,58 +13,65 @@
   ],
   "handles_not_checked": [],
   "searches": {
-    "from:DowOperSZ since:2026-12-03_11:24:00_UTC": 0,
-    "from:RCB_RP since:2026-12-03_11:24:00_UTC": 0,
-    "from:PAPinformacje since:2026-12-03_11:24:00_UTC": 7
+    "from:DowOperSZ within_time:45m": 0,
+    "from:RCB_RP within_time:45m": 0,
+    "from:PAPinformacje within_time:45m": 8
   },
   "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404, uzyto Arturro43/worldwatch, plik nie istnieje), wykonano fallback 45min",
   "items": [
     {
+      "id": "2128461845732458707",
+      "author": "PAPinformacje",
+      "text": "Miał szykować zamach na placówkę dla osób z niepełnosprawnościami. 14-latek zatrzymany przez ABW ↩\ufe0f\n#PAPInformacje \nhttps://www.pap.pl/aktualnosci/mial-szykowac-zamach-na-placowke-dla-osob-z-niepelnosprawnosciami-14-latek-zatrzymany",
+      "timestamp": "Thu, 03 Dec 2026 12:10:23 GMT",
+      "url": "https://x.com/PAPinformacje/status/2128461845732458707"
+    },
+    {
       "id": "2128457998909792440",
       "author": "PAPinformacje",
-      "text": "Rozpocz\u0105\u0142 si\u0119 proces ws. Collegium Humanum. W\u015br\u00f3d oskar\u017conych rektorzy uczelni, wyk\u0142adowcy i politycy \u21a9\ufe0f\n#PAPInformacje \nhttps://www.pap.pl/aktualnosci/rozpoczal-sie-proces-ws-collegium-humanum-wsrod-oskarzonych-rektorzy-uczelni-wykladowcy",
+      "text": "Rozpoczął się proces ws. Collegium Humanum. Wśród oskarżonych rektorzy uczelni, wykładowcy i politycy ↩\ufe0f\n#PAPInformacje \nhttps://www.pap.pl/aktualnosci/rozpoczal-sie-proces-ws-collegium-humanum-wsrod-oskarzonych-rektorzy-uczelni-wykladowcy",
       "timestamp": "Thu, 03 Dec 2026 11:55:06 GMT",
       "url": "https://x.com/PAPinformacje/status/2128457998909792440"
     },
     {
       "id": "2128453100642205721",
       "author": "PAPinformacje",
-      "text": "Rafa\u0142 Komarewicz opuszcza koalicj\u0119 rz\u0105dz\u0105c\u0105. \"Dalsza wsp\u00f3\u0142praca by\u0142aby trudna\" \u21a9\ufe0f\n#PAPInformacje \nhttps://www.pap.pl/aktualnosci/rafal-komarewicz-opuszcza-koalicje-rzadzaca-dalsza-wspolpraca-bylaby-trudna",
+      "text": "Rafał Komarewicz opuszcza koalicję rządzącą. \"Dalsza współpraca byłaby trudna\" ↩\ufe0f\n#PAPInformacje \nhttps://www.pap.pl/aktualnosci/rafal-komarewicz-opuszcza-koalicje-rzadzaca-dalsza-wspolpraca-bylaby-trudna",
       "timestamp": "Thu, 03 Dec 2026 11:35:38 GMT",
       "url": "https://x.com/PAPinformacje/status/2128453100642205721"
     },
     {
       "id": "2128452479683592264",
       "author": "PAPinformacje",
-      "text": "Losowanie eliminacji ME 2028. Polscy pi\u0142karze poznaj\u0105 w niedziel\u0119 swoich rywali \u21a9\ufe0f\n#PAPInformacje \nhttps://www.pap.pl/aktualnosci/losowanie-eliminacji-me-2028-polscy-pilkarze-poznaja-w-niedziele-swoich-rywali",
+      "text": "Losowanie eliminacji ME 2028. Polscy piłkarze poznają w niedzielę swoich rywali ↩\ufe0f\n#PAPInformacje \nhttps://www.pap.pl/aktualnosci/losowanie-eliminacji-me-2028-polscy-pilkarze-poznaja-w-niedziele-swoich-rywali",
       "timestamp": "Thu, 03 Dec 2026 11:33:10 GMT",
       "url": "https://x.com/PAPinformacje/status/2128452479683592264"
     },
     {
       "id": "2128452222195237260",
       "author": "PAPinformacje",
-      "text": "Warszawa. Szklanka na ulicach, chodniki jak lodowiska. Ratusz apeluje o ostro\u017cno\u015b\u0107 \u21a9\ufe0f\n#PAPInformacje \nhttps://www.pap.pl/aktualnosci/warszawa-szklanka-na-ulicach-chodniki-jak-lodowiska-ratusz-apeluje-o-ostroznosc",
+      "text": "Warszawa. Szklanka na ulicach, chodniki jak lodowiska. Ratusz apeluje o ostrożność ↩\ufe0f\n#PAPInformacje \nhttps://www.pap.pl/aktualnosci/warszawa-szklanka-na-ulicach-chodniki-jak-lodowiska-ratusz-apeluje-o-ostroznosc",
       "timestamp": "Thu, 03 Dec 2026 11:32:09 GMT",
       "url": "https://x.com/PAPinformacje/status/2128452222195237260"
     },
     {
       "id": "2128452094399070595",
       "author": "PAPinformacje",
-      "text": "Szef MSZ w Szwajcarii: Rosja \u0142amie wszystkie zasady OBWE \u21a9\ufe0f\n#PAPInformacje \nhttps://www.pap.pl/aktualnosci/szef-msz-w-szwajcarii-rosja-lamie-wszystkie-zasady-obwe",
+      "text": "Szef MSZ w Szwajcarii: Rosja łamie wszystkie zasady OBWE ↩\ufe0f\n#PAPInformacje \nhttps://www.pap.pl/aktualnosci/szef-msz-w-szwajcarii-rosja-lamie-wszystkie-zasady-obwe",
       "timestamp": "Thu, 03 Dec 2026 11:31:38 GMT",
       "url": "https://x.com/PAPinformacje/status/2128452094399070595"
     },
     {
       "id": "2128451484689817904",
       "author": "PAPinformacje",
-      "text": "Pa\u0144stwa UE porozumia\u0142y si\u0119 w sprawie zwolnienia Polski z wk\u0142adu solidarno\u015bciowego w ramach paktu migracyjnego na 2027 rok. (PAP)\n#PAPInformacje",
+      "text": "Państwa UE porozumiały się w sprawie zwolnienia Polski z wkładu solidarnościowego w ramach paktu migracyjnego na 2027 rok. (PAP)\n#PAPInformacje",
       "timestamp": "Thu, 03 Dec 2026 11:29:13 GMT",
       "url": "https://x.com/PAPinformacje/status/2128451484689817904"
     },
     {
       "id": "2128451307036090466",
       "author": "PAPinformacje",
-      "text": "Minister Energii: w pi\u0105tek litr benzyny 95 ma kosztowa\u0107 nie wi\u0119cej ni\u017c 5,99 z\u0142, benzyny 98 \u2013 6,63 z\u0142, a diesla - 7,28 z\u0142. (PAP)\n#PAPInformacje",
+      "text": "Minister Energii: w piątek litr benzyny 95 ma kosztować nie więcej niż 5,99 zł, benzyny 98 – 6,63 zł, a diesla - 7,28 zł. (PAP)\n#PAPInformacje",
       "timestamp": "Thu, 03 Dec 2026 11:28:30 GMT",
       "url": "https://x.com/PAPinformacje/status/2128451307036090466"
     }
