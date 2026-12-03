@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-03T08:10Z",
+  "generated_utc": "2026-12-03T09:07Z",
   "version": 4.0,
-  "instance": "B",
+  "instance": "A",
   "list": "brak",
   "groups_checked": [
     "(from:DowOperSZ OR from:RCB_RP OR from:PAPinformacje) within_time:45m"
@@ -14,31 +14,17 @@
   "handles_not_checked": [],
   "searches": {
     "from:DowOperSZ within_time:45m": 0,
-    "from:RCB_RP within_time:45m": 0,
-    "from:PAPinformacje within_time:45m": 3
+    "from:RCB_RP within_time:45m": 1,
+    "from:PAPinformacje within_time:45m": 0
   },
   "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404, uzyto Arturro43/worldwatch, plik nie istnieje), wykonano fallback 45min",
   "items": [
     {
-      "id": "2128398847147675719",
-      "author": "PAPinformacje",
-      "text": "R\u00f3\u017cne rodzaje inteligencji, nie tylko sztuczna, b\u0119d\u0105 tematem 10. \u015al\u0105skiego Festiwalu Nauki, kt\u00f3ry odb\u0119dzie si\u0119 od 5 do 7 grudnia w Mi\u0119dzynarodowym Centrum Kongresowym w Katowicach. Wydarzenie zgromadzi przedstawicieli \u015bwiata nauki z Polski i zagranicy.\n\n5 i 6 grudnia na scenie Silesian Hall of Fame mamy okazje zaprosi\u0107 na serie spotka\u0144, kt\u00f3re poprowadz\u0105 Agnieszka Kliks-Pudlik i Ludwika Tomala, dziennikarki Dzia\u0142u Nauki PAP. \n\nZmieniaj\u0105cy si\u0119 \u015bwiat, AI, zdrowie i transformacja energetyczna - to tylko niekt\u00f3re z temat\u00f3w, kt\u00f3re zostan\u0105 poruszone z go\u015b\u0107mi festiwalu. Wi\u0119cej szczeg\u00f3\u0142\u00f3w znajduje si\u0119 na stronie wydarzenia. Link w komentarzu.\n\nPolska Agencja Prasowa i serwis @naukawpolsce obj\u0119\u0142y patronat medialny nad wydarzeniem.",
-      "timestamp": "Thu, 03 Dec 2026 08:00:03 GMT",
-      "url": "https://x.com/PAPinformacje/status/2128398847147675719"
-    },
-    {
-      "id": "2128396210377507200",
-      "author": "PAPinformacje",
-      "text": "Maksymalne ceny benzyny oraz diesla na stacjach wy\u017csze ni\u017c w \u015brod\u0119\n#PAPinformacje \nhttps://www.pap.pl/aktualnosci/w-czwartek-maksymalne-ceny-benzyny-oraz-diesla-na-stacjach-wyzsze-niz-w-srode",
-      "timestamp": "Thu, 03 Dec 2026 07:49:34 GMT",
-      "url": "https://x.com/PAPinformacje/status/2128396210377507200"
-    },
-    {
-      "id": "2128392731743666585",
-      "author": "PAPinformacje",
-      "text": "Tradycja polskiego redyku wpisana na list\u0119 dziedzictwa UNESCO [WIDEO] #PAPinformacje  \n\nhttps://www.pap.pl/aktualnosci/chiny-tradycja-polskiego-redyku-wpisana-na-liste-niematerialnego-dziedzictwa-unesco",
-      "timestamp": "Thu, 03 Dec 2026 07:35:45 GMT",
-      "url": "https://x.com/PAPinformacje/status/2128392731743666585"
+      "id": "2128408734343045518",
+      "author": "RCB_RP",
+      "text": "\u2757\uFE0FUwaga! Alert RCB\u2757\uFE0F\n\n\"KOMUNIKAT: Dzi\u015b (03.12) prognozowana z\u0142a jako\u015b\u0107 powietrza - SMOG (py\u0142 zawieszony - PM10). Je\u015bli mo\u017cesz, unikaj aktywno\u015bci na zewn\u0105trz i nie wietrz pomieszcze\u0144.\"\n\nAlert RCB zosta\u0142 wys\u0142any do odbiorc\u00f3w na terenie powiatu kieleckiego (woj. \u015bwi\u0119tokrzyskie).",
+      "timestamp": "Thu, 03 Dec 2026 08:39:20 GMT",
+      "url": "https://x.com/RCB_RP/status/2128408734343045518"
     }
   ]
 }
