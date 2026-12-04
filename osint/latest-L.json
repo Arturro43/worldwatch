@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-04T06:08Z",
+  "generated_utc": "2026-12-04T07:10Z",
   "version": 4.0,
   "instance": "B",
   "list": "brak",
@@ -14,9 +14,27 @@
   "handles_not_checked": [],
   "searches": {
     "from:DowOperSZ within_time:45m": 0,
-    "from:RCB_RP within_time:45m": 0,
-    "from:PAPinformacje within_time:45m": 0
+    "from:RCB_RP within_time:45m": 1,
+    "from:PAPinformacje within_time:45m": 1
   },
   "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404, Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min",
-  "items": []
+  "items": [
+    {
+      "id": "2128740273740271736",
+      "author": "RCB_RP",
+      "timestamp": "2026-12-04T06:36:45Z",
+      "text": "‼️Uwaga! Alert RCB‼️\n\n\"ĆWICZENIA: Dziś (04.12) w godz. 12:30-13:30 na terenie gminy Braniewo odbędzie się trening systemu alarmowania z wykorzystaniem syren. Zachowaj spokój.\"\n\nAlert RCB został wysłany do odbiorców na terenie powiatu braniewskiego (woj. warmińsko-mazurskie).",
+      "url": "https://x.com/RCB_RP/status/2128740273740271736",
+      "media": ["https://pbs.twimg.com/media/HYrMAJSXQAAf1FQ.jpg"],
+      "engagement": {"likes": 6, "reposts": 0, "views": 2083}
+    },
+    {
+      "id": "2128745521242354154",
+      "author": "PAPinformacje",
+      "timestamp": "2026-12-04T06:57:37Z",
+      "text": "W piątek Sejm będzie głosować budżet na przyszły rok\n#PAPinformacje\nhttps://www.pap.pl/aktualnosci/wazne-glosowanie-w-sejmie-chodzi-o-budzet-na-przyszly-rok",
+      "url": "https://x.com/PAPinformacje/status/2128745521242354154",
+      "engagement": {"likes": 0, "reposts": 0, "views": 556}
+    }
+  ]
 }
