@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-04T21:06Z",
+  "generated_utc": "2026-12-04T22:07Z",
   "version": 4.0,
-  "instance": "B",
+  "instance": "A",
   "list": "brak",
   "groups_checked": [
     "(from:DowOperSZ OR from:RCB_RP OR from:PAPinformacje) within_time:45m"
@@ -18,30 +18,5 @@
     "from:PAPinformacje within_time:45m": 1
   },
   "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404, Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min",
-  "items": [
-    {
-      "id": "2128951213836411305",
-      "author": "DowOperSZ",
-      "timestamp": "2026-12-04T20:34:58Z",
-      "text": "Zako\u0144czy\u0142y si\u0119 dzia\u0142ania Si\u0142 Zbrojnych RP zwi\u0105zane z zapewnieniem bezpiecze\u0144stwa polskiej przestrzeni powietrznej podczas kolejnej fali uderze\u0144 Federacji Rosyjskiej na cele w Ukrainie, prowadzonych z wykorzystaniem \u015brodk\u00f3w napadu powietrznego. Wydzielone si\u0142y i \u015brodki Systemu Obrony Powietrznej RP powr\u00f3ci\u0142y do standardowej dzia\u0142alno\u015bci operacyjnej.    \n\nInformujemy, \u017ce nie zaobserwowano narusze\u0144 przestrzeni powietrznej Rzeczypospolitej Polskiej.\n\nNajbi\u017csze uderzenie na terytorium Ukrainy przez rosyjski bezza\u0142ogowy statek powietrzny mia\u0142o miejsce ok. 7 km. od naszej granicy na wysoko\u015bci miejscowo\u015bci Hrubiesz\u00f3w.\n\n#WojskoPolskie na bie\u017c\u0105co monitoruje sytuacj\u0119 na terytorium Ukrainy i pozostaje w sta\u0142ej gotowo\u015bci do zapewnienia bezpiecze\u0144stwa polskiej przestrzeni powietrznej.    \n\n#Po\u0142\u0105czeniDlaBezpiecze\u0144stwa\ud83e\udd1d#JointForSecurity",
-      "url": "https://x.com/DowOperSZ/status/2128951213836411305",
-      "engagement": {"likes": 38, "reposts": 6, "replies": 2, "views": 7546}
-    },
-    {
-      "id": "2128950588620570731",
-      "author": "RCB_RP",
-      "timestamp": "2026-12-04T20:32:28Z",
-      "text": "\u203c\ufe0fUwaga! Alert RCB\u203c\ufe0f\n\n\u201eUWAGA! Odwo\u0142ano zagro\u017cenie atakiem z powietrza. Brak zagro\u017cenia na terenie Polski.\u201d\n\nAlert RCB zosta\u0142 wys\u0142any do odbiorc\u00f3w na terenie cz\u0119\u015bci wojew\u00f3dztwa lubelskiego - powiaty:  w\u0142odawski, \u0142\u0119czy\u0144ski, \u015bwidnicki, Che\u0142m, che\u0142mski, krasnostawski, hrubieszowski, Zamo\u015b\u0107, zamojski, tomaszowski, bi\u0142gorajski.",
-      "url": "https://x.com/RCB_RP/status/2128950588620570731",
-      "engagement": {"likes": 35, "reposts": 14, "replies": 12, "views": 9294}
-    },
-    {
-      "id": "2128950518051422222",
-      "author": "PAPinformacje",
-      "timestamp": "2026-12-04T20:32:12Z",
-      "text": "RCB: Odwo\u0142ano zagro\u017cenie atakiem z powietrza. Brak zagro\u017cenia na terenie Polski. (PAP) #PAPinformacje",
-      "url": "https://x.com/PAPinformacje/status/2128950518051422222",
-      "engagement": {"likes": 4, "reposts": 1, "replies": 1, "views": 1424}
-    }
-  ]
+  "items": []
 }
