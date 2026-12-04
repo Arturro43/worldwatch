@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-04T10:05Z",
+  "generated_utc": "2026-12-04T15:30Z",
   "version": 4.0,
   "instance": "A",
   "list": "brak",
@@ -14,26 +14,9 @@
   "handles_not_checked": [],
   "searches": {
     "from:DowOperSZ within_time:45m": 0,
-    "from:RCB_RP within_time:45m": 1,
-    "from:PAPinformacje within_time:45m": 1
+    "from:RCB_RP within_time:45m": 0,
+    "from:PAPinformacje within_time:45m": 0
   },
   "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404, Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min",
-  "items": [
-    {
-      "id": "2128787317628223825",
-      "author": "PAPinformacje",
-      "timestamp": "2026-12-04T09:43:42Z",
-      "text": "Sejm nie zgodzi\u0142 si\u0119 na odwo\u0142anie Stefana Krajewskiego ze stanowiska ministra rolnictwa\n#PAPinformacje\nhttps://www.pap.pl/aktualnosci/wniosek-o-wotum-nieufnosci-wobec-ministra-rolnictwa-jest-decyzja-sejmu",
-      "url": "https://x.com/PAPinformacje/status/2128787317628223825",
-      "engagement": {"likes": 1, "reposts": 0, "views": 928}
-    },
-    {
-      "id": "2128779604332531863",
-      "author": "RCB_RP",
-      "timestamp": "2026-12-04T09:13:03Z",
-      "text": "\u203c\ufe0fUwaga! Alert RCB\u203c\ufe0f\n\n\"\u0106WICZENIA: Dzi\u015b (04.12) w godz. 10:00-12:00 na terenie gminy Liszki odb\u0119dzie si\u0119 trening systemu alarmowania z wykorzystaniem syren. Zachowaj spok\u00f3j.\"\n\nAlert RCB zosta\u0142 wys\u0142any do odbiorc\u00f3w na terenie powiatu krakowskiego (woj. ma\u0142opolskie).",
-      "url": "https://x.com/RCB_RP/status/2128779604332531863",
-      "engagement": {"likes": 6, "reposts": 0, "views": 2354}
-    }
-  ]
+  "items": []
 }
