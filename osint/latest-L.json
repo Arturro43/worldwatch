@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-04T18:06Z",
+  "generated_utc": "2026-12-04T19:10Z",
   "version": 4.0,
   "instance": "B",
   "list": "brak",
@@ -15,20 +15,8 @@
   "searches": {
     "from:DowOperSZ within_time:45m": 0,
     "from:RCB_RP within_time:45m": 0,
-    "from:PAPinformacje within_time:45m": 1
+    "from:PAPinformacje within_time:45m": 0
   },
   "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404, Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min",
-  "items": [
-    {
-      "post_id": "2128903234131796044",
-      "handle": "PAPinformacje",
-      "posted_utc": "2026-12-04T17:24Z",
-      "text": "Rzadko spotykana frekwencja w kobiecym futbolu. Tyle biletów sprzedano na mecz Polek #PAPinformacje",
-      "category": "inne",
-      "urgency_hint": "dziennik",
-      "confidence": "wysoka",
-      "location": "Polska",
-      "media": "link"
-    }
-  ]
+  "items": []
 }
