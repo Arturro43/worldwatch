@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-05T07:08Z",
+  "generated_utc": "2026-12-05T11:07Z",
   "version": 4.0,
-  "instance": "B",
+  "instance": "A",
   "list": "brak",
   "groups_checked": [
     "(from:DowOperSZ OR from:RCB_RP OR from:PAPinformacje) within_time:45m"
@@ -15,42 +15,8 @@
   "searches": {
     "from:DowOperSZ within_time:45m": 0,
     "from:RCB_RP within_time:45m": 0,
-    "from:PAPinformacje within_time:45m": 3
+    "from:PAPinformacje within_time:45m": 0
   },
-  "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404, Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min",
-  "items": [
-    {
-      "post_id": "2129107284127289768",
-      "handle": "PAPinformacje",
-      "posted_utc": "2026-12-05T06:55:08Z",
-      "text": "Europa w tym Ukraina wzywaj\u0105 Rosj\u0119 do zaanga\u017cowania si\u0119 w negocjacje ws. zako\u0144czenia wojny\n#PAPinformacje  \nhttps://www.pap.pl/aktualnosci/europa-w-tym-ukraina-wzywaja-rosje-do-zaangazowania-sie-w-negocjacje-ws-zakonczenia-0",
-      "category": "polityka",
-      "urgency_hint": "normalna",
-      "confidence": "wysoka",
-      "location": "Europa",
-      "media": null
-    },
-    {
-      "post_id": "2129106919633850809",
-      "handle": "PAPinformacje",
-      "posted_utc": "2026-12-05T06:53:41Z",
-      "text": "Trump: ambasador USA przy ONZ Mike Waltz zostanie rzecznikiem Bia\u0142ego Domu\n#PAPinformacje \nhttps://www.pap.pl/aktualnosci/trump-ambasador-usa-przy-onz-mike-waltz-zostanie-rzecznikiem-bialego-domu",
-      "category": "polityka",
-      "urgency_hint": "normalna",
-      "confidence": "wysoka",
-      "location": "USA",
-      "media": null
-    },
-    {
-      "post_id": "2129106674682097984",
-      "handle": "PAPinformacje",
-      "posted_utc": "2026-12-05T06:52:42Z",
-      "text": "Piotr Bernatowicz kandydatem Klubu Parlamentarnego Rozw\u00f3j Plus na cz\u0142onka Rady Medi\u00f3w Narodowych\n#PAPinformacje  \nhttps://www.pap.pl/aktualnosci/piotr-bernatowicz-kandydatem-klubu-parlamentarnego-rozwoj-plus-na-czlonka-rady-mediow-0",
-      "category": "polityka",
-      "urgency_hint": "normalna",
-      "confidence": "wysoka",
-      "location": "Polska",
-      "media": "zdj\u0119cie"
-    }
-  ]
+  "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404, Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min - brak postów",
+  "items": []
 }
