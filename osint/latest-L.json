@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-05T11:09Z",
+  "generated_utc": "2026-12-05T12:06Z",
   "version": 4.0,
-  "instance": "B",
+  "instance": "A",
   "list": "brak",
   "groups_checked": [
     "(from:DowOperSZ OR from:RCB_RP OR from:PAPinformacje) within_time:45m"
@@ -15,8 +15,25 @@
   "searches": {
     "from:DowOperSZ within_time:45m": 0,
     "from:RCB_RP within_time:45m": 0,
-    "from:PAPinformacje within_time:45m": 0
+    "from:PAPinformacje within_time:45m": 2
   },
-  "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404, Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min - brak postów",
-  "items": []
+  "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404, Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min",
+  "items": [
+    {
+      "post_id": "2129180157797912670",
+      "handle": "PAPinformacje",
+      "posted_utc": "2026-12-05T11:44:42Z",
+      "text": "Marznące opady w 12 województwach. IMGW ostrzega\n#PAPinformacje \nhttps://www.pap.pl/aktualnosci/marznace-opady-w-12-wojewodztwach-imgw-ostrzega",
+      "engagement": {"likes": 2, "reposts": 0, "views": 834},
+      "url": "https://x.com/PAPinformacje/status/2129180157797912670"
+    },
+    {
+      "post_id": "2129174316545868231",
+      "handle": "PAPinformacje",
+      "posted_utc": "2026-12-05T11:21:29Z",
+      "text": "Tragedia w ringu. Zmarł 36-letni zawodnik\n#PAPinformacje  \nhttps://www.pap.pl/aktualnosci/tragedia-w-ringu-zmarl-36-letni-zawodnik",
+      "engagement": {"likes": 4, "reposts": 1, "views": 1433},
+      "url": "https://x.com/PAPinformacje/status/2129174316545868231"
+    }
+  ]
 }
