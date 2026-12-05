@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-05T20:06Z",
+  "generated_utc": "2026-12-05T21:06Z",
   "version": 4.0,
   "instance": "B",
   "list": "brak",
@@ -13,18 +13,32 @@
   ],
   "handles_not_checked": [],
   "searches": {
-    "from:DowOperSZ within_time:45m": 0,
-    "from:RCB_RP within_time:45m": 0,
-    "from:PAPinformacje within_time:45m": 0
+    "from:DowOperSZ within_time:45m": 1,
+    "from:RCB_RP within_time:45m": 1,
+    "from:PAPinformacje within_time:45m": 1
   },
-  "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404, Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min. Uwaga: narzędzie within_time:45m zwróciło 0, ale post DowOperSZ z 20:05Z jest świeży.",
+  "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404, Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min.",
   "items": [
     {
-      "post_id": "2129306292976058814",
+      "post_id": "2129321329694548466",
+      "author": "PAPinformacje",
+      "timestamp": "2026-12-05T21:05:40Z",
+      "content": "RCB: Odwo\u0142ano zagro\u017cenie atakiem z powietrza. Brak zagro\u017cenia na terenie Polski. (PAP) #PAPinformacje",
+      "url": "https://x.com/PAPinformacje/status/2129321329694548466"
+    },
+    {
+      "post_id": "2129315471165960422",
+      "author": "RCB_RP",
+      "timestamp": "2026-12-05T20:42:23Z",
+      "content": "\u2757\ufe0fUwaga! Alert RCB\u2757\ufe0f\n\n\"UWAGA! Odwo\u0142ano zagro\u017cenie atakiem z powietrza. Brak zagro\u017cenia na terenie Polski.\"\n\nAlert RCB zosta\u0142 wys\u0142any do odbiorc\u00f3w na terenie cz\u0119\u015bci wojew\u00f3dztwa lubelskiego - powiaty: w\u0142odawski, \u0142\u0119czy\u0144ski, \u015bwidnicki, Che\u0142m, che\u0142mski, krasnostawski, hrubieszowski, Zamo\u015b\u0107, zamojski, tomaszowski, bi\u0142gorajski.",
+      "url": "https://x.com/RCB_RP/status/2129315471165960422"
+    },
+    {
+      "post_id": "2129315279331013074",
       "author": "DowOperSZ",
-      "timestamp": "2026-12-05T20:05:55Z",
-      "content": "❗️ Uwaga. W związku z uderzeniami Federacji Rosyjskiej na cele w zachodniej części Ukrainy, prowadzonymi z wykorzystaniem środków napadu powietrznego, uruchomiono poprzez Centrum Operacji Powietrznych – Dowództwo Komponentu Powietrznego, niezbędne siły i środki systemu obrony powietrznej.\n\nDziałania mają charakter prewencyjny i są ukierunkowane na zabezpieczenie i ochronę polskiej przestrzeni powietrznej, zwłaszcza w rejonach przyległych do zagrożonych obszarów.\n\nDowództwo Operacyjne RSZ monitoruje bieżącą sytuację, a podległe siły i środki pozostają w gotowości do reakcji.\n\n#PołączeniDlaBezpieczeństwa 🤝 #JointForSecurity",
-      "url": "https://x.com/DowOperSZ/status/2129306292976058814"
+      "timestamp": "2026-12-05T20:41:38Z",
+      "content": "Zako\u0144czy\u0142y si\u0119 dzia\u0142ania Si\u0142 Zbrojnych RP zwi\u0105zane z zapewnieniem bezpiecze\u0144stwa polskiej przestrzeni powietrznej podczas kolejnej fali uderze\u0144 Federacji Rosyjskiej na cele w Ukrainie, prowadzonych z wykorzystaniem \u015brodk\u00f3w napadu powietrznego. Wydzielone si\u0142y i \u015brodki Systemu Obrony Powietrznej RP powr\u00f3ci\u0142y do standardowej dzia\u0142alno\u015bci operacyjnej.    \n\nInformujemy, \u017ce nie zaobserwowano narusze\u0144 przestrzeni powietrznej Rzeczypospolitej Polskiej.\n\nNajbi\u017csze uderzenie na terytorium Ukrainy przez rosyjski bezza\u0142ogowy statek powietrzny mia\u0142o miejsce ok. 6 km. od naszej granicy na wysoko\u015bci miejscowo\u015bci Dorohusk.\n\n#WojskoPolskie na bie\u017c\u0105co monitoruje sytuacj\u0119 na terytorium Ukrainy i pozostaje w sta\u0142ej gotowo\u015bci do zapewnienia bezpiecze\u0144stwa polskiej przestrzeni powietrznej.    \n\n#Po\u0142\u0105czeniDlaBezpiecze\u0144stwa\ud83e\udd1d#JointForSecurity",
+      "url": "https://x.com/DowOperSZ/status/2129315279331013074"
     }
   ]
 }
