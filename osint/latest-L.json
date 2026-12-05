@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-05T20:05Z",
+  "generated_utc": "2026-12-05T20:06Z",
   "version": 4.0,
-  "instance": "A",
+  "instance": "B",
   "list": "brak",
   "groups_checked": [
     "(from:DowOperSZ OR from:RCB_RP OR from:PAPinformacje) within_time:45m"
@@ -17,6 +17,14 @@
     "from:RCB_RP within_time:45m": 0,
     "from:PAPinformacje within_time:45m": 0
   },
-  "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404, Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min",
-  "items": []
+  "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404, Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min. Uwaga: narzędzie within_time:45m zwróciło 0, ale post DowOperSZ z 20:05Z jest świeży.",
+  "items": [
+    {
+      "post_id": "2129306292976058814",
+      "author": "DowOperSZ",
+      "timestamp": "2026-12-05T20:05:55Z",
+      "content": "❗️ Uwaga. W związku z uderzeniami Federacji Rosyjskiej na cele w zachodniej części Ukrainy, prowadzonymi z wykorzystaniem środków napadu powietrznego, uruchomiono poprzez Centrum Operacji Powietrznych – Dowództwo Komponentu Powietrznego, niezbędne siły i środki systemu obrony powietrznej.\n\nDziałania mają charakter prewencyjny i są ukierunkowane na zabezpieczenie i ochronę polskiej przestrzeni powietrznej, zwłaszcza w rejonach przyległych do zagrożonych obszarów.\n\nDowództwo Operacyjne RSZ monitoruje bieżącą sytuację, a podległe siły i środki pozostają w gotowości do reakcji.\n\n#PołączeniDlaBezpieczeństwa 🤝 #JointForSecurity",
+      "url": "https://x.com/DowOperSZ/status/2129306292976058814"
+    }
+  ]
 }
