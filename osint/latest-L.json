@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-05T18:10Z",
+  "generated_utc": "2026-12-05T20:05Z",
   "version": 4.0,
-  "instance": "B",
+  "instance": "A",
   "list": "brak",
   "groups_checked": [
     "(from:DowOperSZ OR from:RCB_RP OR from:PAPinformacje) within_time:45m"
@@ -15,20 +15,8 @@
   "searches": {
     "from:DowOperSZ within_time:45m": 0,
     "from:RCB_RP within_time:45m": 0,
-    "from:PAPinformacje within_time:45m": 1
+    "from:PAPinformacje within_time:45m": 0
   },
   "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404, Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min",
-  "items": [
-    {
-      "post_id": "2129267644930949211",
-      "handle": "PAPinformacje",
-      "posted_utc": "2026-12-05T17:32:21Z",
-      "text": "P\u015a w skokach - 10. miejsce Tomasiaka w Wi\u015ble, zwyci\u0119stwo S\u0142owe\u0144ca Laniska #PAPinformacje https://www.pap.pl/aktualnosci/ps-w-skokach-10-miejsce-tomasiaka-w-wisle-zwyciestwo-slowenca-laniska",
-      "category": "sport",
-      "urgency_hint": "niska",
-      "confidence": "wysoka",
-      "location": "Wis\u0142a, Polska",
-      "cluster": "skoki-narciarskie"
-    }
-  ]
+  "items": []
 }
