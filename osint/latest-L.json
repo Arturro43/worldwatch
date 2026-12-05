@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-05T22:06Z",
+  "generated_utc": "2026-12-05T23:07Z",
   "version": 4.0,
-  "instance": "A",
+  "instance": "B",
   "list": "brak",
   "groups_checked": [
     "(from:DowOperSZ OR from:RCB_RP OR from:PAPinformacje) within_time:45m"
@@ -14,9 +14,34 @@
   "handles_not_checked": [],
   "searches": {
     "from:DowOperSZ within_time:45m": 0,
-    "from:RCB_RP within_time:45m": 0,
-    "from:PAPinformacje within_time:45m": 0
+    "from:RCB_RP within_time:45m": 1,
+    "from:PAPinformacje within_time:45m": 1
   },
-  "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404, Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min. Brak nowych post\u00f3w w oknie 45 min (ostatnie z ~20:41-21:05Z).",
-  "items": []
+  "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404, Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min.",
+  "items": [
+    {
+      "post_id": "2129341261954093164",
+      "handle": "RCB_RP",
+      "posted_utc": "2026-12-05T22:24Z",
+      "text": "‼️Uwaga! Alert RCB‼️ \"UWAGA! Odwołano zagrożenie atakiem z powietrza. Brak zagrożenia na terenie Polski.\" Alert RCB został wysłany do odbiorców na terenie części województwa lubelskiego - powiaty: włodawski, łęczyński, świdnicki, Chełm, chełmski, krasnostawski, hrubieszowski, Zamość, zamojski, tomaszowski, biłgorajski.",
+      "category": "bezpieczeństwo",
+      "urgency_hint": "ważne",
+      "confidence": "wysoka",
+      "location": "województwo lubelskie",
+      "cluster": "rcb-alert-powietrze-lubelskie",
+      "media": "zdjęcie"
+    },
+    {
+      "post_id": "2129341522919526815",
+      "handle": "PAPinformacje",
+      "posted_utc": "2026-12-05T22:25Z",
+      "text": "RCB: Odwołano zagrożenie atakiem z powietrza. Brak zagrożenia na terenie Polski. (PAP) #PAPinformacje",
+      "category": "bezpieczeństwo",
+      "urgency_hint": "ważne",
+      "confidence": "wysoka",
+      "location": "Polska",
+      "cluster": "rcb-alert-powietrze-lubelskie",
+      "media": "wideo"
+    }
+  ]
 }
