@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-05T00:28Z",
+  "generated_utc": "2026-12-05T04:05Z",
   "version": 4.0,
   "instance": "A",
   "list": "brak",
@@ -13,10 +13,29 @@
   ],
   "handles_not_checked": [],
   "searches": {
-    "from:DowOperSZ within_time:45m": 0,
-    "from:RCB_RP within_time:45m": 0,
+    "from:DowOperSZ within_time:45m": 1,
+    "from:RCB_RP within_time:45m": 1,
     "from:PAPinformacje within_time:45m": 0
   },
   "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404, Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min",
-  "items": []
+  "items": [
+    {
+      "id": "2129062071476027815",
+      "author": "Dowództwo Operacyjne RSZ",
+      "handle": "DowOperSZ",
+      "timestamp": "Sat, 05 Dec 2026 03:55:28 GMT",
+      "content": "❗️ Uwaga. W związku z uderzeniami Federacji Rosyjskiej na cele na terytorium Ukrainy, prowadzonym z wykorzystaniem środków napadu powietrznego, uruchomiono poprzez Centrum Operacji Powietrznych – Dowództwo Komponentu Powietrznego niezbędne siły i środki Systemu Obrony Powietrznej RP.\n\nDziałania mają charakter prewencyjny i są ukierunkowane na zabezpieczenie i ochronę polskiej przestrzeni powietrznej, zwłaszcza w rejonach przyległych do zagrożonych obszarów.\n\nDowództwo Operacyjne RSZ na bieżąco monitoruje rozwój sytuacji, a podległe siły i środki pozostają w gotowości do natychmiastowej reakcji.\n\n#PołączeniDlaBezpieczeństwa🤝#JointForSecurity",
+      "engagement": {"likes": 10, "reposts": 4, "quotes": 2, "replies": 4, "bookmarks": 1, "views": 1227},
+      "media": ["https://pbs.twimg.com/media/HYvyq2PWwAETn_F.jpg"]
+    },
+    {
+      "id": "2129063914012807674",
+      "author": "Rządowe Centrum Bezpieczeństwa",
+      "handle": "RCB_RP",
+      "timestamp": "Sat, 05 Dec 2026 04:02:47 GMT",
+      "content": "‼️Uwaga! Alert RCB‼️\n\n„UWAGA! Rosyjski atak powietrzny na Ukrainie. Sytuacja jest monitorowana. Podniesiono gotowość Systemu Obrony Powietrznej RP. Oczekuj dalszych komunikatów.”\n\nAlert RCB został wysłany do odbiorców na terenie części województwa podkarpackiego -powiaty: : jasielski, strzyżowski, brzozowski, Przemyśl, przemyski, sanocki, leski, Krosno, krośnieński, bieszczadzki.",
+      "engagement": {"likes": 3, "reposts": 0, "quotes": 0, "replies": 1, "bookmarks": 0, "views": 679},
+      "media": ["https://pbs.twimg.com/media/HYv0UrOWAAAocFu.jpg"]
+    }
+  ]
 }
