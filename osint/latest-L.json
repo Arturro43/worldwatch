@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-06T09:07Z",
+  "generated_utc": "2026-12-06T10:05Z",
   "version": 4.0,
   "instance": "A",
   "list": "brak",
@@ -15,20 +15,8 @@
   "searches": {
     "from:DowOperSZ within_time:45m": 0,
     "from:RCB_RP within_time:45m": 0,
-    "from:PAPinformacje within_time:45m": 1
+    "from:PAPinformacje within_time:45m": 0
   },
-  "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404, Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min.",
-  "items": [
-    {
-      "post_id": "2129496131558392022",
-      "handle": "PAPinformacje",
-      "posted_utc": "2026-12-06T08:40Z",
-      "text": "Ekspert: jednym z problem\u00f3w pracuj\u0105cych w niedziele handlowe jest zmienianie grafik\u00f3w\n#PAPInformacje\nhttps://www.pap.pl/aktualnosci/ekspert-jednym-z-najwiekszych-problemow-pracujacych-w-niedziele-handlowe-jest",
-      "category": "spoleczne",
-      "urgency_hint": "niska",
-      "confidence": "wysoka",
-      "location": "Polska",
-      "cluster": "niedziele-handlowe"
-    }
-  ]
+  "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404, Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min. Brak post\u00f3w w oknie 45 min.",
+  "items": []
 }
