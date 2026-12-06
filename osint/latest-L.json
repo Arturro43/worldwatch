@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-06T08:08Z",
+  "generated_utc": "2026-12-06T08:09Z",
   "version": 4.0,
-  "instance": "A",
+  "instance": "B",
   "list": "brak",
   "groups_checked": [
     "(from:DowOperSZ OR from:RCB_RP OR from:PAPinformacje) within_time:45m"
@@ -15,15 +15,8 @@
   "searches": {
     "from:DowOperSZ within_time:45m": 0,
     "from:RCB_RP within_time:45m": 0,
-    "from:PAPinformacje within_time:45m": 1
+    "from:PAPinformacje within_time:45m": 0
   },
-  "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404, Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min. Znaleziono 1 post PAPinformacje (IMGW mgła/opady) - brak alertów RCB/DowOperSZ.",
-  "items": [
-    {
-      "id": "2129476875546485153",
-      "author": "PAPinformacje",
-      "timestamp": "2026-12-06T07:23:45Z",
-      "text": "IMGW ostrzega przed gęstą mgłą. Alerty przed marznącymi opadami nadal aktualne [WIDEO]"
-    }
-  ]
+  "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404, Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min. Brak post\u00f3w w oknie 45 min.",
+  "items": []
 }
