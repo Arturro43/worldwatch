@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-06T01:09Z",
+  "generated_utc": "2026-12-06T02:05Z",
   "version": 4.0,
   "instance": "B",
   "list": "brak",
@@ -17,6 +17,6 @@
     "from:RCB_RP within_time:45m": 0,
     "from:PAPinformacje within_time:45m": 0
   },
-  "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404, Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min. Brak nowych post\u00f3w.",
+  "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404, Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min. Brak nowych post\u00f3w w oknie 45 min. Ostatnie istotne posty z 2026-12-05 ~20:40-22:25 UTC: aktywacja i deaktywacja Systemu Obrony Powietrznej RP w zwi\u0105zku z rosyjskimi uderzeniami na Ukrain\u0119 (blisko granicy, Dorohusk), alerty RCB dla cz\u0119\u015bci woj. lubelskiego (odwo\u0142ane), relacje PAP.",
   "items": []
 }
