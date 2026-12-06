@@ -1,10 +1,12 @@
 {
-  "generated_utc": "2026-12-06T19:06Z",
+  "generated_utc": "2026-12-06T20:05Z",
   "version": 4.0,
-  "instance": "B",
+  "instance": "A",
   "list": "brak",
   "groups_checked": [
-    "(from:DowOperSZ OR from:RCB_RP OR from:PAPinformacje) within_time:45m"
+    "from:DowOperSZ within_time:45m",
+    "from:RCB_RP within_time:45m",
+    "from:PAPinformacje within_time:45m"
   ],
   "handles_checked": [
     "DowOperSZ",
@@ -15,8 +17,20 @@
   "searches": {
     "from:DowOperSZ within_time:45m": 0,
     "from:RCB_RP within_time:45m": 0,
-    "from:PAPinformacje within_time:45m": 0
+    "from:PAPinformacje within_time:45m": 1
   },
-  "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404, Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min. Brak nowych post\u00f3w.",
-  "items": []
+  "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404, Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min.",
+  "items": [
+    {
+      "post_id": "2129661933628330175",
+      "handle": "PAPinformacje",
+      "posted_utc": "2026-12-06T19:39:06Z",
+      "text": "Izrael/ Gadi Ajzenkot poinformowa\u0142 prezydenta o utworzeniu rz\u0105du, g\u0142osowanie nad wotum zaufania ma si\u0119 odby\u0107 w najbli\u017cszych dniach. (PAP) #PAPinformacje",
+      "category": "polityka",
+      "urgency_hint": "dziennik",
+      "confidence": "wysoka",
+      "media": "wideo",
+      "cluster": "izrael-rzad"
+    }
+  ]
 }
