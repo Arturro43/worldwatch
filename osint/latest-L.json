@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-06T21:12Z",
+  "generated_utc": "2026-12-06T22:10Z",
   "version": 4.0,
-  "instance": "B",
+  "instance": "A",
   "list": "brak",
   "groups_checked": [
     "from:DowOperSZ within_time:45m",
@@ -17,8 +17,16 @@
   "searches": {
     "from:DowOperSZ within_time:45m": 0,
     "from:RCB_RP within_time:45m": 0,
-    "from:PAPinformacje within_time:45m": 0
+    "from:PAPinformacje within_time:45m": 1
   },
-  "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404, Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min.",
-  "items": []
+  "error": "brak pliku instrukcji GROK-INSTRUKCJA.md, wykonano fallback 45min.",
+  "items": [
+    {
+      "id": "2129698748720873705",
+      "author": "PAPinformacje",
+      "timestamp": "Sun, 06 Dec 2026 22:05:24 GMT",
+      "content": "Rektor UŚ: rozwój AI zmienia zadania uniwersytetów, ale nie zwalnia z ćwiczenia ludzkiego myślenia #PAPinformacje https://www.pap.pl/aktualnosci/rektor-us-rozwoj-ai-zmienia-zadania-uniwersytetow-ale-nie-zwalnia-z-cwiczenia-0",
+      "url": "https://x.com/PAPinformacje/status/2129698748720873705"
+    }
+  ]
 }
