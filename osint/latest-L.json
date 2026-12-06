@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-06T11:07Z",
+  "generated_utc": "2026-12-06T12:08Z",
   "version": 4.0,
   "instance": "B",
   "list": "brak",
@@ -15,8 +15,16 @@
   "searches": {
     "from:DowOperSZ within_time:45m": 0,
     "from:RCB_RP within_time:45m": 0,
-    "from:PAPinformacje within_time:45m": 0
+    "from:PAPinformacje within_time:45m": 1
   },
-  "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404, Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min. Brak post\u00f3w w oknie 45 min.",
-  "items": []
+  "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404, Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min. Znaleziono 1 post z PAPinformacje.",
+  "items": [
+    {
+      "id": "2129542580941857103",
+      "author": "PAPinformacje",
+      "text": "Areszt dla rodzic\u00f3w niemowl\u0119cia. Ch\u0142opiec trafi\u0142 do szpitala z obra\u017ceniami g\u0142owy\n#PAPinformacje \nhttps://www.pap.pl/aktualnosci/lodz-trzymiesieczny-areszt-dla-rodzicow-4-miesiecznego-chlopca-ktory-trafil-do-szpitala",
+      "timestamp": "2026-12-06T11:44:50Z",
+      "url": "https://x.com/PAPinformacje/status/2129542580941857103"
+    }
+  ]
 }
