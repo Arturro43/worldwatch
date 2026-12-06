@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-06T15:10Z",
+  "generated_utc": "2026-12-06T16:09Z",
   "version": 4.0,
   "instance": "B",
   "list": "brak",
@@ -15,31 +15,8 @@
   "searches": {
     "from:DowOperSZ within_time:45m": 0,
     "from:RCB_RP within_time:45m": 0,
-    "from:PAPinformacje within_time:45m": 2
+    "from:PAPinformacje within_time:45m": 0
   },
-  "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404, Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min.",
-  "items": [
-    {
-      "post_id": "2129591641463742719",
-      "handle": "PAPinformacje",
-      "posted_utc": "2026-12-06T14:59Z",
-      "text": "Dyrektor CIA: je\u015bli Ukraina przetrwa zim\u0119, Putin b\u0119dzie musia\u0142 rozwa\u017cy\u0107 opcje dyplomatyczne #PAPinformacje https://www.pap.pl/aktualnosci/dyrektor-cia-jesli-ukraina-przetrwa-zime-putin-bedzie-musial-rozwazyc-opcje",
-      "category": "polityka mi\u0119dzynarodowa",
-      "urgency_hint": "informacyjne",
-      "confidence": "wysoka",
-      "location": "Ukraina/Rosja",
-      "cluster": "ukraina-wojna"
-    },
-    {
-      "post_id": "2129587302200484123",
-      "handle": "PAPinformacje",
-      "posted_utc": "2026-12-06T14:42Z",
-      "text": "Starcia zwolennik\u00f3w Hezbollahu z liba\u0144skimi si\u0142ami bezpiecze\u0144stwa. Prezydent kraju zaniepokojony sytuacj\u0105 w Bejrucie #PAPinformacje https://www.pap.pl/aktualnosci/starcia-zwolennikow-hezbollahu-z-libanskimi-silami-bezpieczenstwa-prezydent",
-      "category": "bezpiecze\u0144stwo mi\u0119dzynarodowe",
-      "urgency_hint": "informacyjne",
-      "confidence": "wysoka",
-      "location": "Liban/Bejrut",
-      "cluster": "bliski-wschod"
-    }
-  ]
+  "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404, Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min. Brak nowych post\u00f3w w oknie.",
+  "items": []
 }
