@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-06T07:09Z",
+  "generated_utc": "2026-12-06T08:08Z",
   "version": 4.0,
-  "instance": "B",
+  "instance": "A",
   "list": "brak",
   "groups_checked": [
     "(from:DowOperSZ OR from:RCB_RP OR from:PAPinformacje) within_time:45m"
@@ -15,27 +15,15 @@
   "searches": {
     "from:DowOperSZ within_time:45m": 0,
     "from:RCB_RP within_time:45m": 0,
-    "from:PAPinformacje within_time:45m": 3
+    "from:PAPinformacje within_time:45m": 1
   },
-  "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404, Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min. Znaleziono 3 posty PAPinformacje (głównie IMGW mgła/opady, niedziela handlowa, PŚ skoki) - brak alertów RCB/DowOperSZ.",
+  "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404, Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min. Znaleziono 1 post PAPinformacje (IMGW mgła/opady) - brak alertów RCB/DowOperSZ.",
   "items": [
     {
-      "id": "2129469971801546998",
+      "id": "2129476875546485153",
       "author": "PAPinformacje",
-      "timestamp": "2026-12-06T06:56:19Z",
+      "timestamp": "2026-12-06T07:23:45Z",
       "text": "IMGW ostrzega przed gęstą mgłą. Alerty przed marznącymi opadami nadal aktualne [WIDEO]"
-    },
-    {
-      "id": "2129462109633405290",
-      "author": "PAPinformacje",
-      "timestamp": "2026-12-06T06:25:05Z",
-      "text": "Dziś niedziela handlowa, pierwsza z trzech w grudniu"
-    },
-    {
-      "id": "2129461943157297491",
-      "author": "PAPinformacje",
-      "timestamp": "2026-12-06T06:24:25Z",
-      "text": "PŚ w skokach. W niedzielę drugi konkurs w Wiśle"
     }
   ]
 }
