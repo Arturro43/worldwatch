@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-06T05:05Z",
+  "generated_utc": "2026-12-06T07:09Z",
   "version": 4.0,
-  "instance": "A",
+  "instance": "B",
   "list": "brak",
   "groups_checked": [
     "(from:DowOperSZ OR from:RCB_RP OR from:PAPinformacje) within_time:45m"
@@ -15,8 +15,27 @@
   "searches": {
     "from:DowOperSZ within_time:45m": 0,
     "from:RCB_RP within_time:45m": 0,
-    "from:PAPinformacje within_time:45m": 0
+    "from:PAPinformacje within_time:45m": 3
   },
-  "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404, Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min. Brak nowych post\u00f3w w oknie 45 min. Ostatnie istotne posty z 2026-12-05 ~20:40-22:25 UTC: aktywacja i deaktywacja Systemu Obrony Powietrznej RP w zwi\u0105zku z rosyjskimi uderzeniami na Ukrain\u0119 (blisko granicy, Dorohusk), alerty RCB dla cz\u0119\u015bci woj. lubelskiego (odwo\u0142ane), relacje PAP.",
-  "items": []
+  "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404, Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min. Znaleziono 3 posty PAPinformacje (głównie IMGW mgła/opady, niedziela handlowa, PŚ skoki) - brak alertów RCB/DowOperSZ.",
+  "items": [
+    {
+      "id": "2129469971801546998",
+      "author": "PAPinformacje",
+      "timestamp": "2026-12-06T06:56:19Z",
+      "text": "IMGW ostrzega przed gęstą mgłą. Alerty przed marznącymi opadami nadal aktualne [WIDEO]"
+    },
+    {
+      "id": "2129462109633405290",
+      "author": "PAPinformacje",
+      "timestamp": "2026-12-06T06:25:05Z",
+      "text": "Dziś niedziela handlowa, pierwsza z trzech w grudniu"
+    },
+    {
+      "id": "2129461943157297491",
+      "author": "PAPinformacje",
+      "timestamp": "2026-12-06T06:24:25Z",
+      "text": "PŚ w skokach. W niedzielę drugi konkurs w Wiśle"
+    }
+  ]
 }
