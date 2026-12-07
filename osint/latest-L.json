@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-07T14:15Z",
+  "generated_utc": "2026-12-07T14:16Z",
   "version": 4.0,
-  "instance": "A",
+  "instance": "B",
   "list": "brak",
   "groups_checked": [
     "from:DowOperSZ within_time:45m",
@@ -19,6 +19,6 @@
     "from:RCB_RP within_time:45m": 0,
     "from:PAPinformacje within_time:45m": 0
   },
-  "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404, Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min. Znaleziono 0 post\u00f3w z DowOperSZ, 0 z RCB_RP i 0 z PAPinformacje.",
+  "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404, Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min. Znaleziono 0 post\u00f3w z DowOperSZ, 0 z RCB_RP i 0 z PAPinformacje. Repo docelowe niedost\u0119pne, zapis lokalny i aktualizacja na Arturro43/worldwatch.",
   "items": []
 }
