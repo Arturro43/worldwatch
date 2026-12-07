@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-07T14:16Z",
+  "generated_utc": "2026-12-07T15:14Z",
   "version": 4.0,
-  "instance": "B",
+  "instance": "A",
   "list": "brak",
   "groups_checked": [
     "from:DowOperSZ within_time:45m",
@@ -17,8 +17,23 @@
   "searches": {
     "from:DowOperSZ within_time:45m": 0,
     "from:RCB_RP within_time:45m": 0,
-    "from:PAPinformacje within_time:45m": 0
+    "from:PAPinformacje within_time:45m": 2
   },
-  "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404, Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min. Znaleziono 0 post\u00f3w z DowOperSZ, 0 z RCB_RP i 0 z PAPinformacje. Repo docelowe niedost\u0119pne, zapis lokalny i aktualizacja na Arturro43/worldwatch.",
-  "items": []
+  "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404, Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min. Znaleziono 0 post\u00f3w z DowOperSZ, 0 z RCB_RP i 2 z PAPinformacje.",
+  "items": [
+    {
+      "id": "2129957387541115148",
+      "author": "PAPinformacje",
+      "timestamp": "2026-12-07T15:13:08Z",
+      "content": "Podkarpackie. Lotnisko Rzesz\u00f3w-Jasionka ma nowe wozy stra\u017cackie za ponad 9 mln z\u0142\n#PAPinformacje \nhttps://www.pap.pl/aktualnosci/podkarpackie-lotnisko-rzeszow-jasionka-ma-nowe-wozy-strazackie-za-ponad-9-mln-zl",
+      "engagement": {"likes": 0, "reposts": 0, "replies": 0, "views": 324}
+    },
+    {
+      "id": "2129957273661583366",
+      "author": "PAPinformacje",
+      "timestamp": "2026-12-07T15:12:41Z",
+      "content": "PKW odrzuci\u0142a sprawozdanie finansowe partii Konfederacja Korony Polskiej Grzegorza Brauna za 2025 rok\n#PAPinformacje \nhttps://www.pap.pl/aktualnosci/problemy-partii-grzegorza-brauna-pkw-odrzucila-sprawozdanie-finansowe",
+      "engagement": {"likes": 0, "reposts": 0, "replies": 0, "views": 344}
+    }
+  ]
 }
