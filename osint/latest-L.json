@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-07T17:10Z",
+  "generated_utc": "2026-12-07T18:05Z",
   "version": 4.0,
-  "instance": "B",
+  "instance": "A",
   "list": "brak",
   "groups_checked": [
     "from:DowOperSZ within_time:45m",
@@ -22,13 +22,13 @@
   "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404, Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min. Znaleziono 0 post\u00f3w z DowOperSZ, 0 z RCB_RP i 1 z PAPinformacje.",
   "items": [
     {
-      "id": "2129975750401143102",
+      "id": "2129993251872510455",
       "author": "PAPinformacje",
-      "timestamp": "2026-12-07T16:26:06Z",
-      "content": "Pod Be\u0142chatowem powsta\u0142 jeden z pierwszych nowych schron\u00f3w w kraju [NASZE WIDEO]\n#PAPinformacje \nhttps://www.pap.pl/aktualnosci/lodzkie-pod-belchatowem-powstal-jeden-z-pierwszych-nowych-schronow-w-kraju",
-      "engagement": {"likes": 1, "reposts": 0, "replies": 1, "views": 1204},
-      "media": true,
-      "category": "bezpiecze\u0144stwo",
+      "timestamp": "2026-12-07T17:35:39Z",
+      "content": "Tatry. Ratownicy TOPR odnale\u017ali cia\u0142o poszukiwanej 52-letniej turystki\n#PAPinformacje \nhttps://www.pap.pl/aktualnosci/tatry-ratownicy-topr-odnalezli-cialo-poszukiwanej-52-letniej-turystki",
+      "engagement": {"likes": 0, "reposts": 1, "replies": 0, "views": 1010},
+      "media": false,
+      "category": "katastrofa",
       "urgency_hint": "dziennik"
     }
   ]
