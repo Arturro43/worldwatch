@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-07T10:05Z",
+  "generated_utc": "2026-12-07T11:07Z",
   "version": 4.0,
-  "instance": "A",
+  "instance": "B",
   "list": "brak",
   "groups_checked": [
     "from:DowOperSZ within_time:45m",
@@ -15,51 +15,21 @@
   ],
   "handles_not_checked": [],
   "searches": {
-    "from:DowOperSZ within_time:45m": 1,
+    "from:DowOperSZ within_time:45m": 0,
     "from:RCB_RP within_time:45m": 0,
-    "from:PAPinformacje within_time:45m": 3
+    "from:PAPinformacje within_time:45m": 1
   },
-  "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404, Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min. Znaleziono 1 post z DowOperSZ i 3 z PAPinformacje.",
+  "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404, Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min. Znaleziono 0 postów z DowOperSZ, 0 z RCB_RP i 1 z PAPinformacje.",
   "items": [
     {
-      "post_id": "2129877105080991786",
+      "post_id": "2129887974880100537",
       "handle": "PAPinformacje",
-      "posted_utc": "2026-12-07T09:54Z",
-      "text": "Gołoledź w całej Polsce. IMGW ostrzega kierowców i pieszych [WIDEO] #PAPinformacje https://www.pap.pl/aktualnosci/imgw-ostrzega-przed-gololedzia-w-calej-polsce",
-      "category": "pogoda",
+      "posted_utc": "2026-12-07T10:37Z",
+      "text": "Szef MON spotka się z prezydentem i szefem SGWP. Rozmowy będą dotyczyć bezpieczeństwa #PAPinformacje https://www.pap.pl/aktualnosci/szef-mon-o-spotkaniu-z-prezydentem-i-szefem-sgwp-rozmowy-o-bazie-usa-wschodniej-0",
+      "category": "bezpieczeństwo",
       "urgency_hint": "ważne",
       "confidence": "wysoka",
-      "cluster": "gololedz-imgw"
-    },
-    {
-      "post_id": "2129871028491014271",
-      "handle": "DowOperSZ",
-      "posted_utc": "2026-12-07T09:29Z",
-      "text": "W ramach operacji #BezpiecznePodlasie żołnierze #WojskoPolskie każdego dnia wspierają @Straz_Graniczna w ochronie wschodniej granicy Rzeczypospolitej Polskiej. 2‍4‍/7‍ wspólnie stoimy na straży bezpieczeństwa naszej Ojczyzny 🇵🇱.\n\n#PołączeniDlaBezpieczeństwa🤝#JointForSecurity",
-      "category": "bezpieczeństwo",
-      "urgency_hint": "dziennik",
-      "confidence": "wysoka",
-      "cluster": "bezpieczne-podlasie-granica"
-    },
-    {
-      "post_id": "2129869632232464677",
-      "handle": "PAPinformacje",
-      "posted_utc": "2026-12-07T09:24Z",
-      "text": "Premier Tusk rozpoczął wizytę w Chinach #PAPinformacje https://www.pap.pl/aktualnosci/premier-tusk-rozpoczal-wizyte-w-chinach",
-      "category": "polityka",
-      "urgency_hint": "dziennik",
-      "confidence": "wysoka",
-      "cluster": "tusk-chiny"
-    },
-    {
-      "post_id": "2129869400044105968",
-      "handle": "PAPinformacje",
-      "posted_utc": "2026-12-07T09:23Z",
-      "text": "Karp najpopularniejszą rybą na święta, pstrąg liderem w skali roku #PAPinformacje https://www.pap.pl/aktualnosci/karp-najpopularniejsza-ryba-na-swieta-pstrag-liderem-w-skali-roku",
-      "category": "inne",
-      "urgency_hint": "niski",
-      "confidence": "wysoka",
-      "cluster": "karp-swieta"
+      "cluster": "mon-prezydent-sgwp"
     }
   ]
 }
