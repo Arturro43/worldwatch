@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-07T08:11Z",
+  "generated_utc": "2026-12-07T10:05Z",
   "version": 4.0,
-  "instance": "B",
+  "instance": "A",
   "list": "brak",
   "groups_checked": [
     "from:DowOperSZ within_time:45m",
@@ -15,41 +15,51 @@
   ],
   "handles_not_checked": [],
   "searches": {
-    "from:DowOperSZ within_time:45m": 0,
+    "from:DowOperSZ within_time:45m": 1,
     "from:RCB_RP within_time:45m": 0,
     "from:PAPinformacje within_time:45m": 3
   },
-  "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404, Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min. Znaleziono 3 posty z PAPinformacje.",
+  "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404, Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min. Znaleziono 1 post z DowOperSZ i 3 z PAPinformacje.",
   "items": [
     {
-      "post_id": "2129850062947897618",
+      "post_id": "2129877105080991786",
       "handle": "PAPinformacje",
-      "posted_utc": "2026-12-07T08:06Z",
-      "text": "Udana akcja łowcy cieni. Wpadło trzech poszukiwanych [WIDEO] #PAPinformacje https://www.pap.pl/aktualnosci/lowcy-cieni-cbsp-zatrzymali-trzech-poszukiwanych-w-zwiazku-z-min-przestepstwami",
+      "posted_utc": "2026-12-07T09:54Z",
+      "text": "Gołoledź w całej Polsce. IMGW ostrzega kierowców i pieszych [WIDEO] #PAPinformacje https://www.pap.pl/aktualnosci/imgw-ostrzega-przed-gololedzia-w-calej-polsce",
+      "category": "pogoda",
+      "urgency_hint": "ważne",
+      "confidence": "wysoka",
+      "cluster": "gololedz-imgw"
+    },
+    {
+      "post_id": "2129871028491014271",
+      "handle": "DowOperSZ",
+      "posted_utc": "2026-12-07T09:29Z",
+      "text": "W ramach operacji #BezpiecznePodlasie żołnierze #WojskoPolskie każdego dnia wspierają @Straz_Graniczna w ochronie wschodniej granicy Rzeczypospolitej Polskiej. 2‍4‍/7‍ wspólnie stoimy na straży bezpieczeństwa naszej Ojczyzny 🇵🇱.\n\n#PołączeniDlaBezpieczeństwa🤝#JointForSecurity",
       "category": "bezpieczeństwo",
       "urgency_hint": "dziennik",
       "confidence": "wysoka",
-      "cluster": "lowcy-cieni-cbsp"
+      "cluster": "bezpieczne-podlasie-granica"
     },
     {
-      "post_id": "2129849738895704544",
+      "post_id": "2129869632232464677",
       "handle": "PAPinformacje",
-      "posted_utc": "2026-12-07T08:05Z",
-      "text": "Polska pisarka z Reykjaviku: Islandia to najlepsze miejsce do życia, zimą człowiek wchodzi w tryb niedźwiedzi #PAPinformacje https://www.pap.pl/aktualnosci/polska-pisarka-z-reykjaviku-islandia-najlepsze-miejsce-do-zycia-zima-czlowiek-wchodzi-w",
+      "posted_utc": "2026-12-07T09:24Z",
+      "text": "Premier Tusk rozpoczął wizytę w Chinach #PAPinformacje https://www.pap.pl/aktualnosci/premier-tusk-rozpoczal-wizyte-w-chinach",
+      "category": "polityka",
+      "urgency_hint": "dziennik",
+      "confidence": "wysoka",
+      "cluster": "tusk-chiny"
+    },
+    {
+      "post_id": "2129869400044105968",
+      "handle": "PAPinformacje",
+      "posted_utc": "2026-12-07T09:23Z",
+      "text": "Karp najpopularniejszą rybą na święta, pstrąg liderem w skali roku #PAPinformacje https://www.pap.pl/aktualnosci/karp-najpopularniejsza-ryba-na-swieta-pstrag-liderem-w-skali-roku",
       "category": "inne",
       "urgency_hint": "niski",
       "confidence": "wysoka",
-      "cluster": "islandia-pisarka"
-    },
-    {
-      "post_id": "2129841808737779747",
-      "handle": "PAPinformacje",
-      "posted_utc": "2026-12-07T07:33Z",
-      "text": "Chiny przeprowadziły test broni kosmicznej. Pentagon potwierdza #PAPinformacje https://www.pap.pl/aktualnosci/amerykanski-admiral-chiny-przeprowadzily-test-broni-kosmicznej",
-      "category": "bezpieczeństwo",
-      "urgency_hint": "dziennik",
-      "confidence": "wysoka",
-      "cluster": "chiny-bron-kosmiczna"
+      "cluster": "karp-swieta"
     }
   ]
 }
