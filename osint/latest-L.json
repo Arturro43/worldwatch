@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-07T18:05Z",
+  "generated_utc": "2026-12-07T18:06Z",
   "version": 4.0,
-  "instance": "A",
+  "instance": "B",
   "list": "brak",
   "groups_checked": [
     "from:DowOperSZ within_time:45m",
@@ -26,7 +26,7 @@
       "author": "PAPinformacje",
       "timestamp": "2026-12-07T17:35:39Z",
       "content": "Tatry. Ratownicy TOPR odnale\u017ali cia\u0142o poszukiwanej 52-letniej turystki\n#PAPinformacje \nhttps://www.pap.pl/aktualnosci/tatry-ratownicy-topr-odnalezli-cialo-poszukiwanej-52-letniej-turystki",
-      "engagement": {"likes": 0, "reposts": 1, "replies": 0, "views": 1010},
+      "engagement": {"likes": 0, "reposts": 1, "replies": 0, "views": 1029},
       "media": false,
       "category": "katastrofa",
       "urgency_hint": "dziennik"
