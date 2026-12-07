@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-07T20:06Z",
+  "generated_utc": "2026-12-07T22:07Z",
   "version": 4.0,
   "instance": "A",
   "list": "brak",
@@ -17,19 +17,8 @@
   "searches": {
     "from:DowOperSZ within_time:45m": 0,
     "from:RCB_RP within_time:45m": 0,
-    "from:PAPinformacje within_time:45m": 1
+    "from:PAPinformacje within_time:45m": 0
   },
-  "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404, Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min. Znaleziono 0 post\u00f3w z DowOperSZ, 0 z RCB_RP i 1 z PAPinformacje.",
-  "items": [
-    {
-      "id": "2130030799848161368",
-      "author": "PAPinformacje",
-      "timestamp": "2026-12-07T20:04:51Z",
-      "content": "Polskie pi\u0142karki r\u0119czne wygra\u0142y z Ukrain\u0105 w 2. kolejce mistrzostw Europy [ZDJ\u0118CIA]\n#PAPinformacje \nhttps://www.pap.pl/aktualnosci/polskie-pilkarki-reczne-wygraly-z-ukraina-w-2-kolejce-mistrzostw-europy-zdjecia",
-      "engagement": {"likes": 0, "reposts": 0, "replies": 0, "views": 244},
-      "media": true,
-      "category": "sport",
-      "urgency_hint": "dziennik"
-    }
-  ]
+  "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404, Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min. Znaleziono 0 post\u00f3w z DowOperSZ, 0 z RCB_RP i 0 z PAPinformacje.",
+  "items": []
 }
