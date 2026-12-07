@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-07T07:11Z",
+  "generated_utc": "2026-12-07T08:11Z",
   "version": 4.0,
   "instance": "B",
   "list": "brak",
@@ -17,30 +17,39 @@
   "searches": {
     "from:DowOperSZ within_time:45m": 0,
     "from:RCB_RP within_time:45m": 0,
-    "from:PAPinformacje within_time:45m": 2
+    "from:PAPinformacje within_time:45m": 3
   },
-  "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404, Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min. Znaleziono 2 posty z PAPinformacje.",
+  "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404, Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min. Znaleziono 3 posty z PAPinformacje.",
   "items": [
     {
-      "post_id": "2129827891135557710",
+      "post_id": "2129850062947897618",
       "handle": "PAPinformacje",
-      "posted_utc": "2026-12-07T06:38Z",
-      "text": "El. ME 2028. Czterech współgospodarzy, więc skomplikowane zasady awansu #PAPinformacje https://www.pap.pl/aktualnosci/el-me-2028-czterech-wspolgospodarzy-wiec-skomplikowane-zasady-awansu",
-      "category": "sport",
-      "urgency_hint": "niski",
+      "posted_utc": "2026-12-07T08:06Z",
+      "text": "Udana akcja łowcy cieni. Wpadło trzech poszukiwanych [WIDEO] #PAPinformacje https://www.pap.pl/aktualnosci/lowcy-cieni-cbsp-zatrzymali-trzech-poszukiwanych-w-zwiazku-z-min-przestepstwami",
+      "category": "bezpieczeństwo",
+      "urgency_hint": "dziennik",
       "confidence": "wysoka",
-      "cluster": "euro-2028"
+      "cluster": "lowcy-cieni-cbsp"
     },
     {
-      "post_id": "2129827800756691184",
+      "post_id": "2129849738895704544",
       "handle": "PAPinformacje",
-      "posted_utc": "2026-12-07T06:38Z",
-      "text": "Wojciech Kuśpik z nagrodą Zasłużony dla Nauki Śląskiej #PAPinformacje https://www.pap.pl/aktualnosci/katowice-wojciech-kuspik-z-nagroda-zasluzony-dla-nauki-slaskiej",
+      "posted_utc": "2026-12-07T08:05Z",
+      "text": "Polska pisarka z Reykjaviku: Islandia to najlepsze miejsce do życia, zimą człowiek wchodzi w tryb niedźwiedzi #PAPinformacje https://www.pap.pl/aktualnosci/polska-pisarka-z-reykjaviku-islandia-najlepsze-miejsce-do-zycia-zima-czlowiek-wchodzi-w",
       "category": "inne",
       "urgency_hint": "niski",
       "confidence": "wysoka",
-      "location": "Katowice",
-      "cluster": "nagroda-slask"
+      "cluster": "islandia-pisarka"
+    },
+    {
+      "post_id": "2129841808737779747",
+      "handle": "PAPinformacje",
+      "posted_utc": "2026-12-07T07:33Z",
+      "text": "Chiny przeprowadziły test broni kosmicznej. Pentagon potwierdza #PAPinformacje https://www.pap.pl/aktualnosci/amerykanski-admiral-chiny-przeprowadzily-test-broni-kosmicznej",
+      "category": "bezpieczeństwo",
+      "urgency_hint": "dziennik",
+      "confidence": "wysoka",
+      "cluster": "chiny-bron-kosmiczna"
     }
   ]
 }
