@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-07T06:06Z",
+  "generated_utc": "2026-12-07T07:11Z",
   "version": 4.0,
-  "instance": "A",
+  "instance": "B",
   "list": "brak",
   "groups_checked": [
     "from:DowOperSZ within_time:45m",
@@ -17,8 +17,30 @@
   "searches": {
     "from:DowOperSZ within_time:45m": 0,
     "from:RCB_RP within_time:45m": 0,
-    "from:PAPinformacje within_time:45m": 0
+    "from:PAPinformacje within_time:45m": 2
   },
-  "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404, Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min. Brak post\u00f3w w oknie 45 min.",
-  "items": []
+  "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404, Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min. Znaleziono 2 posty z PAPinformacje.",
+  "items": [
+    {
+      "post_id": "2129827891135557710",
+      "handle": "PAPinformacje",
+      "posted_utc": "2026-12-07T06:38Z",
+      "text": "El. ME 2028. Czterech współgospodarzy, więc skomplikowane zasady awansu #PAPinformacje https://www.pap.pl/aktualnosci/el-me-2028-czterech-wspolgospodarzy-wiec-skomplikowane-zasady-awansu",
+      "category": "sport",
+      "urgency_hint": "niski",
+      "confidence": "wysoka",
+      "cluster": "euro-2028"
+    },
+    {
+      "post_id": "2129827800756691184",
+      "handle": "PAPinformacje",
+      "posted_utc": "2026-12-07T06:38Z",
+      "text": "Wojciech Kuśpik z nagrodą Zasłużony dla Nauki Śląskiej #PAPinformacje https://www.pap.pl/aktualnosci/katowice-wojciech-kuspik-z-nagroda-zasluzony-dla-nauki-slaskiej",
+      "category": "inne",
+      "urgency_hint": "niski",
+      "confidence": "wysoka",
+      "location": "Katowice",
+      "cluster": "nagroda-slask"
+    }
+  ]
 }
