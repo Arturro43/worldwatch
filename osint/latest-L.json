@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-07T18:06Z",
+  "generated_utc": "2026-12-07T19:07Z",
   "version": 4.0,
   "instance": "B",
   "list": "brak",
@@ -17,18 +17,38 @@
   "searches": {
     "from:DowOperSZ within_time:45m": 0,
     "from:RCB_RP within_time:45m": 0,
-    "from:PAPinformacje within_time:45m": 1
+    "from:PAPinformacje within_time:45m": 3
   },
-  "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404, Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min. Znaleziono 0 post\u00f3w z DowOperSZ, 0 z RCB_RP i 1 z PAPinformacje.",
+  "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404, Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min. Znaleziono 0 post\u00f3w z DowOperSZ, 0 z RCB_RP i 3 z PAPinformacje.",
   "items": [
     {
-      "id": "2129993251872510455",
+      "id": "2130015291270902270",
       "author": "PAPinformacje",
-      "timestamp": "2026-12-07T17:35:39Z",
-      "content": "Tatry. Ratownicy TOPR odnale\u017ali cia\u0142o poszukiwanej 52-letniej turystki\n#PAPinformacje \nhttps://www.pap.pl/aktualnosci/tatry-ratownicy-topr-odnalezli-cialo-poszukiwanej-52-letniej-turystki",
-      "engagement": {"likes": 0, "reposts": 1, "replies": 0, "views": 1029},
+      "timestamp": "2026-12-07T19:03:13Z",
+      "content": "Trump: je\u015bli dojdzie do shutdownu, wycofam si\u0142y z Europy i ca\u0142ego \u015bwiata\n#PAPinformacje \nhttps://www.pap.pl/aktualnosci/trump-jesli-dojdzie-do-shutdownu-wycofam-sily-z-europy-i-calego-swiata",
+      "engagement": {"likes": 0, "reposts": 2, "replies": 0, "views": 509},
       "media": false,
-      "category": "katastrofa",
+      "category": "polityka",
+      "urgency_hint": "dziennik"
+    },
+    {
+      "id": "2130009274684186739",
+      "author": "PAPinformacje",
+      "timestamp": "2026-12-07T18:39:19Z",
+      "content": "USA/ Trump: je\u015bli dojdzie do shutdownu, wycofam si\u0142y z Europy i ca\u0142ego \u015bwiata\n#PAPinformacje",
+      "engagement": {"likes": 32, "reposts": 7, "replies": 9, "views": 3073},
+      "media": true,
+      "category": "polityka",
+      "urgency_hint": "dziennik"
+    },
+    {
+      "id": "2130007085504925819",
+      "author": "PAPinformacje",
+      "timestamp": "2026-12-07T18:30:37Z",
+      "content": "Polskie pi\u0142karki r\u0119czne wygra\u0142y z Ukrain\u0105 32:24 w 2. kolejce mistrzostw Europy\n#PAPinformacje",
+      "engagement": {"likes": 1, "reposts": 0, "replies": 1, "views": 1165},
+      "media": true,
+      "category": "sport",
       "urgency_hint": "dziennik"
     }
   ]
