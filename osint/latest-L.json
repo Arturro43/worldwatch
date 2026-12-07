@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-07T15:14Z",
+  "generated_utc": "2026-12-07T16:08Z",
   "version": 4.0,
   "instance": "A",
   "list": "brak",
@@ -16,24 +16,20 @@
   "handles_not_checked": [],
   "searches": {
     "from:DowOperSZ within_time:45m": 0,
-    "from:RCB_RP within_time:45m": 0,
-    "from:PAPinformacje within_time:45m": 2
+    "from:RCB_RP within_time:45m": 1,
+    "from:PAPinformacje within_time:45m": 0
   },
-  "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404, Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min. Znaleziono 0 post\u00f3w z DowOperSZ, 0 z RCB_RP i 2 z PAPinformacje.",
+  "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404, Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min. Znaleziono 0 post\u00f3w z DowOperSZ, 1 z RCB_RP i 0 z PAPinformacje.",
   "items": [
     {
-      "id": "2129957387541115148",
-      "author": "PAPinformacje",
-      "timestamp": "2026-12-07T15:13:08Z",
-      "content": "Podkarpackie. Lotnisko Rzesz\u00f3w-Jasionka ma nowe wozy stra\u017cackie za ponad 9 mln z\u0142\n#PAPinformacje \nhttps://www.pap.pl/aktualnosci/podkarpackie-lotnisko-rzeszow-jasionka-ma-nowe-wozy-strazackie-za-ponad-9-mln-zl",
-      "engagement": {"likes": 0, "reposts": 0, "replies": 0, "views": 324}
-    },
-    {
-      "id": "2129957273661583366",
-      "author": "PAPinformacje",
-      "timestamp": "2026-12-07T15:12:41Z",
-      "content": "PKW odrzuci\u0142a sprawozdanie finansowe partii Konfederacja Korony Polskiej Grzegorza Brauna za 2025 rok\n#PAPinformacje \nhttps://www.pap.pl/aktualnosci/problemy-partii-grzegorza-brauna-pkw-odrzucila-sprawozdanie-finansowe",
-      "engagement": {"likes": 0, "reposts": 0, "replies": 0, "views": 344}
+      "id": "2129962659168547016",
+      "author": "RCB_RP",
+      "timestamp": "2026-12-07T15:34:05Z",
+      "content": "📲 Alerty RCB w aplikacji mObywatel! \nBezpiecze\u0144stwo zawsze pod r\u0119k\u0105.\n\nAlerty RCB b\u0119d\u0105 dost\u0119pne teraz r\u00f3wnie\u017c w aplikacji mObywatel. Co to oznacza dla u\u017cytkownik\u00f3w?\n\nℹ️Dodatkowy kana\u0142 informacji \u2013 dost\u0119p do aktualnych Alert\u00f3w RCB bezpo\u015brednio w aplikacji mObywatel\n🔓Bez logowania \u2013 tre\u015b\u0107 ostrze\u017ce\u0144 b\u0119dzie mo\u017cna sprawdzi\u0107 bez logowania si\u0119 do aplikacji\n📍Wyb\u00f3r lokalizacji \u2013 mo\u017cliwo\u015b\u0107 otrzymywania informacji o zagro\u017ceniach dotycz\u0105cych wybranych powiat\u00f3w w Polsce, nie tylko miejsca zamieszkania\n🗂\ufe0fArchiwum - dost\u0119p do wcze\u015bniejszych komunikat\u00f3w\n\n📅 Wdra\u017canie nowej funkcji rozpocznie si\u0119 w nocy z 7 na 8 grudnia.",
+      "engagement": {"likes": 12, "reposts": 2, "replies": 0, "views": 2503},
+      "media": true,
+      "category": "bezpiecze\u0144stwo",
+      "urgency_hint": "dziennik"
     }
   ]
 }
