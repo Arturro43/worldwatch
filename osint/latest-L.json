@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-07T11:07Z",
+  "generated_utc": "2026-12-07T13:10Z",
   "version": 4.0,
-  "instance": "B",
+  "instance": "A",
   "list": "brak",
   "groups_checked": [
     "from:DowOperSZ within_time:45m",
@@ -17,19 +17,40 @@
   "searches": {
     "from:DowOperSZ within_time:45m": 0,
     "from:RCB_RP within_time:45m": 0,
-    "from:PAPinformacje within_time:45m": 1
+    "from:PAPinformacje within_time:45m": 3
   },
-  "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404, Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min. Znaleziono 0 postów z DowOperSZ, 0 z RCB_RP i 1 z PAPinformacje.",
+  "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404, Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min. Znaleziono 0 post\u00f3w z DowOperSZ, 0 z RCB_RP i 3 z PAPinformacje.",
   "items": [
     {
-      "post_id": "2129887974880100537",
+      "post_id": "2129923749168177263",
       "handle": "PAPinformacje",
-      "posted_utc": "2026-12-07T10:37Z",
-      "text": "Szef MON spotka się z prezydentem i szefem SGWP. Rozmowy będą dotyczyć bezpieczeństwa #PAPinformacje https://www.pap.pl/aktualnosci/szef-mon-o-spotkaniu-z-prezydentem-i-szefem-sgwp-rozmowy-o-bazie-usa-wschodniej-0",
-      "category": "bezpieczeństwo",
-      "urgency_hint": "ważne",
+      "posted_utc": "2026-12-07T12:59Z",
+      "text": "Kto i jak kszta\u0142tuje nasz obraz \u015bwiata?\n\nTo temat VII Konferencji Media Przysz\u0142o\u015bci PAP.\n\nW programie:\n\n\ud83d\udccc debata z Dominik\u0105 Sitnick\u0105 (@oko_press), Szymonem Ossowskim (@UAM_Poznan) i Kaj\u0105 Puto (Krytyka Polityczna), prowadzenie: B\u0142a\u017cej Strzelczyk, Fact-Checking PAP\n\n\ud83d\udccc premiera raportu PAP MediaRoom o cytowalno\u015bci informacji w narz\u0119dziach AI\n\n\ud83d\udccc debata o wp\u0142ywie AI na komunikacj\u0119 i PR z udzia\u0142em dr. \u0141ukasza Iwasi\u0144skiego (@UniWarszawski), \u0141ukasza Noszczaka (@Int_Wydarzenia), Karoliny Broniarek (@ERGO_Hestia) i Paw\u0142a Nowackiego (https://t.co/MnbliovKH3), prowadzenie: Ryszard Ni\u017cewski, zast\u0119pca dyrektora Biura Operacyjnego PAP.\n\n10 grudnia | Centrum Prasowe PAP\n\n\u27a1\ufe0f https://t.co/frr4icBnyF \ud83d\udce9 konferencja@pap.pl",
+      "category": "media",
+      "urgency_hint": "dziennik",
       "confidence": "wysoka",
-      "cluster": "mon-prezydent-sgwp"
+      "cluster": "konferencja-media-przyszlosci"
+    },
+    {
+      "post_id": "2129921273509863599",
+      "handle": "PAPinformacje",
+      "posted_utc": "2026-12-07T12:49Z",
+      "text": "TOPR szuka 52-letniej turystki. Mia\u0142a wjecha\u0107 na Kasprowy Wierch\n#PAPinformacje \nhttps://www.pap.pl/aktualnosci/tatry-topr-szuka-52-letniej-turystki-prawdopodobnie-wjechala-na-kasprowy-wierch",
+      "category": "bezpiecze\u0144stwo",
+      "urgency_hint": "wa\u017cne",
+      "confidence": "wysoka",
+      "location": "Tatry, Kasprowy Wierch",
+      "cluster": "topr-poszukiwania-turystki"
+    },
+    {
+      "post_id": "2129918268467208355",
+      "handle": "PAPinformacje",
+      "posted_utc": "2026-12-07T12:37Z",
+      "text": "Eliminacje Euro 2028. Reprezentacja Polski pozna\u0142a terminarz mecz\u00f3w\n#PAPinformacje \nhttps://www.pap.pl/aktualnosci/eliminacje-euro-2028-reprezentacja-polski-poznala-terminarz",
+      "category": "sport",
+      "urgency_hint": "dziennik",
+      "confidence": "wysoka",
+      "cluster": "euro-2028-terminarz"
     }
   ]
 }
