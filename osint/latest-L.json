@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-08T02:06Z",
+  "generated_utc": "2026-12-08T02:10Z",
   "version": 4.0,
-  "instance": "B",
+  "instance": "A",
   "list": "brak",
   "groups_checked": [
     "from:DowOperSZ within_time:45m",
@@ -20,5 +20,6 @@
     "from:PAPinformacje within_time:45m": 0
   },
   "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404, Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min. Znaleziono 0 post\u00f3w z DowOperSZ, 0 z RCB_RP i 0 z PAPinformacje.",
-  "items": []
+  "items": [],
+  "note": "Instance A: accounts verified, latest posts from previous day, no activity in last 45min as of 2026-12-08 03:09 CET."
 }
