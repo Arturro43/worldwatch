@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-08T05:08Z",
+  "generated_utc": "2026-12-08T06:10Z",
   "version": 4.0,
   "instance": "B",
   "list": "brak",
@@ -17,9 +17,18 @@
   "searches": {
     "from:DowOperSZ within_time:45m": 0,
     "from:RCB_RP within_time:45m": 0,
-    "from:PAPinformacje within_time:45m": 0
+    "from:PAPinformacje within_time:45m": 1
   },
-  "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404, Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min. Znaleziono 0 post\u00f3w z DowOperSZ, 0 z RCB_RP i 0 z PAPinformacje.",
-  "items": [],
-  "note": "Instance B: accounts verified, no activity in last 45min as of 2026-12-08 06:08 CET."
+  "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404, Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min. Znaleziono 0 post\u00f3w z DowOperSZ, 0 z RCB_RP i 1 z PAPinformacje.",
+  "items": [
+    {
+      "id": "2130179967023456498",
+      "author": "PAPinformacje",
+      "timestamp": "2026-12-08T05:57:35Z",
+      "text": "Eksperci: gro\u017aba Trumpa ws. wycofania wojsk z Europy nie ma sensu i jest niewykonalna\n#PAPinformacje \nhttps://www.pap.pl/aktualnosci/usa-eksperci-grozba-trumpa-ws-wycofania-wojsk-z-europy-nie-ma-sensu-i-jest-niewykonalna",
+      "url": "https://x.com/PAPinformacje/status/2130179967023456498",
+      "engagement": {"likes": 0, "reposts": 0, "replies": 0, "views": 488}
+    }
+  ],
+  "note": "Instance B: accounts verified, 1 post from PAPinformacje in last ~60min as of 2026-12-08 07:10 CET. No activity from DowOperSZ or RCB_RP."
 }
