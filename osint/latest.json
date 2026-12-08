@@ -1,18 +1,14 @@
 {
-  "generated_utc": "2026-12-07T22:06Z",
+  "generated_utc": "2026-12-08T00:08Z",
   "version": 4.0,
   "list": "brak",
   "groups_checked": [],
   "handles_checked": ["DowOperSZ", "RCB_RP", "MON_GOV_PL", "Straz_Graniczna", "PolskaPolicja", "PAPinformacje", "rmf24pl", "tvn24"],
   "handles_not_checked": [],
-  "searches": {"official_group": 0, "media_group": 10, "pap_pol": 2, "rmf_tvn": 10, "rmf": 10, "tvn": 6, "pap": 2, "dow": 0, "rcb": 0, "mon": 0, "sg": 0, "policja": 0},
+  "searches": {"official_group": 0, "media_group": 2, "rmf24pl": 2, "tvn24": 0, "PAPinformacje": 0, "DowOperSZ": 0, "RCB_RP": 0, "MON_GOV_PL": 0, "Straz_Graniczna": 0, "PolskaPolicja": 0},
   "error": "brak listy",
   "items": [
-    {"post_id": "2130058851567149509", "handle": "rmf24pl", "posted_utc": "2026-12-07T21:56Z", "text": "Kushner i Witkoff nagle wyciągnęli fałszywkę. „Wszyscy byli w szoku” https://www.rmf24.pl/fakty/swiat/news-kushner-i-witkoff-nagle-wyciagneli-falszywke-wszyscy-byli-w-,nIdn,1029372", "category": "polityka", "urgency_hint": "dziennik", "confidence": "wysoka", "location": "USA", "cluster": "kushner-witkoff-falszywka"},
-    {"post_id": "2130056294883045517", "handle": "rmf24pl", "posted_utc": "2026-12-07T21:46Z", "text": "Co dalej z ustawą dotyczącą DSA po dwóch wetach prezydenta Karola Nawrockiego? Wicepremier Krzysztof Gawkowski wystosował oficjalne pismo do głowy państwa z pytaniem, jakie zapisy jest w stanie zaakceptować – na razie jednak Pałac Prezydencki nie odpowiedział.", "category": "polityka", "urgency_hint": "dziennik", "confidence": "wysoka", "location": "Polska", "cluster": "dsa-weto-nawrocki"},
-    {"post_id": "2130043488255254531", "handle": "rmf24pl", "posted_utc": "2026-12-07T20:55Z", "text": "Kosiniak-Kamysz skomentował groźbę wycofania wojsk amerykańskich https://www.rmf24.pl/fakty/polska/news-kosiniak-kamysz-skomentowal-grozbe-wycofania-wojsk-amerykans,nIdn,1029370", "category": "bezpieczeństwo", "urgency_hint": "ważne", "confidence": "wysoka", "location": "Polska", "cluster": "trump-shutdown-wojska", "corroborated_by": ["tvn24"]},
-    {"post_id": "2130038899003032024", "handle": "tvn24", "posted_utc": "2026-12-07T20:37Z", "text": "To jest bardzo mało prawdopodobne, bo wycofanie żołnierzy z różnych krajów to są lata. Ja bym do tej wypowiedzi bardzo się nie przywiązywał - powiedział w @KropkaNadI minister koordynator służb specjalnych Tomasz Siemoniak. https://tvn24.pl/polska/donald-trump-pisze-ze-w-razie-shutdownu-zostana-wycofane-wojska-z-europy-i-calego-swiata-tomasz-siemoniak-komentuje-st9376888", "category": "bezpieczeństwo", "urgency_hint": "ważne", "confidence": "wysoka", "location": "Polska", "cluster": "trump-shutdown-wojska", "corroborated_by": ["rmf24pl"]},
-    {"post_id": "2130038563282530522", "handle": "rmf24pl", "posted_utc": "2026-12-07T20:35Z", "text": "Rutte: Wschodnia flanka NATO nie będzie przedmiotem rozmów pokojowych https://www.rmf24.pl/fakty/swiat/news-rutte-wschodnia-flanka-nato-nie-bedzie-przedmiotem-rozmow-po,nIdn,1029366", "category": "bezpieczeństwo", "urgency_hint": "ważne", "confidence": "wysoka", "location": "Europa", "cluster": "rutte-flanka-nato"},
-    {"post_id": "2130035742806278316", "handle": "rmf24pl", "posted_utc": "2026-12-07T20:24Z", "text": "Siemoniak: Służby specjalne nie mają Pegasusa https://www.rmf24.pl/fakty/polska/news-siemoniak-sluzby-specjalne-nie-maja-pegasusa,nIdn,1029368", "category": "bezpieczeństwo", "urgency_hint": "ważne", "confidence": "wysoka", "location": "Polska", "cluster": "siemoniak-pegasus"}
+    {"post_id": "2130066168866103685", "handle": "rmf24pl", "posted_utc": "2026-12-07T22:25Z", "text": "Ostrzał w cieśninie Ormuz. Tankowiec z gazem stanął w ogniu https://www.rmf24.pl/fakty/swiat/news-ostrzal-w-ciesninie-ormuz-tankowiec-z-gazem-stanal-w-ogniu,nIdn,1029373", "category": "bezpieczeństwo", "urgency_hint": "ważne", "confidence": "wysoka", "location": "Cieśnina Ormuz", "cluster": "ostrzal-ormuz-tankowiec"},
+    {"post_id": "2130058851567149509", "handle": "rmf24pl", "posted_utc": "2026-12-07T21:56Z", "text": "Kushner i Witkoff nagle wyciągnęli fałszywę. „Wszyscy byli w szoku” https://www.rmf24.pl/fakty/swiat/news-kushner-i-witkoff-nagle-wyciagneli-falszywke-wszyscy-byli-w-,nIdn,1029372", "category": "polityka", "urgency_hint": "dziennik", "confidence": "wysoka", "location": "USA", "cluster": "kushner-witkoff-falszywka"}
   ]
 }
