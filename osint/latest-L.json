@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-08T19:05Z",
+  "generated_utc": "2026-12-08T19:24Z",
   "version": 4.0,
   "instance": "A",
   "list": "brak",
@@ -17,9 +17,18 @@
   "searches": {
     "from:DowOperSZ within_time:45m": 0,
     "from:RCB_RP within_time:45m": 0,
-    "from:PAPinformacje within_time:45m": 0
+    "from:PAPinformacje within_time:45m": 1
   },
-  "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404, Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min. Znaleziono 0 post\u00f3w z DowOperSZ, 0 z RCB_RP i 0 z PAPinformacje.",
-  "items": [],
-  "note": "Instance A: fallback search completed. 0 posts from DowOperSZ, 0 from RCB_RP, 0 from PAPinformacje within last 45min as of ~2026-12-08 20:05 CET."
+  "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404, Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min. Znaleziono 0 post\u00f3w z DowOperSZ, 0 z RCB_RP i 1 z PAPinformacje.",
+  "items": [
+    {
+      "id": "2130379766251639269",
+      "author": "PAPinformacje",
+      "timestamp": "Tue, 08 Dec 2026 19:11:31 GMT",
+      "content": "Rutte: nie wiadomo jeszcze, czy upadek rosyjskich pocisk\u00f3w w Polsce by\u0142 celowy\n#PAPinformacje \nhttps://www.pap.pl/aktualnosci/rutte-nie-wiadomo-jeszcze-czy-upadek-rosyjskich-pociskow-w-polsce-byl-celowy",
+      "url": "https://x.com/PAPinformacje/status/2130379766251639269",
+      "engagement": {"likes": 0, "reposts": 1, "quotes": 0, "replies": 0, "bookmarks": 0, "views": 809}
+    }
+  ],
+  "note": "Instance A: fallback search completed. 0 posts from DowOperSZ, 0 from RCB_RP, 1 from PAPinformacje within last 45min as of ~2026-12-08 20:24 CET."
 }
