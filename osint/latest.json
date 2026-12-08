@@ -1,14 +1,59 @@
 {
-  "generated_utc": "2026-12-08T06:05Z",
+  "generated_utc": "2026-12-08T07:08Z",
   "version": 4.0,
   "list": "brak",
-  "groups_checked": [],
+  "groups_checked": ["G_fallback_officials"],
   "handles_checked": ["DowOperSZ", "RCB_RP", "MON_GOV_PL", "Straz_Graniczna", "PolskaPolicja", "PAPinformacje", "rmf24pl", "tvn24"],
   "handles_not_checked": [],
   "searches": {
-    "(from:DowOperSZ OR from:RCB_RP OR from:MON_GOV_PL OR from:Straz_Graniczna OR from:PolskaPolicja) within_time:75m -filter:replies": 2,
-    "(from:PAPinformacje OR from:rmf24pl OR from:tvn24) within_time:75m -filter:replies": 7
+    "(from:DowOperSZ OR from:RCB_RP OR from:MON_GOV_PL OR from:Straz_Graniczna OR from:PolskaPolicja) within_time:75m -filter:replies": 3,
+    "(from:PAPinformacje OR from:rmf24pl OR from:tvn24) within_time:75m -filter:replies": 3
   },
   "error": "brak listy",
-  "items": []
+  "items": [
+    {
+      "post_id": "2130197701866492328",
+      "handle": "Straz_Graniczna",
+      "posted_utc": "2026-12-08T07:08Z",
+      "text": "7 grudnia na granicy z Bialorusia nie odnotowano prob nielegalnego przedostania sie do Polski. #BezpiecznaGranica",
+      "category": "bezpieczenstwo",
+      "urgency_hint": "dziennik",
+      "confidence": "wysoka",
+      "location": "granica Polska-Bialorus",
+      "media": "zdjecie"
+    },
+    {
+      "post_id": "2130196931833995756",
+      "handle": "Straz_Graniczna",
+      "posted_utc": "2026-12-08T07:05Z",
+      "text": "43-letnia obywatelka Ukrainy poszukiwana przez wloskie organy scigania zatrzymana na przejsciu granicznym w Malhowicach. Poszukiwana Europejskim Nakazem Aresztowania za udzial w zorganizowanej grupie przemycajacej ludzi. Tymczasowo aresztowana na 60 dni.",
+      "category": "bezpieczenstwo",
+      "urgency_hint": "wazne",
+      "confidence": "wysoka",
+      "location": "Malhowice, Polska",
+      "media": "zdjecie"
+    },
+    {
+      "post_id": "2130195734192345195",
+      "handle": "rmf24pl",
+      "posted_utc": "2026-12-08T07:00Z",
+      "text": "Prezydent Stanow Zjednoczonych Donald Trump zagrozil, ze w przypadku paralizu budzetowego USA wycofa swoje sily zbrojne z Europy, Azji i Afryki. Trump zapowiedzial takze wycofanie pomocy dla Ukrainy.",
+      "category": "polityka",
+      "urgency_hint": "wazne",
+      "confidence": "srednia",
+      "location": "USA, Europa",
+      "media": "wideo",
+      "cluster": "trump-wycofanie-wojsk-europa"
+    },
+    {
+      "post_id": "2130195022654165086",
+      "handle": "tvn24",
+      "posted_utc": "2026-12-08T06:57Z",
+      "text": "Jesli zakonczy te wojne, bedzie pierwszym zaproszonym - powiedzial Donald Trump, pytany o powody niezaproszenia Wolodymyra Zelenskiego na szczyt G20, ktory rusza w przyszlym tygodniu w Miami.",
+      "category": "polityka",
+      "urgency_hint": "wazne",
+      "confidence": "srednia",
+      "location": "USA"
+    }
+  ]
 }
