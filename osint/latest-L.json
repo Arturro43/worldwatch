@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-08T08:07Z",
+  "generated_utc": "2026-12-08T09:08Z",
   "version": 4.0,
-  "instance": "A",
+  "instance": "B",
   "list": "brak",
   "groups_checked": [
     "from:DowOperSZ within_time:45m",
@@ -22,13 +22,13 @@
   "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404, Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min. Znaleziono 0 post\u00f3w z DowOperSZ, 0 z RCB_RP i 1 z PAPinformacje.",
   "items": [
     {
-      "id": "2130202203918835881",
+      "id": "2130222827878207630",
       "author": "PAPinformacje",
-      "timestamp": "2026-12-08T07:25:57Z",
-      "text": "R\u00f3wnowa\u017cenie polsko-chi\u0144skich relacji handlowych. Premier spotka si\u0119 w w\u0142adzami Chin\n#PAPinformacje \nhttps://www.pap.pl/aktualnosci/pekin-premier-tusk-rozmowa-z-wladzami-chin-min-o-zrownowazeniu-polsko-chinskich-relacji",
-      "url": "https://x.com/PAPinformacje/status/2130202203918835881",
-      "engagement": {"likes": 36, "reposts": 8, "replies": 2, "views": 1331}
+      "timestamp": "2026-12-08T08:47:54Z",
+      "text": "Wype\u0142nienie magazyn\u00f3w gazu w Polsce spad\u0142o do 85 proc.\n#PAPinformacje \nhttps://www.pap.pl/aktualnosci/wypelnienie-magazynow-gazu-w-polsce-spadlo-do-85-proc",
+      "url": "https://x.com/PAPinformacje/status/2130222827878207630",
+      "engagement": {"likes": 0, "reposts": 0, "replies": 0, "views": 795}
     }
   ],
-  "note": "Instance A: accounts verified, 1 post from PAPinformacje in last 45min as of 2026-12-08 09:07 CET. No activity from DowOperSZ or RCB_RP."
+  "note": "Instance B: accounts verified, 1 post from PAPinformacje in last 45min as of 2026-12-08 10:08 CET. No activity from DowOperSZ or RCB_RP."
 }
