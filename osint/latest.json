@@ -1,14 +1,11 @@
 {
-  "generated_utc": "2026-12-08T00:08Z",
+  "generated_utc": "2026-12-08T01:07Z",
   "version": 4.0,
   "list": "brak",
   "groups_checked": [],
   "handles_checked": ["DowOperSZ", "RCB_RP", "MON_GOV_PL", "Straz_Graniczna", "PolskaPolicja", "PAPinformacje", "rmf24pl", "tvn24"],
   "handles_not_checked": [],
-  "searches": {"official_group": 0, "media_group": 2, "rmf24pl": 2, "tvn24": 0, "PAPinformacje": 0, "DowOperSZ": 0, "RCB_RP": 0, "MON_GOV_PL": 0, "Straz_Graniczna": 0, "PolskaPolicja": 0},
+  "searches": {"official_group": 0, "media_group": 0, "rmf24pl": 0, "tvn24": 0, "PAPinformacje": 0, "DowOperSZ": 0, "RCB_RP": 0, "MON_GOV_PL": 0, "Straz_Graniczna": 0, "PolskaPolicja": 0},
   "error": "brak listy",
-  "items": [
-    {"post_id": "2130066168866103685", "handle": "rmf24pl", "posted_utc": "2026-12-07T22:25Z", "text": "Ostrzał w cieśninie Ormuz. Tankowiec z gazem stanął w ogniu https://www.rmf24.pl/fakty/swiat/news-ostrzal-w-ciesninie-ormuz-tankowiec-z-gazem-stanal-w-ogniu,nIdn,1029373", "category": "bezpieczeństwo", "urgency_hint": "ważne", "confidence": "wysoka", "location": "Cieśnina Ormuz", "cluster": "ostrzal-ormuz-tankowiec"},
-    {"post_id": "2130058851567149509", "handle": "rmf24pl", "posted_utc": "2026-12-07T21:56Z", "text": "Kushner i Witkoff nagle wyciągnęli fałszywę. „Wszyscy byli w szoku” https://www.rmf24.pl/fakty/swiat/news-kushner-i-witkoff-nagle-wyciagneli-falszywke-wszyscy-byli-w-,nIdn,1029372", "category": "polityka", "urgency_hint": "dziennik", "confidence": "wysoka", "location": "USA", "cluster": "kushner-witkoff-falszywka"}
-  ]
+  "items": []
 }
