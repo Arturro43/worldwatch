@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-08T06:10Z",
+  "generated_utc": "2026-12-08T08:07Z",
   "version": 4.0,
-  "instance": "B",
+  "instance": "A",
   "list": "brak",
   "groups_checked": [
     "from:DowOperSZ within_time:45m",
@@ -22,13 +22,13 @@
   "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404, Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min. Znaleziono 0 post\u00f3w z DowOperSZ, 0 z RCB_RP i 1 z PAPinformacje.",
   "items": [
     {
-      "id": "2130179967023456498",
+      "id": "2130202203918835881",
       "author": "PAPinformacje",
-      "timestamp": "2026-12-08T05:57:35Z",
-      "text": "Eksperci: gro\u017aba Trumpa ws. wycofania wojsk z Europy nie ma sensu i jest niewykonalna\n#PAPinformacje \nhttps://www.pap.pl/aktualnosci/usa-eksperci-grozba-trumpa-ws-wycofania-wojsk-z-europy-nie-ma-sensu-i-jest-niewykonalna",
-      "url": "https://x.com/PAPinformacje/status/2130179967023456498",
-      "engagement": {"likes": 0, "reposts": 0, "replies": 0, "views": 488}
+      "timestamp": "2026-12-08T07:25:57Z",
+      "text": "R\u00f3wnowa\u017cenie polsko-chi\u0144skich relacji handlowych. Premier spotka si\u0119 w w\u0142adzami Chin\n#PAPinformacje \nhttps://www.pap.pl/aktualnosci/pekin-premier-tusk-rozmowa-z-wladzami-chin-min-o-zrownowazeniu-polsko-chinskich-relacji",
+      "url": "https://x.com/PAPinformacje/status/2130202203918835881",
+      "engagement": {"likes": 36, "reposts": 8, "replies": 2, "views": 1331}
     }
   ],
-  "note": "Instance B: accounts verified, 1 post from PAPinformacje in last ~60min as of 2026-12-08 07:10 CET. No activity from DowOperSZ or RCB_RP."
+  "note": "Instance A: accounts verified, 1 post from PAPinformacje in last 45min as of 2026-12-08 09:07 CET. No activity from DowOperSZ or RCB_RP."
 }
