@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-08T14:14Z",
+  "generated_utc": "2026-12-08T16:08Z",
   "version": 4.0,
-  "instance": "A",
+  "instance": "B",
   "list": "brak",
   "groups_checked": [
     "from:DowOperSZ within_time:45m",
@@ -15,34 +15,11 @@
   ],
   "handles_not_checked": [],
   "searches": {
-    "from:DowOperSZ within_time:45m": 1,
+    "from:DowOperSZ within_time:45m": 0,
     "from:RCB_RP within_time:45m": 0,
     "from:PAPinformacje within_time:45m": 0
   },
-  "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404, Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min. Znaleziono 1 post z DowOperSZ, 0 z RCB_RP i 0 z PAPinformacje.",
-  "items": [
-    {
-      "id": "2130303152473649246",
-      "author": "Dow\u00f3dztwo Operacyjne RSZ",
-      "username": "DowOperSZ",
-      "timestamp": "2026-12-08T14:07:05Z",
-      "content": "XX zmiana #PKW\u0141OTWA \ud83c\uddf5\ud83c\uddf1 rozpoczyna realizacj\u0119 zada\u0144 mandatowych!  \n\nW Camp \u0100da\u017ei odby\u0142a si\u0119 uroczysto\u015b\u0107 przekazania obowi\u0105zk\u00f3w dow\u00f3dcy Polskiego Kontyngentu Wojskowego na \u0141otwie. W obecno\u015bci I Zast\u0119pcy Dow\u00f3dcy Operacyjnego RSZ, gen. dyw. Macieja Jab\u0142o\u0144skiego, pp\u0142k Robert Markiewicz przekaza\u0142 dowodzenie kontyngentem pp\u0142k. Mariuszowi Antkowiakowi, stoj\u0105cemu na czele XX zmiany, wystawianej przez 10 Brygad\u0119 Kawalerii Pancernej.\n \nKolejna rotacja polskiego kontyngentu jest wyrazem konsekwentnego zaanga\u017cowania Polski w realizacj\u0119 zobowi\u0105za\u0144 sojuszniczych. Wsp\u00f3lnie z \u017co\u0142nierzami pa\u0144stw #NATO, w ramach dowodzonej przez Kanad\u0119 Mi\u0119dzynarodowej Brygady @NATOMNBLatvia, polscy \u017co\u0142nierze wzmacniaj\u0105 zdolno\u015bci obronne Sojuszu w regionie pa\u0144stw ba\u0142tyckich.  \n\nDzi\u0119kujemy XIX zmianie za trud i zaanga\u017cowanie w realizacj\u0119 powierzonych zada\u0144. \u017bo\u0142nierzom XX zmiany \u017cyczymy powodzenia i bezpiecznej s\u0142u\u017cby pod bia\u0142o-czerwon\u0105 flag\u0105 \ud83c\uddf5\ud83c\uddf1 \ud83e\udee1\n\n#Po\u0142\u0105czeniDlaBezpiecze\u0144stwa\ud83e\udd1d#JointForSecurity",
-      "engagement": {
-        "likes": 2,
-        "reposts": 1,
-        "quotes": 0,
-        "replies": 0,
-        "bookmarks": 0,
-        "views": 1420
-      },
-      "media": true,
-      "media_urls": [
-        "https://pbs.twimg.com/media/HZBaXjTXYAAvHUA.jpg",
-        "https://pbs.twimg.com/media/HZBaiFOXkAEBFUg.jpg",
-        "https://pbs.twimg.com/media/HZBanL6WkAA2Js6.jpg"
-      ],
-      "url": "https://x.com/DowOperSZ/status/2130303152473649246"
-    }
-  ],
-  "note": "Instance A: fallback search completed. 1 post found from DowOperSZ within last 45min as of ~2026-12-08 15:14 CET. No activity from RCB_RP or PAPinformacje."
+  "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404, Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min. Znaleziono 0 post\u00f3w z DowOperSZ, 0 z RCB_RP i 0 z PAPinformacje.",
+  "items": [],
+  "note": "Instance B: fallback search completed. 0 posts found from DowOperSZ, RCB_RP, PAPinformacje within last 45min as of ~2026-12-08 17:08 CET."
 }
