@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-08T13:12Z",
+  "generated_utc": "2026-12-08T13:14Z",
   "version": 4.0,
-  "instance": "A",
+  "instance": "B",
   "list": "brak",
   "groups_checked": [
     "from:DowOperSZ within_time:45m",
@@ -28,12 +28,12 @@
       "timestamp": "2026-12-08T12:46:13Z",
       "content": "Tusk: Powa\u017cnie potraktowa\u0142em zaproszenie prezydenta Xi dla Polski do wsp\u00f3\u0142pracy z Chinami nad now\u0105 globaln\u0105 wsp\u00f3lnot\u0105; b\u0119dziemy korzystali z tego zaproszenia. (PAP)\n#PAPinformacje",
       "engagement": {
-        "likes": 30,
+        "likes": 31,
         "reposts": 8,
         "quotes": 0,
         "replies": 1,
         "bookmarks": 1,
-        "views": 1189
+        "views": 1247
       },
       "media": true,
       "media_url": "https://video.twimg.com/tweet_video/HZBI5_kW4AAIbJQ.mp4",
@@ -46,17 +46,17 @@
       "timestamp": "2026-12-08T12:45:35Z",
       "content": "Tusk: Dla Chin jest rzecz\u0105 oczywist\u0105, \u017ce Polska powinna by\u0107 uczestnikiem wszystkich rozm\u00f3w dot. przysz\u0142o\u015bci Ukrainy, Rosji i Europy. (PAP)\n#PAPinformacje",
       "engagement": {
-        "likes": 23,
+        "likes": 28,
         "reposts": 6,
         "quotes": 0,
         "replies": 1,
         "bookmarks": 2,
-        "views": 871
+        "views": 912
       },
       "media": true,
       "media_url": "https://video.twimg.com/tweet_video/HZBIwLxWsAA5Gdv.mp4",
       "url": "https://x.com/PAPinformacje/status/2130282642503582187"
     }
   ],
-  "note": "Instance A: fallback search completed. 2 posts found from PAPinformacje within last 45min as of ~2026-12-08 14:12 CET. No activity from DowOperSZ or RCB_RP."
+  "note": "Instance B: fallback search completed. 2 posts found from PAPinformacje within last 45min as of ~2026-12-08 14:14 CET. No activity from DowOperSZ or RCB_RP."
 }
