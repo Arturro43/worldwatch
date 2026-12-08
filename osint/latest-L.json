@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-08T21:06Z",
+  "generated_utc": "2026-12-08T21:07Z",
   "version": 4.0,
-  "instance": "A",
+  "instance": "B",
   "list": "brak",
   "groups_checked": [
     "from:DowOperSZ within_time:45m",
@@ -27,8 +27,8 @@
       "timestamp": "2026-12-08T20:47:12Z",
       "text": "IMGW ostrzega przed oblodzeniem i opadami marzn\u0105cymi w 13 wojew\u00f3dztwach\n#PAPinformacje \nhttps://www.pap.pl/aktualnosci/imgw-ostrzega-przed-oblodzeniem-i-opadami-marznacymi-w-13-wojewodztwach",
       "url": "https://x.com/PAPinformacje/status/2130403846375797005",
-      "engagement": {"likes": 1, "reposts": 0, "replies": 0, "views": 1076}
+      "engagement": {"likes": 1, "reposts": 0, "replies": 0, "views": 1107}
     }
   ],
-  "note": "Instance A: fallback search completed. 0 posts from DowOperSZ, 0 from RCB_RP, 1 from PAPinformacje within last 45min as of ~2026-12-08 22:06 CET."
+  "note": "Instance B: fallback search completed. 0 posts from DowOperSZ, 0 from RCB_RP, 1 from PAPinformacje within last 45min as of ~2026-12-08 22:07 CET."
 }
