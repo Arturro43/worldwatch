@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-08T11:09Z",
+  "generated_utc": "2026-12-08T12:10Z",
   "version": 4.0,
   "instance": "B",
   "list": "brak",
@@ -17,9 +17,28 @@
   "searches": {
     "from:DowOperSZ within_time:45m": 0,
     "from:RCB_RP within_time:45m": 0,
-    "from:PAPinformacje within_time:45m": 0
+    "from:PAPinformacje within_time:45m": 1
   },
-  "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404, Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min. Znaleziono 0 post\u00f3w z DowOperSZ, 0 z RCB_RP i 0 z PAPinformacje.",
-  "items": [],
-  "note": "Instance B: accounts verified, 0 posts in last 45min as of 2026-12-08 12:09 CET. No activity from DowOperSZ, RCB_RP or PAPinformacje within the window."
+  "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404, Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min. Znaleziono 0 post\u00f3w z DowOperSZ, 0 z RCB_RP i 1 z PAPinformacje.",
+  "items": [
+    {
+      "id": "2130266172138586454",
+      "author": "Polska Agencja Prasowa/Polish Press Agency (PAP)",
+      "username": "PAPinformacje",
+      "timestamp": "2026-12-08T11:40:08Z",
+      "content": "Niemcy/ Parlament Saksonii-Anhaltu wybra\u0142 kandydata AfD Ulricha Siegmunda na premiera landu. (PAP)\n#PAPinformacje",
+      "engagement": {
+        "likes": 11,
+        "reposts": 3,
+        "quotes": 1,
+        "replies": 2,
+        "bookmarks": 1,
+        "views": 1604
+      },
+      "media": true,
+      "media_url": "https://video.twimg.com/tweet_video/HZA5yI-WEAA3XdU.mp4",
+      "url": "https://x.com/PAPinformacje/status/2130266172138586454"
+    }
+  ],
+  "note": "Instance B: fallback search completed. 1 post found from PAPinformacje within last 45min as of ~2026-12-08 13:10 CET. No activity from DowOperSZ or RCB_RP."
 }
