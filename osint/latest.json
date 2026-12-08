@@ -1,11 +1,22 @@
 {
-  "generated_utc": "2026-12-08T01:07Z",
+  "generated_utc": "2026-12-08T05:06Z",
   "version": 4.0,
   "list": "brak",
   "groups_checked": [],
   "handles_checked": ["DowOperSZ", "RCB_RP", "MON_GOV_PL", "Straz_Graniczna", "PolskaPolicja", "PAPinformacje", "rmf24pl", "tvn24"],
   "handles_not_checked": [],
-  "searches": {"official_group": 0, "media_group": 0, "rmf24pl": 0, "tvn24": 0, "PAPinformacje": 0, "DowOperSZ": 0, "RCB_RP": 0, "MON_GOV_PL": 0, "Straz_Graniczna": 0, "PolskaPolicja": 0},
+  "searches": {
+    "(from:DowOperSZ OR from:RCB_RP OR from:MON_GOV_PL OR from:Straz_Graniczna OR from:PolskaPolicja) within_time:135m -filter:replies": 0,
+    "(from:PAPinformacje OR from:rmf24pl OR from:tvn24) within_time:135m -filter:replies": 3,
+    "from:DowOperSZ within_time:135m -filter:replies": 0,
+    "from:RCB_RP within_time:135m -filter:replies": 0,
+    "from:MON_GOV_PL within_time:135m -filter:replies": 0,
+    "from:Straz_Graniczna within_time:135m -filter:replies": 0,
+    "from:PolskaPolicja within_time:135m -filter:replies": 0,
+    "from:PAPinformacje within_time:135m -filter:replies": 0,
+    "from:tvn24 within_time:135m -filter:replies": 0,
+    "from:rmf24pl OR from:RMF24pl within_time:135m -filter:replies": 3
+  },
   "error": "brak listy",
   "items": []
 }
