@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-08T12:10Z",
+  "generated_utc": "2026-12-08T13:12Z",
   "version": 4.0,
-  "instance": "B",
+  "instance": "A",
   "list": "brak",
   "groups_checked": [
     "from:DowOperSZ within_time:45m",
@@ -17,28 +17,46 @@
   "searches": {
     "from:DowOperSZ within_time:45m": 0,
     "from:RCB_RP within_time:45m": 0,
-    "from:PAPinformacje within_time:45m": 1
+    "from:PAPinformacje within_time:45m": 2
   },
-  "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404, Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min. Znaleziono 0 post\u00f3w z DowOperSZ, 0 z RCB_RP i 1 z PAPinformacje.",
+  "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404, Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min. Znaleziono 0 post\u00f3w z DowOperSZ, 0 z RCB_RP i 2 z PAPinformacje.",
   "items": [
     {
-      "id": "2130266172138586454",
+      "id": "2130282802172371334",
       "author": "Polska Agencja Prasowa/Polish Press Agency (PAP)",
       "username": "PAPinformacje",
-      "timestamp": "2026-12-08T11:40:08Z",
-      "content": "Niemcy/ Parlament Saksonii-Anhaltu wybra\u0142 kandydata AfD Ulricha Siegmunda na premiera landu. (PAP)\n#PAPinformacje",
+      "timestamp": "2026-12-08T12:46:13Z",
+      "content": "Tusk: Powa\u017cnie potraktowa\u0142em zaproszenie prezydenta Xi dla Polski do wsp\u00f3\u0142pracy z Chinami nad now\u0105 globaln\u0105 wsp\u00f3lnot\u0105; b\u0119dziemy korzystali z tego zaproszenia. (PAP)\n#PAPinformacje",
       "engagement": {
-        "likes": 11,
-        "reposts": 3,
-        "quotes": 1,
-        "replies": 2,
+        "likes": 30,
+        "reposts": 8,
+        "quotes": 0,
+        "replies": 1,
         "bookmarks": 1,
-        "views": 1604
+        "views": 1189
       },
       "media": true,
-      "media_url": "https://video.twimg.com/tweet_video/HZA5yI-WEAA3XdU.mp4",
-      "url": "https://x.com/PAPinformacje/status/2130266172138586454"
+      "media_url": "https://video.twimg.com/tweet_video/HZBI5_kW4AAIbJQ.mp4",
+      "url": "https://x.com/PAPinformacje/status/2130282802172371334"
+    },
+    {
+      "id": "2130282642503582187",
+      "author": "Polska Agencja Prasowa/Polish Press Agency (PAP)",
+      "username": "PAPinformacje",
+      "timestamp": "2026-12-08T12:45:35Z",
+      "content": "Tusk: Dla Chin jest rzecz\u0105 oczywist\u0105, \u017ce Polska powinna by\u0107 uczestnikiem wszystkich rozm\u00f3w dot. przysz\u0142o\u015bci Ukrainy, Rosji i Europy. (PAP)\n#PAPinformacje",
+      "engagement": {
+        "likes": 23,
+        "reposts": 6,
+        "quotes": 0,
+        "replies": 1,
+        "bookmarks": 2,
+        "views": 871
+      },
+      "media": true,
+      "media_url": "https://video.twimg.com/tweet_video/HZBIwLxWsAA5Gdv.mp4",
+      "url": "https://x.com/PAPinformacje/status/2130282642503582187"
     }
   ],
-  "note": "Instance B: fallback search completed. 1 post found from PAPinformacje within last 45min as of ~2026-12-08 13:10 CET. No activity from DowOperSZ or RCB_RP."
+  "note": "Instance A: fallback search completed. 2 posts found from PAPinformacje within last 45min as of ~2026-12-08 14:12 CET. No activity from DowOperSZ or RCB_RP."
 }
