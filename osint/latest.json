@@ -1,30 +1,13 @@
 {
-  "generated_utc": "2026-12-09T22:05Z",
+  "generated_utc": "2026-12-09T23:05Z",
   "version": 4.0,
   "list": "brak",
-  "groups_checked": ["G_fallback_officials", "G_fallback_media"],
+  "groups_checked": ["G_fallback"],
   "handles_checked": ["DowOperSZ", "RCB_RP", "MON_GOV_PL", "Straz_Graniczna", "PolskaPolicja", "PAPinformacje", "rmf24pl", "tvn24"],
   "handles_not_checked": [],
   "searches": {
-    "(from:DowOperSZ OR from:RCB_RP OR from:MON_GOV_PL OR from:Straz_Graniczna OR from:PolskaPolicja OR from:PAPinformacje OR from:rmf24pl OR from:tvn24) within_time:135m -filter:replies": 3,
-    "(from:DowOperSZ OR from:RCB_RP OR from:MON_GOV_PL OR from:Straz_Graniczna OR from:PolskaPolicja) within_time:135m -filter:replies": 0,
-    "(from:PAPinformacje OR from:rmf24pl OR from:tvn24) within_time:135m -filter:replies": 3,
-    "from:tvn24 within_time:135m -filter:replies": 3,
-    "from:rmf24pl within_time:135m -filter:replies": 3,
-    "from:PAPinformacje within_time:135m -filter:replies": 0
+    "(from:DowOperSZ OR from:RCB_RP OR from:MON_GOV_PL OR from:Straz_Graniczna OR from:PolskaPolicja OR from:PAPinformacje OR from:rmf24pl OR from:tvn24) within_time:75m -filter:replies": 0
   },
   "error": "brak listy",
-  "items": [
-    {
-      "post_id": "2130773878469214459",
-      "handle": "tvn24",
-      "posted_utc": "2026-12-09T21:17Z",
-      "text": "Ukraiński prezydent Wołodymyr Zełenski poinformował, że 20 osób, w tym czworo dzieci, zostało rannych w wyniku ataku rosyjskiego drona na centrum handlowe w Czernihowie w północnej części Ukrainy.",
-      "category": "wojna",
-      "urgency_hint": "ważne",
-      "confidence": "średnia",
-      "location": "Czernihów",
-      "cluster": "atak-dron-czernihow"
-    }
-  ]
+  "items": []
 }
