@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-09T08:11Z",
+  "generated_utc": "2026-12-09T10:06Z",
   "version": 4.0,
   "instance": "B",
   "list": "brak",
@@ -15,11 +15,77 @@
   ],
   "handles_not_checked": [],
   "searches": {
-    "from:DowOperSZ within_time:45m": 0,
-    "from:RCB_RP within_time:45m": 0,
-    "from:PAPinformacje within_time:45m": 0
+    "from:DowOperSZ within_time:45m": 1,
+    "from:RCB_RP within_time:45m": 2,
+    "from:PAPinformacje within_time:45m": 3
   },
-  "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404 Not Found; Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min. Znaleziono 0 post\u00f3w z DowOperSZ, 0 z RCB_RP i 0 z PAPinformacje w ci\u0105gu ostatnich 45 min.",
-  "items": [],
-  "note": "Instance B: fallback search completed at ~2026-12-09 09:11 CET. 0 posts from DowOperSZ, 0 from RCB_RP, 0 from PAPinformacje within last 45min."
+  "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404 Not Found; Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min.",
+  "items": [
+    {
+      "post_id": "2130603484957524353",
+      "handle": "PAPinformacje",
+      "posted_utc": "2026-12-09T10:00Z",
+      "text": "ALERT RCB dla cz\u0119\u015bci woj. lubelskiego: odwo\u0142ano zagro\u017cenie atakiem z powietrza. Brak zagro\u017cenia na terenie Polski. (PAP)\n#PAPinformacje",
+      "category": "bezpiecze\u0144stwo",
+      "urgency_hint": "pilne",
+      "confidence": "wysoka",
+      "location": "woj. lubelskie",
+      "media": "wideo"
+    },
+    {
+      "post_id": "2130603116991312125",
+      "handle": "PAPinformacje",
+      "posted_utc": "2026-12-09T09:59Z",
+      "text": "Szef MON: projekt ustawy o wydatkach obronnych USA to bardzo dobra informacja dla Polski\n#PAPinformacje  \nhttps://www.pap.pl/aktualnosci/szef-mon-projekt-ustawy-o-wydatkach-obronnych-usa-bardzo-dobra-informacja-dla-polski-0",
+      "category": "polityka",
+      "urgency_hint": "wa\u017cne",
+      "confidence": "wysoka",
+      "location": "Polska/USA"
+    },
+    {
+      "post_id": "2130602077285949625",
+      "handle": "RCB_RP",
+      "posted_utc": "2026-12-09T09:54Z",
+      "text": "\u203c\ufe0fUwaga! Alert RCB\u203c\ufe0f\n\n\u201eUWAGA! Odwo\u0142ano zagro\u017cenie atakiem z powietrza. Brak zagro\u017cenia na terenie Polski.\u201d\n\nAlert RCB zosta\u0142 wys\u0142any do odbiorc\u00f3w na terenie cz\u0119\u015bci wojew\u00f3dztwa lubelskiego - powiaty: w\u0142odawski, \u0142\u0119czy\u0144ski, \u015bwidnicki, Che\u0142m, che\u0142mski, krasnostawski, hrubieszowski, Zamo\u015b\u0107, zamojski, tomaszowski, bi\u0142gorajski.",
+      "category": "bezpiecze\u0144stwo",
+      "urgency_hint": "pilne",
+      "confidence": "wysoka",
+      "location": "woj. lubelskie",
+      "media": "zdj\u0119cie"
+    },
+    {
+      "post_id": "2130598000338907207",
+      "handle": "PAPinformacje",
+      "posted_utc": "2026-12-09T09:38Z",
+      "text": "ALERT RCB dla cz\u0119\u015bci woj. lubelskiego: zagro\u017cenie atakiem z powietrza, znajd\u017a bezpieczne miejsce, stosuj si\u0119 do polece\u0144 s\u0142u\u017cb. (PAP)\n#PAPinformacje",
+      "category": "bezpiecze\u0144stwo",
+      "urgency_hint": "pilne",
+      "confidence": "wysoka",
+      "location": "woj. lubelskie",
+      "media": "wideo"
+    },
+    {
+      "post_id": "2130596516591001990",
+      "handle": "DowOperSZ",
+      "posted_utc": "2026-12-09T09:32Z",
+      "text": "\u2757\ufe0f Uwaga. W zwi\u0105zku z uderzeniami Federacji Rosyjskiej na cele na terytorium Ukrainy, prowadzonymi z wykorzystaniem \u015brodk\u00f3w napadu powietrznego, uruchomiono poprzez Centrum Operacji Powietrznych \u2013 Dow\u00f3dztwo Komponentu Powietrznego niezb\u0119dne si\u0142y i \u015brodki Systemu Obrony Powietrznej RP.  \n\nDzia\u0142ania maj\u0105 charakter prewencyjny i s\u0105 ukierunkowane na zabezpieczenie i ochron\u0119 polskiej przestrzeni powietrznej, zw\u0142aszcza w rejonach przyleg\u0142ych do zagro\u017conych obszar\u00f3w.  \n\nDow\u00f3dztwo Operacyjne RSZ na bie\u017c\u0105co monitoruje rozw\u00f3j sytuacji, a podleg\u0142e si\u0142y i \u015brodki pozostaj\u0105 w gotowo\u015bci do natychmiastowej reakcji.  \n\n#Po\u0142\u0105czeniDlaBezpiecze\u0144stwa\ud83e\udd1d#JointForSecurity",
+      "category": "bezpiecze\u0144stwo",
+      "urgency_hint": "pilne",
+      "confidence": "wysoka",
+      "location": "Polska",
+      "media": "zdj\u0119cie"
+    },
+    {
+      "post_id": "2130596495686602911",
+      "handle": "RCB_RP",
+      "posted_utc": "2026-12-09T09:32Z",
+      "text": "\u203c\ufe0fUwaga! Alert RCB\u203c\ufe0f\n\n\u201eUWAGA! UWAGA! UWAGA! Zagro\u017cenie atakiem z powietrza. Znajd\u017a bezpieczne miejsce. Stosuj si\u0119 do polece\u0144 s\u0142u\u017cb. Oczekuj dalszych komunikat\u00f3w.\u201d\n\nAlert RCB zosta\u0142 wys\u0142any do odbiorc\u00f3w na terenie cz\u0119\u015bci wojew\u00f3dztwa lubelskiego - powiaty: w\u0142odawski, \u0142\u0119czy\u0144ski, \u015bwidnicki, Che\u0142m, che\u0142mski, krasnostawski, hrubieszowski, Zamo\u015b\u0107, zamojski, tomaszowski, bi\u0142gorajski.",
+      "category": "bezpiecze\u0144stwo",
+      "urgency_hint": "pilne",
+      "confidence": "wysoka",
+      "location": "woj. lubelskie",
+      "media": "zdj\u0119cie"
+    }
+  ],
+  "note": "Instance B: fallback search completed at ~2026-12-09 11:06 CET. Found posts related to RCB air attack alert in Lublin voivodeship (issued and canceled), and Polish Operational Command response to Russian strikes on Ukraine."
 }
