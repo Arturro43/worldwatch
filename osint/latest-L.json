@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-09T16:12Z",
+  "generated_utc": "2026-12-09T17:10Z",
   "version": 4.0,
-  "instance": "B",
+  "instance": "A",
   "list": "brak",
   "groups_checked": [
     "from:DowOperSZ within_time:45m",
@@ -22,25 +22,25 @@
   "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404; Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min.",
   "items": [
     {
-      "post_id": "2130690918915133827",
+      "post_id": "2130708509054423165",
       "handle": "PAPinformacje",
-      "posted_utc": "2026-12-09T15:47Z",
-      "text": "DORSZ: uruchomiono siły i środki Systemu Obrony Powietrznej RP, działania mają charakter prewencyjny #PAPinformacje https://www.pap.pl/aktualnosci/dorsz-uruchomiono-sily-i-srodki-systemu-obrony-powietrznej-rp-dzialania-maja-charakter",
-      "category": "bezpieczeństwo",
-      "urgency_hint": "ważne",
+      "posted_utc": "2026-12-09T16:57Z",
+      "text": "Animacja polskiego studenta wyróżniona przez NASA ↳ #PAPInformacje https://www.pap.pl/aktualnosci/animacja-polskiego-studenta-wyrozniona-przez-nasa-0",
+      "category": "kultura/nauka",
+      "urgency_hint": "dziennik",
       "confidence": "wysoka",
       "location": "Polska"
     },
     {
-      "post_id": "2130689039489495431",
+      "post_id": "2130708098792718740",
       "handle": "PAPinformacje",
-      "posted_utc": "2026-12-09T15:40Z",
-      "text": "Trump naciska na Fed. Jego asystentka interweniowała ws. obniżenia stóp procentowych ↳ #PAPInformacje https://www.pap.pl/aktualnosci/trump-naciska-na-fed-jego-asystentka-interweniowala-ws-obnizenia-stop-procentowych",
+      "posted_utc": "2026-12-09T16:56Z",
+      "text": "Przystąpienie do UE lub pozostaniu w strefie wpływów Rosji. W Armenii przeprowadzą referendum ↳ #PAPInformacje https://www.pap.pl/aktualnosci/przystapienie-do-ue-lub-pozostaniu-w-strefie-wplywow-rosji-w-armenii-przeprowadza",
       "category": "polityka",
-      "urgency_hint": "dziennik",
+      "urgency_hint": "ważne",
       "confidence": "wysoka",
-      "location": "USA"
+      "location": "Armenia"
     }
   ],
-  "note": "Instance B: fallback search completed at ~2026-12-09 17:12 CET. No posts from DowOperSZ or RCB_RP in the last 45 minutes. PAPinformacje: air defense activation (DORSZ preventive) and Trump/Fed news."
+  "note": "Instance A: fallback search completed at ~2026-12-09 18:10 CET. No posts from DowOperSZ or RCB_RP in the last 45 minutes. PAPinformacje: Polish student animation awarded by NASA; Armenia referendum on EU vs Russian sphere of influence."
 }
