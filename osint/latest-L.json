@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-09T13:11Z",
+  "generated_utc": "2026-12-09T13:13Z",
   "version": 4.0,
-  "instance": "A",
+  "instance": "B",
   "list": "brak",
   "groups_checked": [
     "from:DowOperSZ within_time:45m",
@@ -33,5 +33,5 @@
       "media": "wideo"
     }
   ],
-  "note": "Instance A: fallback search completed at ~2026-12-09 14:11 CET. No new posts from DowOperSZ or RCB_RP in last 45min. One post from PAPinformacje about fuel price caps. Previous air alert in Lublin resolved earlier."
+  "note": "Instance B: fallback search completed at ~2026-12-09 14:13 CET. No new posts from DowOperSZ or RCB_RP in last 45min. One post from PAPinformacje about fuel price caps."
 }
