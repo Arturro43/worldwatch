@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-09T06:06Z",
+  "generated_utc": "2026-12-09T06:07Z",
   "version": 4.0,
-  "instance": "A",
+  "instance": "B",
   "list": "brak",
   "groups_checked": [
     "from:DowOperSZ within_time:45m",
@@ -26,8 +26,13 @@
       "author": "PAPinformacje",
       "timestamp": "2026-12-09T05:53:10Z",
       "text": "Premier w Chinach: polskie firmy s\u0105 dzisiaj lepsze ni\u017c inne propozycje\n#PAPinformacje \nhttps://www.pap.pl/aktualnosci/chiny-tusk-dla-chin-polscy-partnerzy-firmy-sa-dzisiaj-lepsze-niz-inne-europejskie",
-      "url": "https://x.com/PAPinformacje/status/2130541241251021009"
+      "url": "https://x.com/PAPinformacje/status/2130541241251021009",
+      "engagement": {
+        "likes": 2,
+        "reposts": 2,
+        "views": 590
+      }
     }
   ],
-  "note": "Instance A: fallback search completed at ~2026-12-09 07:06 CET. 0 posts from DowOperSZ, 0 from RCB_RP, 1 from PAPinformacje within last 45min."
+  "note": "Instance B: fallback search completed at ~2026-12-09 07:07 CET. 0 posts from DowOperSZ, 0 from RCB_RP, 1 from PAPinformacje within last 45min."
 }
