@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-09T17:10Z",
+  "generated_utc": "2026-12-09T18:09Z",
   "version": 4.0,
-  "instance": "A",
+  "instance": "B",
   "list": "brak",
   "groups_checked": [
     "from:DowOperSZ within_time:45m",
@@ -15,32 +15,76 @@
   ],
   "handles_not_checked": [],
   "searches": {
-    "from:DowOperSZ within_time:45m": 0,
-    "from:RCB_RP within_time:45m": 0,
-    "from:PAPinformacje within_time:45m": 2
+    "from:DowOperSZ within_time:45m": 1,
+    "from:RCB_RP within_time:45m": 1,
+    "from:PAPinformacje within_time:45m": 4
   },
   "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404; Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min.",
   "items": [
     {
-      "post_id": "2130708509054423165",
+      "post_id": "2130722549583544620",
+      "handle": "DowOperSZ",
+      "posted_utc": "2026-12-09T17:53Z",
+      "text": "Zako\u0144czy\u0142y si\u0119 dzia\u0142ania Si\u0142 Zbrojnych RP zwi\u0105zane z zapewnieniem bezpiecze\u0144stwa polskiej przestrzeni powietrznej podczas uderze\u0144 Federacji Rosyjskiej na cele w Ukrainie, prowadzonych z wykorzystaniem \u015brodk\u00f3w napadu powietrznego. Wydzielone si\u0142y i \u015brodki Systemu Obrony Powietrznej RP powr\u00f3ci\u0142y do standardowej dzia\u0142alno\u015bci operacyjnej. Informujemy, \u017ce nie zaobserwowano narusze\u0144 przestrzeni powietrznej Rzeczypospolitej Polskiej. Najbli\u017csze uderzenie na terytorium Ukrainy przez rosyjski bezza\u0142ogowy statek powietrzny mia\u0142o miejsce ponad 50 km od naszej granicy. #WojskoPolskie na bie\u017c\u0105co monitoruje sytuacj\u0119 na terytorium Ukrainy i pozostaje w sta\u0142ej gotowo\u015bci do zapewnienia bezpiecze\u0144stwa polskiej przestrzeni powietrznej. #Po\u0142\u0105czeniDlaBezpiecze\u0144stwa #JointForSecurity",
+      "category": "bezpiecze\u0144stwo",
+      "urgency_hint": "wa\u017cne",
+      "confidence": "wysoka",
+      "location": "Polska",
+      "media": "zdj\u0119cie",
+      "indicator": "PL_AIR_DEFENSE_STANDDOWN"
+    },
+    {
+      "post_id": "2130718658779398481",
+      "handle": "RCB_RP",
+      "posted_utc": "2026-12-09T17:38Z",
+      "text": "\u2757\ufe0fUwaga! Alert RCB\u2757\ufe0f \u201eUWAGA! Zako\u0144czy\u0142 si\u0119 atak powietrzny na Ukrain\u0119. Brak zagro\u017cenia na terenie Polski.\u201d Alert RCB zosta\u0142 wys\u0142any do odbiorc\u00f3w na terenie cz\u0119\u015bci wojew\u00f3dztwa lubelskiego - powiaty: w\u0142odawski, \u0142\u0119czy\u0144ski, \u015bwidnicki, Che\u0142m, che\u0142mski, krasnostawski, hrubieszowski, Zamo\u015b\u0107, zamojski, tomaszowski, bi\u0142gorajski, \u0142ukowski, Bia\u0142a Podlaska, bialski, rycki, radzy\u0144ski, parczewski, lubartowski.",
+      "category": "bezpiecze\u0144stwo",
+      "urgency_hint": "wa\u017cne",
+      "confidence": "wysoka",
+      "location": "Lubelskie",
+      "media": "zdj\u0119cie",
+      "indicator": "PL_RCB_ALERT_END"
+    },
+    {
+      "post_id": "2130725426376958202",
       "handle": "PAPinformacje",
-      "posted_utc": "2026-12-09T16:57Z",
-      "text": "Animacja polskiego studenta wyróżniona przez NASA ↳ #PAPInformacje https://www.pap.pl/aktualnosci/animacja-polskiego-studenta-wyrozniona-przez-nasa-0",
-      "category": "kultura/nauka",
+      "posted_utc": "2026-12-09T18:05Z",
+      "text": "Prezydent Nawrocki spotka\u0142 si\u0119 z kr\u00f3lem Karolem III \u2935\ufe0f #PAPInformacje https://www.pap.pl/aktualnosci/prezydent-nawrocki-spotkal-sie-z-krolem-karolem-iii",
+      "category": "polityka",
+      "urgency_hint": "dziennik",
+      "confidence": "wysoka",
+      "location": "Polska/UK"
+    },
+    {
+      "post_id": "2130724335832990059",
+      "handle": "PAPinformacje",
+      "posted_utc": "2026-12-09T18:00Z",
+      "text": "Dwukrotnie zas\u0142ab\u0142 na boisku. Teraz Eriksen podj\u0105\u0142 ostateczn\u0105 decyzj\u0119 \u2935\ufe0f #PAPInformacje https://www.pap.pl/aktualnosci/dwukrotnie-zaslabl-na-boisku-teraz-eriksen-podjal-ostateczna-decyzje",
+      "category": "sport",
+      "urgency_hint": "dziennik",
+      "confidence": "wysoka",
+      "location": "mi\u0119dzynarodowa"
+    },
+    {
+      "post_id": "2130722590025191461",
+      "handle": "PAPinformacje",
+      "posted_utc": "2026-12-09T17:53Z",
+      "text": "Przyst\u0105pienie do UE lub pozostanie w strefie wp\u0142yw\u00f3w Rosji. W Armenii przeprowadz\u0105 referendum \u2935\ufe0f #PAPInformacje https://www.pap.pl/aktualnosci/przystapienie-do-ue-lub-pozostaniu-w-strefie-wplywow-rosji-w-armenii-przeprowadza",
+      "category": "polityka",
+      "urgency_hint": "wa\u017cne",
+      "confidence": "wysoka",
+      "location": "Armenia"
+    },
+    {
+      "post_id": "2130722524820566161",
+      "handle": "PAPinformacje",
+      "posted_utc": "2026-12-09T17:53Z",
+      "text": "Dziennikarka PAP Karolina Kropiwiec w\u015br\u00f3d laureat\u00f3w nagrody \u201eSalus Publica\u201d \u2935\ufe0f #PAPInformacje https://www.pap.pl/aktualnosci/dziennikarka-pap-karolina-kropiwiec-wsrod-laureatow-nagrody-salus-publica-1",
+      "category": "kultura/media",
       "urgency_hint": "dziennik",
       "confidence": "wysoka",
       "location": "Polska"
-    },
-    {
-      "post_id": "2130708098792718740",
-      "handle": "PAPinformacje",
-      "posted_utc": "2026-12-09T16:56Z",
-      "text": "Przystąpienie do UE lub pozostaniu w strefie wpływów Rosji. W Armenii przeprowadzą referendum ↳ #PAPInformacje https://www.pap.pl/aktualnosci/przystapienie-do-ue-lub-pozostaniu-w-strefie-wplywow-rosji-w-armenii-przeprowadza",
-      "category": "polityka",
-      "urgency_hint": "ważne",
-      "confidence": "wysoka",
-      "location": "Armenia"
     }
   ],
-  "note": "Instance A: fallback search completed at ~2026-12-09 18:10 CET. No posts from DowOperSZ or RCB_RP in the last 45 minutes. PAPinformacje: Polish student animation awarded by NASA; Armenia referendum on EU vs Russian sphere of influence."
+  "note": "Instance B: fallback search completed at ~2026-12-09 19:09 CET. DowOperSZ and RCB_RP report end of air attack on Ukraine and no threat to Polish airspace / RCB alert cancelled for Lubelskie. PAPinformacje: Nawrocki-Charles III meeting; Eriksen decision; Armenia referendum; PAP journalist award."
 }
