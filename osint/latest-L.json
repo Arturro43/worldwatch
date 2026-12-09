@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-09T06:07Z",
+  "generated_utc": "2026-12-09T08:09Z",
   "version": 4.0,
-  "instance": "B",
+  "instance": "A",
   "list": "brak",
   "groups_checked": [
     "from:DowOperSZ within_time:45m",
@@ -17,22 +17,9 @@
   "searches": {
     "from:DowOperSZ within_time:45m": 0,
     "from:RCB_RP within_time:45m": 0,
-    "from:PAPinformacje within_time:45m": 1
+    "from:PAPinformacje within_time:45m": 0
   },
-  "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404 Not Found; Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min. Znaleziono 0 post\u00f3w z DowOperSZ, 0 z RCB_RP i 1 z PAPinformacje w ci\u0105gu ostatnich 45 min.",
-  "items": [
-    {
-      "id": "2130541241251021009",
-      "author": "PAPinformacje",
-      "timestamp": "2026-12-09T05:53:10Z",
-      "text": "Premier w Chinach: polskie firmy s\u0105 dzisiaj lepsze ni\u017c inne propozycje\n#PAPinformacje \nhttps://www.pap.pl/aktualnosci/chiny-tusk-dla-chin-polscy-partnerzy-firmy-sa-dzisiaj-lepsze-niz-inne-europejskie",
-      "url": "https://x.com/PAPinformacje/status/2130541241251021009",
-      "engagement": {
-        "likes": 2,
-        "reposts": 2,
-        "views": 590
-      }
-    }
-  ],
-  "note": "Instance B: fallback search completed at ~2026-12-09 07:07 CET. 0 posts from DowOperSZ, 0 from RCB_RP, 1 from PAPinformacje within last 45min."
+  "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404 Not Found; Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min. Znaleziono 0 post\u00f3w z DowOperSZ, 0 z RCB_RP i 0 z PAPinformacje w ci\u0105gu ostatnich 45 min.",
+  "items": [],
+  "note": "Instance A: fallback search completed at ~2026-12-09 09:09 CET. 0 posts from DowOperSZ, 0 from RCB_RP, 0 from PAPinformacje within last 45min."
 }
