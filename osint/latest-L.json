@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-09T13:13Z",
+  "generated_utc": "2026-12-09T14:16Z",
   "version": 4.0,
   "instance": "B",
   "list": "brak",
@@ -17,21 +17,9 @@
   "searches": {
     "from:DowOperSZ within_time:45m": 0,
     "from:RCB_RP within_time:45m": 0,
-    "from:PAPinformacje within_time:45m": 1
+    "from:PAPinformacje within_time:45m": 0
   },
   "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404; Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min.",
-  "items": [
-    {
-      "post_id": "2130642893521973724",
-      "handle": "PAPinformacje",
-      "posted_utc": "2026-12-09T12:37Z",
-      "text": "Minister Energii: w czwartek litr benzyny 95 ma kosztowa\u0107 nie wi\u0119cej ni\u017c 5,96 z\u0142, benzyny 98 \u2013 6,55 z\u0142, a diesla - 7,07 z\u0142. (PAP)\n#PAPinformacje",
-      "category": "gospodarka",
-      "urgency_hint": "informacyjne",
-      "confidence": "wysoka",
-      "location": "Polska",
-      "media": "wideo"
-    }
-  ],
-  "note": "Instance B: fallback search completed at ~2026-12-09 14:13 CET. No new posts from DowOperSZ or RCB_RP in last 45min. One post from PAPinformacje about fuel price caps."
+  "items": [],
+  "note": "Instance B: fallback search completed at ~2026-12-09 15:16 CET. No posts from DowOperSZ, RCB_RP or PAPinformacje in the last 45 minutes. Most recent: DowOperSZ at 13:29Z (exercise in Romania), PAPinformacje at 13:21Z (sports). Earlier RCB alerts on air threat canceled ~09:55Z."
 }
