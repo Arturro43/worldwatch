@@ -1,57 +1,97 @@
 {
-  "generated_utc": "2026-12-09T09:05Z",
+  "generated_utc": "2026-12-09T17:10Z",
   "version": 4.0,
   "list": "brak",
   "groups_checked": ["G_fallback_officials", "G_fallback_media"],
   "handles_checked": ["DowOperSZ", "RCB_RP", "MON_GOV_PL", "Straz_Graniczna", "PolskaPolicja", "PAPinformacje", "rmf24pl", "tvn24"],
   "handles_not_checked": [],
   "searches": {
-    "(from:DowOperSZ OR from:RCB_RP OR from:MON_GOV_PL OR from:Straz_Graniczna OR from:PolskaPolicja) within_time:75m -filter:replies": 4,
-    "(from:PAPinformacje OR from:rmf24pl OR from:tvn24) within_time:75m -filter:replies": 9
+    "(from:DowOperSZ OR from:RCB_RP OR from:MON_GOV_PL OR from:Straz_Graniczna OR from:PolskaPolicja) within_time:135m -filter:replies": 2,
+    "(from:PAPinformacje OR from:rmf24pl OR from:tvn24) within_time:135m -filter:replies": 3,
+    "from:DowOperSZ within_time:135m -filter:replies": 1,
+    "from:RCB_RP within_time:135m -filter:replies": 1,
+    "from:PolskaPolicja within_time:135m -filter:replies": 1,
+    "from:MON_GOV_PL within_time:135m -filter:replies": 3,
+    "from:Straz_Graniczna within_time:135m -filter:replies": 2,
+    "from:PAPinformacje within_time:135m -filter:replies": 3,
+    "from:rmf24pl within_time:135m -filter:replies": 3,
+    "from:tvn24 within_time:135m -filter:replies": 3
   },
   "error": "brak listy",
   "items": [
     {
-      "post_id": "2130587133207527911",
-      "handle": "PAPinformacje",
-      "posted_utc": "2026-12-09T08:55Z",
-      "text": "Kongres USA opublikowa\u0142 projekt ustawy obronnej. Jaka jest przysz\u0142o\u015b\u0107 ameryka\u0144skich wojsk w Europie? #PAPinformacje https://www.pap.pl/aktualnosci/kongres-usa-opublikowal-projekt-ustawy-obronnej-jaka-jest-przyszlosc-amerykanskich",
-      "category": "polityka",
-      "urgency_hint": "wa\u017cne",
-      "confidence": "wysoka",
-      "location": "Europa"
-    },
-    {
-      "post_id": "2130585780930093386",
-      "handle": "rmf24pl",
-      "posted_utc": "2026-12-09T08:50Z",
-      "text": "\u015awi\u0105teczne dekoracje roz\u015bwietli\u0142y cz\u0119\u015b\u0107 Charkowa, kt\u00f3ry jest regularnie ostrzeliwany przez Rosj\u0119 i przez to dotkni\u0119ty przerwami w dostawach energii. Wideo z iluminacjami zosta\u0142o przez niekt\u00f3rych wykorzystane jako argument przeciwko pomocy energetycznej dla Ukrainy. Nagranie zamie\u015bci\u0142 na przyk\u0142ad jeden z polityk\u00f3w Konfederacji. Okazuje si\u0119 jednak, \u017ce jest to dezinformacja.",
-      "category": "wojna",
-      "urgency_hint": "dziennik",
-      "confidence": "\u015brednia",
-      "location": "Chark\u00f3w",
-      "media": "wideo"
-    },
-    {
-      "post_id": "2130583702086238596",
-      "handle": "rmf24pl",
-      "posted_utc": "2026-12-09T08:41Z",
-      "text": "Pracownik ameryka\u0144skiej firmy Palantir Technologies nadal doradza sejmowej Komisji do Spraw S\u0142u\u017cb Specjalnych. Nie ma konfliktu interes\u00f3w - m\u00f3wi Dariusz Wieczorek.",
-      "category": "polityka",
-      "urgency_hint": "dziennik",
-      "confidence": "\u015brednia",
-      "location": "Polska"
-    },
-    {
-      "post_id": "2130571181094846725",
+      "post_id": "2130708353919705468",
       "handle": "Straz_Graniczna",
-      "posted_utc": "2026-12-09T07:52Z",
-      "text": "8 grudnia podczas tymczasowego przywr\u00f3cenia kontroli granicznej na granicy z Litw\u0105: skontrolowano prawie 5,7 tys. os\u00f3b, prawie 3 tys. \u015brodk\u00f3w transportu, zatrzymano 21 os\u00f3b, w tym odm\u00f3wiono wjazdu 3, przekazano w ramach readmisji na Litw\u0119 18. #BezpiecznaGranica",
-      "category": "bezpiecze\u0144stwo",
+      "posted_utc": "2026-12-09T16:57Z",
+      "text": "Polska i państwa bałtyckie zacieśniają współpracę w ochronie granic. Dziś w Warmińsko-Mazurski Oddział Straży Granicznej oraz Centrum Szkolenia Straży Granicznej w Kętrzynie Sekretarz Stanu w MSWiA Czesław Mroczek odbył robocze spotkanie z wiceministrami spraw wewnętrznych oraz przedstawicielami służb granicznych Litwy, Łotwy i Estonii. Rozmowy dotyczyły aktualnej sytuacji migracyjnej, wymiany informacji w zwalczaniu grup przestępczych, bezpieczeństwa zewnętrznej granicy UE.",
+      "category": "bezpieczeństwo",
       "urgency_hint": "dziennik",
       "confidence": "wysoka",
-      "location": "granica z Litw\u0105",
-      "media": "zdj\u0119cie"
+      "location": "granica z Litwą",
+      "media": "zdjęcie"
+    },
+    {
+      "post_id": "2130709836224762014",
+      "handle": "tvn24",
+      "posted_utc": "2026-12-09T17:03Z",
+      "text": "Na Cmentarzu Salwatorskim w Krakowie wybuchł pożar. Zapalił się szpaler drzew.",
+      "category": "katastrofa",
+      "urgency_hint": "dziennik",
+      "confidence": "średnia",
+      "location": "Kraków"
+    },
+    {
+      "post_id": "2130690918915133827",
+      "handle": "PAPinformacje",
+      "posted_utc": "2026-12-09T15:47Z",
+      "text": "DORSZ: uruchomiono siły i środki Systemu Obrony Powietrznej RP, działania mają charakter prewencyjny",
+      "category": "bezpieczeństwo",
+      "urgency_hint": "ważne",
+      "confidence": "wysoka",
+      "location": "Polska",
+      "cluster": "aktywacja-obrony-powietrznej-rp",
+      "corroborated_by": ["DowOperSZ", "RCB_RP"]
+    },
+    {
+      "post_id": "2130682092673445985",
+      "handle": "DowOperSZ",
+      "posted_utc": "2026-12-09T15:12Z",
+      "text": "Uwaga. W związku z uderzeniami Federacji Rosyjskiej na cele na terytorium Ukrainy, prowadzonym z wykorzystaniem środków napadu powietrznego, uruchomiono poprzez Centrum Operacji Powietrznych – Dowództwo Komponentu Powietrznego niezbędne siły i środki Systemu Obrony Powietrznej RP. Działania mają charakter prewencyjny i są ukierunkowane na zabezpieczenie i ochronę polskiej przestrzeni powietrznej, zwłaszcza w rejonach przyległych do zagrożonych obszarów.",
+      "category": "bezpieczeństwo",
+      "urgency_hint": "ważne",
+      "confidence": "wysoka",
+      "location": "Polska",
+      "indicator": "PL_SCRAMBLE",
+      "cluster": "aktywacja-obrony-powietrznej-rp",
+      "media": "zdjęcie",
+      "corroborated_by": ["RCB_RP", "PAPinformacje"]
+    },
+    {
+      "post_id": "2130681005094625595",
+      "handle": "RCB_RP",
+      "posted_utc": "2026-12-09T15:08Z",
+      "text": "Uwaga! Alert RCB! UWAGA! Rosyjski atak powietrzny na Ukrainie. Sytuacja jest monitorowana. Podniesiono gotowość Systemu Obrony Powietrznej RP. Oczekuj dalszych komunikatów. Alert RCB został wysłany do odbiorców na terenie części województwa lubelskiego.",
+      "category": "bezpieczeństwo",
+      "urgency_hint": "pilne",
+      "confidence": "wysoka",
+      "location": "Lubelskie",
+      "indicator": "PL_RCB_ALERT_AIR",
+      "cluster": "aktywacja-obrony-powietrznej-rp",
+      "media": "zdjęcie",
+      "corroborated_by": ["DowOperSZ", "PAPinformacje"]
+    },
+    {
+      "post_id": "2130680794779668644",
+      "handle": "PolskaPolicja",
+      "posted_utc": "2026-12-09T15:07Z",
+      "text": "Policjanci zabezpieczają miejsce znalezienia szczątków obiektu, który został ujawniony na plaży w miejscowości Przebrno",
+      "category": "bezpieczeństwo",
+      "urgency_hint": "ważne",
+      "confidence": "średnia",
+      "location": "Przebrno",
+      "indicator": "PL_AIRSPACE_OBJECT",
+      "cluster": "szczatki-obiekt-przebrno",
+      "media": "zdjęcie"
     }
   ]
 }
