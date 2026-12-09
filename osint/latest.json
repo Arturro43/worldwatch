@@ -1,120 +1,57 @@
 {
-  "generated_utc": "2026-12-09T08:07Z",
+  "generated_utc": "2026-12-09T09:05Z",
   "version": 4.0,
   "list": "brak",
   "groups_checked": ["G_fallback_officials", "G_fallback_media"],
   "handles_checked": ["DowOperSZ", "RCB_RP", "MON_GOV_PL", "Straz_Graniczna", "PolskaPolicja", "PAPinformacje", "rmf24pl", "tvn24"],
   "handles_not_checked": [],
   "searches": {
-    "(from:DowOperSZ OR from:RCB_RP OR from:MON_GOV_PL OR from:Straz_Graniczna OR from:PolskaPolicja) within_time:75m -filter:replies": 8,
+    "(from:DowOperSZ OR from:RCB_RP OR from:MON_GOV_PL OR from:Straz_Graniczna OR from:PolskaPolicja) within_time:75m -filter:replies": 4,
     "(from:PAPinformacje OR from:rmf24pl OR from:tvn24) within_time:75m -filter:replies": 9
   },
   "error": "brak listy",
   "items": [
     {
-      "post_id": "2130571181094846725",
-      "handle": "Straz_Graniczna",
-      "posted_utc": "2026-12-09T07:52Z",
-      "text": "8 grudnia podczas tymczasowego przywrócenia kontroli granicznej na granicy z Litwą: skontrolowano prawie 5,7 tys. osób, prawie 3 tys. środków transportu, zatrzymano 21 osób, w tym odmówiono wjazdu 3, przekazano w ramach readmisji na Litwę 18. #BezpiecznaGranica",
-      "category": "bezpieczeństwo",
-      "urgency_hint": "dziennik",
+      "post_id": "2130587133207527911",
+      "handle": "PAPinformacje",
+      "posted_utc": "2026-12-09T08:55Z",
+      "text": "Kongres USA opublikowa\u0142 projekt ustawy obronnej. Jaka jest przysz\u0142o\u015b\u0107 ameryka\u0144skich wojsk w Europie? #PAPinformacje https://www.pap.pl/aktualnosci/kongres-usa-opublikowal-projekt-ustawy-obronnej-jaka-jest-przyszlosc-amerykanskich",
+      "category": "polityka",
+      "urgency_hint": "wa\u017cne",
       "confidence": "wysoka",
-      "location": "granica z Litwą",
-      "media": "zdjęcie"
+      "location": "Europa"
     },
     {
-      "post_id": "2130569509870194932",
-      "handle": "Straz_Graniczna",
-      "posted_utc": "2026-12-09T07:45Z",
-      "text": "8 grudnia podczas tymczasowego przywrócenia kontroli granicznej na granicy z Niemcami: skontrolowano prawie 1,9 tys. osób, prawie 800 środków transportu, odmówiono wjazdu 6 osobom. #BezpiecznaGranica",
-      "category": "bezpieczeństwo",
-      "urgency_hint": "dziennik",
-      "confidence": "wysoka",
-      "location": "granica z Niemcami",
-      "media": "zdjęcie"
-    },
-    {
-      "post_id": "2130568576734208093",
-      "handle": "Straz_Graniczna",
-      "posted_utc": "2026-12-09T07:41Z",
-      "text": "8 grudnia na granicy z Białorusią nie odnotowano prób nielegalnego przedostania się do Polski. #BezpiecznaGranica",
-      "category": "bezpieczeństwo",
-      "urgency_hint": "dziennik",
-      "confidence": "wysoka",
-      "location": "granica z Białorusią",
-      "media": "zdjęcie"
-    },
-    {
-      "post_id": "2130566824123101570",
+      "post_id": "2130585780930093386",
       "handle": "rmf24pl",
-      "posted_utc": "2026-12-09T07:34Z",
-      "text": "Kilometrowe kolejki na granicy z Rosją. Łotwa odczuwa skutki przekierowania ruchu z Estonii.",
-      "category": "bezpieczeństwo",
+      "posted_utc": "2026-12-09T08:50Z",
+      "text": "\u015awi\u0105teczne dekoracje roz\u015bwietli\u0142y cz\u0119\u015b\u0107 Charkowa, kt\u00f3ry jest regularnie ostrzeliwany przez Rosj\u0119 i przez to dotkni\u0119ty przerwami w dostawach energii. Wideo z iluminacjami zosta\u0142o przez niekt\u00f3rych wykorzystane jako argument przeciwko pomocy energetycznej dla Ukrainy. Nagranie zamie\u015bci\u0142 na przyk\u0142ad jeden z polityk\u00f3w Konfederacji. Okazuje si\u0119 jednak, \u017ce jest to dezinformacja.",
+      "category": "wojna",
       "urgency_hint": "dziennik",
-      "confidence": "średnia",
-      "location": "Łotwa"
-    },
-    {
-      "post_id": "2130565107415417131",
-      "handle": "PolskaPolicja",
-      "posted_utc": "2026-12-09T07:28Z",
-      "text": "Policja i KAS w operacji KRYSZTAŁ2 2 - ogólnopolskie uderzenie w przestępczość narkotykową i ekonomiczną wykorzystującą przesyłki. Ujawniono ponad 10 kg narkotyków, zatrzymano 4 mężczyzn, zabezpieczono ponad 142 kg środków odurzających.",
-      "category": "bezpieczeństwo",
-      "urgency_hint": "dziennik",
-      "confidence": "wysoka",
+      "confidence": "\u015brednia",
+      "location": "Chark\u00f3w",
       "media": "wideo"
     },
     {
-      "post_id": "2130558809353679173",
+      "post_id": "2130583702086238596",
       "handle": "rmf24pl",
-      "posted_utc": "2026-12-09T07:02Z",
-      "text": "Sprawca ataku w Krakowie był 'incelem'? Nowe fakty o zamachowcu.",
-      "category": "bezpieczeństwo",
-      "urgency_hint": "ważne",
-      "confidence": "średnia",
-      "location": "Kraków"
-    },
-    {
-      "post_id": "2130558065330270367",
-      "handle": "Straz_Graniczna",
-      "posted_utc": "2026-12-09T07:00Z",
-      "text": "36-letnią obywatelkę Mołdawii zatrzymali funkcjonariusze Bieszczadzkiego SG. Kobieta była poszukiwana, figurowała jako niepożądana w UE, zmieniła nazwisko. Usłyszała zarzut usiłowania nielegalnego przekroczenia granicy, odmówiono wjazdu.",
-      "category": "bezpieczeństwo",
+      "posted_utc": "2026-12-09T08:41Z",
+      "text": "Pracownik ameryka\u0144skiej firmy Palantir Technologies nadal doradza sejmowej Komisji do Spraw S\u0142u\u017cb Specjalnych. Nie ma konfliktu interes\u00f3w - m\u00f3wi Dariusz Wieczorek.",
+      "category": "polityka",
       "urgency_hint": "dziennik",
-      "confidence": "wysoka",
-      "location": "Polska",
-      "media": "zdjęcie"
-    },
-    {
-      "post_id": "2130558070996812119",
-      "handle": "tvn24",
-      "posted_utc": "2026-12-09T07:00Z",
-      "text": "Gruzin i Uzbek opuścili więzienie po odbyciu kar i od razu zostali zatrzymani przez strażników granicznych.",
-      "category": "bezpieczeństwo",
-      "urgency_hint": "dziennik",
-      "confidence": "wysoka",
+      "confidence": "\u015brednia",
       "location": "Polska"
     },
     {
-      "post_id": "2130557288838787497",
-      "handle": "RCB_RP",
-      "posted_utc": "2026-12-09T06:56Z",
-      "text": "Uwaga! Alert RCB! ĆWICZENIA: dziś (09.12) w godz. 12:00-13:00 na terenie gminy Stare Juchy odbędzie się trening systemu alarmowania z wykorzystaniem syren. Zachowaj spokój. Alert wysłany do powiatu ełckiego.",
-      "category": "bezpieczeństwo",
+      "post_id": "2130571181094846725",
+      "handle": "Straz_Graniczna",
+      "posted_utc": "2026-12-09T07:52Z",
+      "text": "8 grudnia podczas tymczasowego przywr\u00f3cenia kontroli granicznej na granicy z Litw\u0105: skontrolowano prawie 5,7 tys. os\u00f3b, prawie 3 tys. \u015brodk\u00f3w transportu, zatrzymano 21 os\u00f3b, w tym odm\u00f3wiono wjazdu 3, przekazano w ramach readmisji na Litw\u0119 18. #BezpiecznaGranica",
+      "category": "bezpiecze\u0144stwo",
       "urgency_hint": "dziennik",
       "confidence": "wysoka",
-      "location": "Stare Juchy",
-      "media": "zdjęcie"
-    },
-    {
-      "post_id": "2130556506462359835",
-      "handle": "PolskaPolicja",
-      "posted_utc": "2026-12-09T06:53Z",
-      "text": "Kryminalni z komisariatu na Białołęce zabezpieczyli blisko 110 kilogramów narkotyków, prawie 700 elektronicznych vapów z THC, olejki i leki o wartości blisko 5,5 miliona złotych.",
-      "category": "bezpieczeństwo",
-      "urgency_hint": "dziennik",
-      "confidence": "wysoka",
-      "location": "Warszawa"
+      "location": "granica z Litw\u0105",
+      "media": "zdj\u0119cie"
     }
   ]
 }
