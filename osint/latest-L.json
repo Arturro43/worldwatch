@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-09T19:06Z",
+  "generated_utc": "2026-12-09T21:05Z",
   "version": 4.0,
   "instance": "A",
   "list": "brak",
@@ -17,31 +17,9 @@
   "searches": {
     "from:DowOperSZ within_time:45m": 0,
     "from:RCB_RP within_time:45m": 0,
-    "from:PAPinformacje within_time:45m": 2
+    "from:PAPinformacje within_time:45m": 0
   },
   "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404; Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min.",
-  "items": [
-    {
-      "post_id": "2130732941487554583",
-      "handle": "PAPinformacje",
-      "posted_utc": "2026-12-09T18:34Z",
-      "text": "Polskie pi\u0142karki r\u0119czne wygra\u0142y z Wyspami Owczymi 35:29 i awansowa\u0142y do nast\u0119pnej rundy mistrzostw Europy. (PAP)",
-      "category": "sport",
-      "urgency_hint": "dziennik",
-      "confidence": "wysoka",
-      "location": "mi\u0119dzynarodowa",
-      "media": "video"
-    },
-    {
-      "post_id": "2130731682051264842",
-      "handle": "PAPinformacje",
-      "posted_utc": "2026-12-09T18:29Z",
-      "text": "Co z bazami USA na Grenlandii? \"Musimy wiedzie\u0107, co planuj\u0105 Amerykanie\" \u2935\ufe0f #PAPInformacje https://www.pap.pl/aktualnosci/co-z-bazami-usa-na-grenlandii-musimy-wiedziec-co-planuja-amerykanie",
-      "category": "polityka",
-      "urgency_hint": "wa\u017cne",
-      "confidence": "wysoka",
-      "location": "Grenlandia/USA"
-    }
-  ],
-  "note": "Instance A: fallback search completed at ~2026-12-09 20:06 CET. No posts from DowOperSZ or RCB_RP in last 45min. PAPinformacje: Polish handball win over Faroe Islands; question on US bases in Greenland."
+  "items": [],
+  "note": "Instance A: fallback search completed at ~2026-12-09 22:05 CET. No posts from DowOperSZ, RCB_RP or PAPinformacje in last 45min."
 }
