@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-10T06:08Z",
+  "generated_utc": "2026-12-10T07:09Z",
   "version": 4.0,
   "instance": "B",
   "list": "brak",
@@ -16,10 +16,27 @@
   "handles_not_checked": [],
   "searches": {
     "from:DowOperSZ within_time:45m": 0,
-    "from:RCB_RP within_time:45m": 0,
-    "from:PAPinformacje within_time:45m": 0
+    "from:RCB_RP within_time:45m": 1,
+    "from:PAPinformacje within_time:45m": 1
   },
   "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404; Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min.",
-  "items": [],
-  "note": "Instance B: fallback search completed at ~2026-12-10 07:08 CET. No posts from DowOperSZ, RCB_RP or PAPinformacje in last 45min."
+  "items": [
+    {
+      "id": "2130918518539370956",
+      "author": "RCB_RP",
+      "timestamp": "2026-12-10T06:52:20Z",
+      "content": "‼️Uwaga! Alert RCB‼️\n\n\"ĆWICZENIA: Dziś (10.12) w godz. 12:00-12:30 na terenie województwa lubuskiego odbędzie się trening systemu alarmowania z wykorzystaniem syren. Zachowaj spokój.\"\n\nAlert RCB został wysłany do odbiorców na terenie województwa lubuskiego.",
+      "url": "https://x.com/RCB_RP/status/2130918518539370956",
+      "engagement": {"likes": 4, "reposts": 1, "replies": 4, "views": 1890}
+    },
+    {
+      "id": "2130919819595878706",
+      "author": "PAPinformacje",
+      "timestamp": "2026-12-10T06:57:30Z",
+      "content": "„Bardziej rygorystyczne plany”. Admirał Cooper ostrzegał Trumpa przed atakiem na Iran\n#PAPinformacje  \nhttps://www.pap.pl/aktualnosci/bardziej-rygorystyczne-plany-admiral-cooper-ostrzegal-bialy-dom-przed-atakiem-na-iran",
+      "url": "https://x.com/PAPinformacje/status/2130919819595878706",
+      "engagement": {"likes": 0, "reposts": 0, "replies": 0, "views": 265}
+    }
+  ],
+  "note": "Instance B: fallback search completed at ~2026-12-10 08:09 CET. Found 1 post from RCB_RP (Alert RCB exercises in Lubuskie) and 1 from PAPinformacje (Admiral Cooper warning on Iran). No posts from DowOperSZ in last 45min."
 }
