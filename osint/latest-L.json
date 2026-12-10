@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-10T09:09Z",
+  "generated_utc": "2026-12-10T11:06Z",
   "version": 4.0,
-  "instance": "B",
+  "instance": "A",
   "list": "brak",
   "groups_checked": [
     "from:DowOperSZ within_time:45m",
@@ -17,18 +17,9 @@
   "searches": {
     "from:DowOperSZ within_time:45m": 0,
     "from:RCB_RP within_time:45m": 0,
-    "from:PAPinformacje within_time:45m": 1
+    "from:PAPinformacje within_time:45m": 0
   },
   "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404; Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min.",
-  "items": [
-    {
-      "id": "2130949557488119875",
-      "author": "PAPinformacje",
-      "timestamp": "2026-12-10T08:55:40Z",
-      "content": "Aleksander Kwaśniewski: głębokie podziały polityczne to dziś największa słabość Polski\n#PAPinformacje \nhttps://www.pap.pl/aktualnosci/aleksander-kwasniewski-glebokie-podzialy-polityczne-dzis-najwieksza-slabosc-polski-0",
-      "url": "https://x.com/PAPinformacje/status/2130949557488119875",
-      "engagement": {"likes": 1, "reposts": 1, "quotes": 0, "replies": 0, "bookmarks": 0, "views": 639}
-    }
-  ],
-  "note": "Instance B: fallback search completed at ~2026-12-10 10:09 CET. Found 1 post from PAPinformacje about Aleksander Kwaśniewski on political divisions. No posts from DowOperSZ or RCB_RP in last 45min."
+  "items": [],
+  "note": "Instance A: fallback search completed at ~2026-12-10 12:06 CET. No posts from DowOperSZ, RCB_RP or PAPinformacje in last 45min."
 }
