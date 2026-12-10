@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-10T15:10Z",
+  "generated_utc": "2026-12-10T16:08Z",
   "version": 4.0,
   "instance": "B",
   "list": "brak",
@@ -17,26 +17,9 @@
   "searches": {
     "from:DowOperSZ within_time:45m": 0,
     "from:RCB_RP within_time:45m": 0,
-    "from:PAPinformacje within_time:45m": 2
+    "from:PAPinformacje within_time:45m": 0
   },
   "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404; Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min.",
-  "items": [
-    {
-      "id": "2131041491040817162",
-      "author": "PAPinformacje",
-      "timestamp": "2026-12-10T15:00:58Z",
-      "content": "Na Półwyspie Helskim znaleziono fragment polskiego drona ćwiczebnego\n#PAPinformacje \nhttps://www.pap.pl/aktualnosci/na-polwyspie-helskim-znaleziono-fragment-polskiego-drona-cwiczebnego",
-      "url": "https://x.com/PAPinformacje/status/2131041491040817162",
-      "engagement": {"likes": 1, "reposts": 0, "replies": 0, "views": 533}
-    },
-    {
-      "id": "2131033528217358571",
-      "author": "PAPinformacje",
-      "timestamp": "2026-12-10T14:29:20Z",
-      "content": "Szef Komitetu Noblowskiego do polityków: przestańcie atakować instytucje\n#PAPInformacje\nhttps://www.pap.pl/aktualnosci/norwegia-szef-komitetu-noblowskiego-do-politykow-przestancie-atakowac-instytucje",
-      "url": "https://x.com/PAPinformacje/status/2131033528217358571",
-      "engagement": {"likes": 0, "reposts": 0, "replies": 1, "views": 967}
-    }
-  ],
-  "note": "Instance B: fallback search completed at 2026-12-10 16:10 CET. 0 posts from DowOperSZ, 0 from RCB_RP, 2 from PAPinformacje in last 45min."
+  "items": [],
+  "note": "Instance B: fallback search completed at 2026-12-10 17:08 CET. 0 posts from DowOperSZ, 0 from RCB_RP, 0 from PAPinformacje in last 45min."
 }
