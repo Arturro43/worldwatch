@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-10T20:04Z",
+  "generated_utc": "2026-12-10T20:07Z",
   "version": 4.0,
-  "instance": "A",
+  "instance": "B",
   "list": "brak",
   "groups_checked": [
     "from:DowOperSZ within_time:45m",
@@ -46,5 +46,5 @@
       "media": false
     }
   ],
-  "note": "Instance A: fallback search completed at 2026-12-10 21:04 CET. Posts found: 1 RCB alert (fire in Olecko), 2 PAP."
+  "note": "Instance B: fallback search completed at 2026-12-10 21:07 CET. Posts found: 1 RCB alert (fire in Olecko), 2 PAP. Same as previous A."
 }
