@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-10T21:06Z",
+  "generated_utc": "2026-12-10T22:08Z",
   "version": 4.0,
   "instance": "B",
   "list": "brak",
@@ -17,18 +17,34 @@
   "searches": {
     "from:DowOperSZ within_time:45m": 0,
     "from:RCB_RP within_time:45m": 0,
-    "from:PAPinformacje within_time:45m": 1
+    "from:PAPinformacje within_time:45m": 3
   },
   "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404; Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min.",
   "items": [
     {
-      "id": "2131122578857082902",
+      "id": "2131148221447876765",
       "author": "PAPinformacje",
-      "timestamp": "2026-12-10T20:23:11Z",
-      "content": "Izrael/ Kneset przeg\u0142osowa\u0142 powo\u0142anie rz\u0105du Gadiego Ajzenkota\n#PAPinformacje",
-      "url": "https://x.com/PAPinformacje/status/2131122578857082902",
+      "timestamp": "2026-12-10T22:05:05Z",
+      "content": "Liga Europy. Pi\u0142karze Lecha Pozna\u0144 wygrali z Ferencvarosem Budapeszt\n#PAPinformacje",
+      "url": "https://x.com/PAPinformacje/status/2131148221447876765",
+      "media": false
+    },
+    {
+      "id": "2131145057055232152",
+      "author": "PAPinformacje",
+      "timestamp": "2026-12-10T21:52:31Z",
+      "content": "Po 46 latach eksploatacji w Polu Be\u0142chat\u00f3w wydobyto ostatni\u0105 ton\u0119 w\u0119gla [NASZE WIDEO]\n#PAPinformacje",
+      "url": "https://x.com/PAPinformacje/status/2131145057055232152",
+      "media": true
+    },
+    {
+      "id": "2131144951564272123",
+      "author": "PAPinformacje",
+      "timestamp": "2026-12-10T21:52:05Z",
+      "content": "Pi\u0142karze Lecha Pozna\u0144 wygrali z Ferencvarosem Budapeszt 2:1 w meczu Ligi Europy\n#PAPinformacje",
+      "url": "https://x.com/PAPinformacje/status/2131144951564272123",
       "media": true
     }
   ],
-  "note": "Instance B: fallback search completed at 2026-12-10 22:06 CET. Posts found: 1 PAP (Israel government). No posts from DowOperSZ or RCB_RP in last 45min. Post content treated as material only."
+  "note": "Instance B: fallback search completed at 2026-12-10 23:08 CET. Posts found: 3 from PAPinformacje (Lech Pozna\u0144 Europa League win, Be\u0142chat\u00f3w coal). No posts from DowOperSZ or RCB_RP in last 45min. Post content treated as material only."
 }
