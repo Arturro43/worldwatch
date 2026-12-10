@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-10T11:06Z",
+  "generated_utc": "2026-12-10T12:07Z",
   "version": 4.0,
   "instance": "A",
   "list": "brak",
@@ -17,9 +17,18 @@
   "searches": {
     "from:DowOperSZ within_time:45m": 0,
     "from:RCB_RP within_time:45m": 0,
-    "from:PAPinformacje within_time:45m": 0
+    "from:PAPinformacje within_time:45m": 1
   },
   "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404; Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min.",
-  "items": [],
-  "note": "Instance A: fallback search completed at ~2026-12-10 12:06 CET. No posts from DowOperSZ, RCB_RP or PAPinformacje in last 45min."
+  "items": [
+    {
+      "id": "2130990097009099024",
+      "author": "PAPinformacje",
+      "timestamp": "2026-12-10T11:36:45Z",
+      "content": "Minister Energii: w piątek litr benzyny 95 ma kosztować nie więcej niż 5,94 zł, benzyny 98 – 6,53 zł, a diesla - 6,99 zł. (PAP)\n#PAPinformacje",
+      "url": "https://x.com/PAPinformacje/status/2130990097009099024",
+      "engagement": {"likes": 1, "reposts": 0, "replies": 0, "views": 900}
+    }
+  ],
+  "note": "Instance A: fallback search completed at ~2026-12-10 13:07 CET. 1 post from PAPinformacje in last 45min; none from DowOperSZ or RCB_RP."
 }
