@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-10T12:09Z",
+  "generated_utc": "2026-12-10T13:15Z",
   "version": 4.0,
   "instance": "B",
   "list": "brak",
@@ -15,20 +15,28 @@
   ],
   "handles_not_checked": [],
   "searches": {
-    "from:DowOperSZ within_time:45m": 0,
+    "from:DowOperSZ within_time:45m": 1,
     "from:RCB_RP within_time:45m": 0,
     "from:PAPinformacje within_time:45m": 1
   },
   "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404; Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min.",
   "items": [
     {
-      "id": "2130990097009099024",
+      "id": "2131014208942682168",
+      "author": "DowOperSZ",
+      "timestamp": "2026-12-10T13:12:34Z",
+      "content": "🇵🇱🇽🇰 Od ponad 25 lat polscy żołnierze, wspólnie z sojusznikami i partnerami, uczestniczą w działaniach na rzecz utrzymania pokoju i stabilności na Bałkanach Zachodnich. @NATO_KFOR jest najdłużej trwającą misją zagraniczną Wojska Polskiego, a zaangażowanie w jej realizację stanowi istotny element wkładu Polski w zapewnienie bezpieczeństwa międzynarodowego.\n\nŻołnierze #PKWKFOR każdego dnia prowadzą patrole, monitorują sytuację w rejonie odpowiedzialności oraz pozostają w gotowości do reagowania na zmiany sytuacji bezpieczeństwa. Stała obecność w terenie pozwala na bieżącą analizę, budowanie świadomości operacyjnej oraz skuteczną realizację zadań mandatowych, których nadrzędnym celem jest zapewnienie bezpiecznego środowiska i swobody przemieszczania się wszystkim mieszkańcom Kosowa.\n\nTrzon LIV zmiany #PKWKFOR stanowią żołnierze 18 Białostockiego Pułku Rozpoznawczego, którzy pełnią służbę w składzie Wielonarodowej Grupy Bojowej – Wschód.\n\n#PołączeniDlaBezpieczeństwa🤝#JointForSecurity",
+      "url": "https://x.com/DowOperSZ/status/2131014208942682168",
+      "engagement": {"likes": 3, "reposts": 0, "replies": 0, "views": 977}
+    },
+    {
+      "id": "2131008080196370556",
       "author": "PAPinformacje",
-      "timestamp": "2026-12-10T11:36:45Z",
-      "content": "Minister Energii: w piątek litr benzyny 95 ma kosztować nie więcej niż 5,94 zł, benzyny 98 – 6,53 zł, a diesla - 6,99 zł. (PAP)\n#PAPinformacje",
-      "url": "https://x.com/PAPinformacje/status/2130990097009099024",
-      "engagement": {"likes": 1, "reposts": 1, "replies": 0, "views": 920}
+      "timestamp": "2026-12-10T12:48:13Z",
+      "content": "UE/ Costa zdecydował o przesunięciu na drugą połowę stycznia szczytu Rady Europejskiej, poświęconego budżetowi UE na lata 2028-34. (PAP) #PAPinformacje",
+      "url": "https://x.com/PAPinformacje/status/2131008080196370556",
+      "engagement": {"likes": 0, "reposts": 0, "replies": 0, "views": 933}
     }
   ],
-  "note": "Instance B: fallback search completed at ~2026-12-10 13:09 CET. 1 post from PAPinformacje in last 45min; none from DowOperSZ or RCB_RP."
+  "note": "Instance B: fallback search completed at 2026-12-10 14:15 CET. 1 post from DowOperSZ, 1 from PAPinformacje in last 45min; none from RCB_RP."
 }
