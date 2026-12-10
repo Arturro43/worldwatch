@@ -1,97 +1,60 @@
 {
-  "generated_utc": "2026-12-10T08:10Z",
+  "generated_utc": "2026-12-10T09:07Z",
   "version": 4.0,
   "list": "brak",
   "groups_checked": ["G_fallback"],
   "handles_checked": ["DowOperSZ", "RCB_RP", "MON_GOV_PL", "Straz_Graniczna", "PolskaPolicja", "PAPinformacje", "rmf24pl", "tvn24"],
   "handles_not_checked": [],
   "searches": {
-    "(from:DowOperSZ OR from:RCB_RP OR from:MON_GOV_PL OR from:Straz_Graniczna OR from:PolskaPolicja OR from:PAPinformacje OR from:rmf24pl OR from:tvn24) within_time:135m -filter:replies": 10,
-    "(from:DowOperSZ OR from:RCB_RP OR from:MON_GOV_PL OR from:Straz_Graniczna) within_time:135m -filter:replies": 4,
-    "(from:PolskaPolicja OR from:PAPinformacje OR from:rmf24pl OR from:tvn24) within_time:135m -filter:replies": 10,
-    "(from:PolskaPolicja OR from:PAPinformacje) within_time:135m -filter:replies": 6,
-    "(from:rmf24pl OR from:tvn24) within_time:135m -filter:replies": 10,
-    "from:rmf24pl within_time:135m -filter:replies": 10,
-    "from:tvn24 within_time:135m -filter:replies": 10
+    "(from:DowOperSZ OR from:RCB_RP OR from:MON_GOV_PL OR from:Straz_Graniczna) within_time:75m -filter:replies": 2,
+    "(from:PolskaPolicja OR from:PAPinformacje OR from:rmf24pl OR from:tvn24) within_time:75m -filter:replies": 10
   },
   "error": "brak listy",
   "items": [
     {
-      "post_id": "2130934325424382094",
-      "handle": "PAPinformacje",
-      "posted_utc": "2026-12-10T07:55Z",
-      "text": "Jest porozumienie w sprawie ustanowienia „wojskowej strefy Schengen”#PAPinformacje https://www.pap.pl/aktualnosci/przelom-ws-wojskowej-strefy-schengen-kraje-ue-beda-mialy-do-5-dni-na-wydanie-zgody",
+      "post_id": "2130944346123862370",
+      "handle": "MON_GOV_PL",
+      "posted_utc": "2026-12-10T08:34Z",
+      "text": "Wicepremier W. @KosiniakKamysz",
       "category": "polityka",
       "urgency_hint": "ważne",
       "confidence": "wysoka",
-      "location": "Europa",
-      "cluster": "wojskowe-schengen",
+      "location": "Polska",
+      "cluster": "wojskowe-schengen"
+    },
+    {
+      "post_id": "2130950042483622009",
+      "handle": "PolskaPolicja",
+      "posted_utc": "2026-12-10T08:57Z",
+      "text": "Policjanci z Komendy Wojewódzkiej Policji w Gdańsku prowadzą czynności w ramach śledztwa nadzorowanego przez Prokuraturę Okręgową w Gdańsku. Postępowanie dotyczy podejrzenia przekroczenia uprawnień lub niedopełnienia obowiązków służbowych przez funkcjonariuszy publicznych zatrudnionych w Urzędzie Gminy Choczewo, w związku z realizacją zamówień publicznych.",
+      "category": "bezpieczeństwo",
+      "urgency_hint": "dziennik",
+      "confidence": "wysoka",
+      "location": "Polska",
+      "cluster": "choczewo-korupcja",
       "corroborated_by": ["rmf24pl"]
     },
     {
-      "post_id": "2130931808917238227",
+      "post_id": "2130944591901888584",
       "handle": "rmf24pl",
-      "posted_utc": "2026-12-10T07:45Z",
-      "text": "Czy rakiety celowo skierowano na Polskę? Radosław Sikorski mówi w RMF24, że według jego wiedzy prokuratura po konsultacjach z ekspertami wojskowymi uznała, że dotyczy to zarówno rakiety z lipca, jak i trzech ostatnich. Wskazuje, że rakiety miały po kilka niezależnych systemów naprowadzania.",
-      "category": "bezpieczeństwo",
-      "urgency_hint": "ważne",
-      "confidence": "średnia",
-      "location": "Polska",
-      "cluster": "rakiety-polska",
-      "media": "wideo"
-    },
-    {
-      "post_id": "2130931706043695195",
-      "handle": "Straz_Graniczna",
-      "posted_utc": "2026-12-10T07:44Z",
-      "text": "🕘 grudnia na granicy z 🇧🇾 nie odnotowano prób nielegalnego przedostania się do 🇵🇱. #BezpiecznaGranica",
+      "posted_utc": "2026-12-10T08:35Z",
+      "text": "Czy w Urzędzie Gminy w Choczewie doszło do korupcji? https://www.rmf24.pl/regiony/trojmiasto/news-korupcja-w-urzedzie-gminy-w-choczewie-to-tam-ma-powstac-pier,nIdn,1029721",
       "category": "bezpieczeństwo",
       "urgency_hint": "dziennik",
-      "confidence": "wysoka",
+      "confidence": "średnia",
       "location": "Polska",
-      "media": "zdjęcie"
+      "cluster": "choczewo-korupcja"
     },
     {
-      "post_id": "2130928000963056043",
+      "post_id": "2130943098595446873",
       "handle": "tvn24",
-      "posted_utc": "2026-12-10T07:30Z",
-      "text": "Łotwa zaostrza kontrole na granicy z Rosją. https://tvn24.pl/swiat/lotwa-zaostrza-srodki-kontroli-na-granicy-z-rosja-skanowane-beda-wszystkie-pojazdy-st9380625",
+      "posted_utc": "2026-12-10T08:30Z",
+      "text": "Podczas skoordynowanej akcji w kilku województwach śledczy zabezpieczyli dokumentację, 11 sztuk broni palnej, amunicję i majątek podejrzanych - podał zespół prasowy śląskiej policji.",
       "category": "bezpieczeństwo",
       "urgency_hint": "ważne",
       "confidence": "średnia",
-      "location": "Łotwa"
-    },
-    {
-      "post_id": "2130923228646522911",
-      "handle": "tvn24",
-      "posted_utc": "2026-12-10T07:11Z",
-      "text": "Odnaleziony na plaży w Krynicy Morskiej fragment niezidentyfikowanego obiektu powietrznego to część skrzydła ćwiczebnego bezzałogowego statku powietrznego testowanego przez polską firmę - poinformowała Żandarmeria Wojskowa. https://tvn24.pl/polska/szczatki-drona-w-krynicy-morskiej-zandarmeria-wojskowa-o-tym-co-spadlo-nad-baltykiem-st9380619",
-      "category": "lotnictwo",
-      "urgency_hint": "ważne",
-      "confidence": "średnia",
       "location": "Polska",
       "media": "zdjęcie"
-    },
-    {
-      "post_id": "2130918518539370956",
-      "handle": "RCB_RP",
-      "posted_utc": "2026-12-10T06:52Z",
-      "text": "‼️Uwaga! Alert RCB‼️ \"ĆWICZENIA: Dziś (10.12) w godz. 12:00-12:30 na terenie województwa lubuskiego odbędzie się trening systemu alarmowania z wykorzystaniem syren. Zachowaj spokój.\" Alert RCB został wysłany do odbiorców na terenie województwa lubuskiego.",
-      "category": "bezpieczeństwo",
-      "urgency_hint": "dziennik",
-      "confidence": "wysoka",
-      "location": "Polska",
-      "media": "zdjęcie"
-    },
-    {
-      "post_id": "2130907700930253200",
-      "handle": "PAPinformacje",
-      "posted_utc": "2026-12-10T06:09Z",
-      "text": "IMGW ostrzega przed marznącymi opadami w 11 województwach #PAPinformacje https://www.pap.pl/aktualnosci/imgw-ostrzega-przed-marznacymi-opadami-w-11-wojewodztwach-0",
-      "category": "katastrofa",
-      "urgency_hint": "ważne",
-      "confidence": "wysoka",
-      "location": "Polska"
     }
   ]
 }
