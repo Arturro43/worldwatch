@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-10T20:07Z",
+  "generated_utc": "2026-12-10T21:06Z",
   "version": 4.0,
-  "instance": "B",
+  "instance": "A",
   "list": "brak",
   "groups_checked": [
     "from:DowOperSZ within_time:45m",
@@ -16,35 +16,19 @@
   "handles_not_checked": [],
   "searches": {
     "from:DowOperSZ within_time:45m": 0,
-    "from:RCB_RP within_time:45m": 1,
-    "from:PAPinformacje within_time:45m": 2
+    "from:RCB_RP within_time:45m": 0,
+    "from:PAPinformacje within_time:45m": 1
   },
   "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404; Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min.",
   "items": [
     {
-      "id": "2131114909723476283",
-      "author": "RCB_RP",
-      "timestamp": "2026-12-10T19:52:43Z",
-      "content": "‼️Uwaga! Alert RCB‼️\n\n„KOMUNIKAT: Pożar hali produkcyjnej w Olecku. Zamknij okna i drzwi. Jeżeli możesz, zostań w domu. Nie zbliżaj się do miejsca akcji”.\n\nAlert RCB został wysłany do odbiorców na terenie powiatu oleckiego (woj. warmińsko-mazurskie).",
-      "url": "https://x.com/RCB_RP/status/2131114909723476283",
-      "media": true
-    },
-    {
-      "id": "2131115830951952568",
+      "id": "2131122578857082902",
       "author": "PAPinformacje",
-      "timestamp": "2026-12-10T19:56:22Z",
-      "content": "Jagiellonia Białystok zremisowała z angielskim Crystal Palace 2:2 w meczu piłkarskiej Ligi Europy\n#PAPinformacje",
-      "url": "https://x.com/PAPinformacje/status/2131115830951952568",
+      "timestamp": "2026-12-10T20:23:11Z",
+      "content": "Izrael/ Kneset przeg\u0142osowa\u0142 powo\u0142anie rz\u0105du Gadiego Ajzenkota\n#PAPinformacje",
+      "url": "https://x.com/PAPinformacje/status/2131122578857082902",
       "media": true
-    },
-    {
-      "id": "2131110941832233246",
-      "author": "PAPinformacje",
-      "timestamp": "2026-12-10T19:36:57Z",
-      "content": "Uzbek Javohir Sindarov został mistrzem świata w szachach\n#PAPinformacje \nhttps://www.pap.pl/aktualnosci/uzbek-javohir-sindarov-zostal-mistrzem-swiata-w-szachach",
-      "url": "https://x.com/PAPinformacje/status/2131110941832233246",
-      "media": false
     }
   ],
-  "note": "Instance B: fallback search completed at 2026-12-10 21:07 CET. Posts found: 1 RCB alert (fire in Olecko), 2 PAP. Same as previous A."
+  "note": "Instance A: fallback search completed at 2026-12-10 22:06 CET. Posts found: 1 PAP (Israel government). No posts from DowOperSZ or RCB_RP in last 45min."
 }
