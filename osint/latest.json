@@ -1,13 +1,44 @@
 {
-  "generated_utc": "2026-12-10T04:04Z",
+  "generated_utc": "2026-12-10T06:10Z",
   "version": 4.0,
   "list": "brak",
   "groups_checked": ["G_fallback"],
   "handles_checked": ["DowOperSZ", "RCB_RP", "MON_GOV_PL", "Straz_Graniczna", "PolskaPolicja", "PAPinformacje", "rmf24pl", "tvn24"],
   "handles_not_checked": [],
   "searches": {
-    "(from:DowOperSZ OR from:RCB_RP OR from:MON_GOV_PL OR from:Straz_Graniczna OR from:PolskaPolicja OR from:PAPinformacje OR from:rmf24pl OR from:tvn24) within_time:75m -filter:replies": 0
+    "(from:DowOperSZ OR from:RCB_RP OR from:MON_GOV_PL OR from:Straz_Graniczna OR from:PolskaPolicja OR from:PAPinformacje OR from:rmf24pl OR from:tvn24) within_time:135m -filter:replies": 8
   },
   "error": "brak listy",
-  "items": []
+  "items": [
+    {
+      "post_id": "2130907700930253200",
+      "handle": "PAPinformacje",
+      "posted_utc": "2026-12-10T06:09Z",
+      "text": "IMGW ostrzega przed marznącymi opadami w 11 województwach #PAPinformacje https://www.pap.pl/aktualnosci/imgw-ostrzega-przed-marznacymi-opadami-w-11-wojewodztwach-0",
+      "category": "katastrofa",
+      "urgency_hint": "ważne",
+      "confidence": "wysoka",
+      "location": "Polska"
+    },
+    {
+      "post_id": "2130906855849300191",
+      "handle": "tvn24",
+      "posted_utc": "2026-12-10T06:05Z",
+      "text": "Sprawdź, co warto wiedzieć w czwartek. Szczątki drona nad polskim morzem Tusk w Chinach Rubio o 'niewdzięcznym' Zełenskim https://tvn24.pl/polska/piec-rzeczy-ktore-warto-dzis-wiedziec-najwazniejsze-informacje-10-grudnia-2026-roku-st9380616",
+      "category": "bezpieczeństwo",
+      "urgency_hint": "ważne",
+      "confidence": "średnia",
+      "location": "Polska"
+    },
+    {
+      "post_id": "2130899902838308960",
+      "handle": "rmf24pl",
+      "posted_utc": "2026-12-10T05:38Z",
+      "text": "Próba zamachu na życie prezydenta Kolumbii. 'Nie zastraszycie mnie'. https://www.rmf24.pl/fakty/swiat/news-proba-zamachu-na-zycie-prezydenta-kolumbii-nie-zastraszycie-,nIdn,1029699",
+      "category": "bezpieczeństwo",
+      "urgency_hint": "ważne",
+      "confidence": "średnia",
+      "location": "Kolumbia"
+    }
+  ]
 }
