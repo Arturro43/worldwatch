@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-10T08:10Z",
+  "generated_utc": "2026-12-10T09:09Z",
   "version": 4.0,
-  "instance": "A",
+  "instance": "B",
   "list": "brak",
   "groups_checked": [
     "from:DowOperSZ within_time:45m",
@@ -22,13 +22,13 @@
   "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404; Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min.",
   "items": [
     {
-      "id": "2130934325424382094",
+      "id": "2130949557488119875",
       "author": "PAPinformacje",
-      "timestamp": "2026-12-10T07:55:08Z",
-      "content": "Jest porozumienie w sprawie ustanowienia „wojskowej strefy Schengen”#PAPinformacje  \nhttps://www.pap.pl/aktualnosci/przelom-ws-wojskowej-strefy-schengen-kraje-ue-beda-mialy-do-5-dni-na-wydanie-zgody",
-      "url": "https://x.com/PAPinformacje/status/2130934325424382094",
-      "engagement": {"likes": 0, "reposts": 0, "quotes": 0, "replies": 0, "bookmarks": 1, "views": 587}
+      "timestamp": "2026-12-10T08:55:40Z",
+      "content": "Aleksander Kwaśniewski: głębokie podziały polityczne to dziś największa słabość Polski\n#PAPinformacje \nhttps://www.pap.pl/aktualnosci/aleksander-kwasniewski-glebokie-podzialy-polityczne-dzis-najwieksza-slabosc-polski-0",
+      "url": "https://x.com/PAPinformacje/status/2130949557488119875",
+      "engagement": {"likes": 1, "reposts": 1, "quotes": 0, "replies": 0, "bookmarks": 0, "views": 639}
     }
   ],
-  "note": "Instance A: fallback search completed at ~2026-12-10 09:10 CET. Found 1 post from PAPinformacje about agreement on military Schengen zone. No posts from DowOperSZ or RCB_RP in last 45min."
+  "note": "Instance B: fallback search completed at ~2026-12-10 10:09 CET. Found 1 post from PAPinformacje about Aleksander Kwaśniewski on political divisions. No posts from DowOperSZ or RCB_RP in last 45min."
 }
