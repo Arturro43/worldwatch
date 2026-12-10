@@ -1,84 +1,13 @@
 {
-  "generated_utc": "2026-12-10T18:05Z",
+  "generated_utc": "2026-12-10T23:05Z",
   "version": 4.0,
   "list": "brak",
   "groups_checked": ["G_fallback"],
   "handles_checked": ["DowOperSZ", "RCB_RP", "MON_GOV_PL", "Straz_Graniczna", "PolskaPolicja", "PAPinformacje", "rmf24pl", "tvn24"],
   "handles_not_checked": [],
   "searches": {
-    "fallback_all": 10
+    "fallback_all": 5
   },
   "error": "brak listy",
-  "items": [
-    {
-      "post_id": "2131087092411457570",
-      "handle": "tvn24",
-      "posted_utc": "2026-12-10T18:02Z",
-      "text": "Kierujący samochodem osobowym wjechał pod nadjeżdżający pociąg na ulicy Strachocińskiej we Wrocławiu. Jak przekazała policja, mężczyzna zignorował sygnalizację na przejeździe i doprowadził do zderzenia.",
-      "category": "katastrofa",
-      "urgency_hint": "dziennik",
-      "confidence": "wysoka",
-      "location": "Wrocław, Polska",
-      "cluster": "wypadek-kolejowy-wroclaw"
-    },
-    {
-      "post_id": "2131081549973950567",
-      "handle": "rmf24pl",
-      "posted_utc": "2026-12-10T17:40Z",
-      "text": "W czwartek w Moskwie wybuchł duży pożar na terenie dawnej fabryki elektromechanicznej imienia Władimira Iljicza przy Partyjnym Pierieułku. Ogień objął dwukondygnacyjny hangar o powierzchni około 200 metrów kwadratowych, powodując zawalenie się części dachu.",
-      "category": "katastrofa",
-      "urgency_hint": "dziennik",
-      "confidence": "średnia",
-      "location": "Moskwa, Rosja",
-      "media": "wideo",
-      "cluster": "pozar-moskwa-fabryka"
-    },
-    {
-      "post_id": "2131066008005747089",
-      "handle": "PolskaPolicja",
-      "posted_utc": "2026-12-10T16:38Z",
-      "text": "UWAGA ❗❗❗Ważne❗",
-      "category": "cyber",
-      "urgency_hint": "ważne",
-      "confidence": "wysoka",
-      "location": "Polska",
-      "media": "zdjęcie",
-      "cluster": "deepfake-oszustwo-policja"
-    },
-    {
-      "post_id": "2131063593965588840",
-      "handle": "PAPinformacje",
-      "posted_utc": "2026-12-10T16:28Z",
-      "text": "Zełenski: Rosja chce utworzyć w obwodzie królewieckim ponad 40-tysięczną armię #PAPinformacje",
-      "category": "wojna",
-      "urgency_hint": "ważne",
-      "confidence": "wysoka",
-      "location": "Obwód królewiecki",
-      "cluster": "armia-krolewiec"
-    },
-    {
-      "post_id": "2131063196261781671",
-      "handle": "Straz_Graniczna",
-      "posted_utc": "2026-12-10T16:27Z",
-      "text": "W Berlinie odbyło się spotkanie kierownictwa @Nadodrzanski_SG i @Morski_SG z przedstawicielami niemieckiej Policji Federalnej. Rozmowy dotyczyły sytuacji migracyjnej na wspólnie ochranianej granicy, doświadczeń z kontroli granicznej oraz dalszego rozwoju polsko-niemieckiej współpracy.",
-      "category": "bezpieczeństwo",
-      "urgency_hint": "ważne",
-      "confidence": "wysoka",
-      "location": "Berlin, Niemcy / granica PL-DE",
-      "media": "zdjęcie",
-      "cluster": "spotkanie-sg-berlin"
-    },
-    {
-      "post_id": "2131059428841464257",
-      "handle": "Straz_Graniczna",
-      "posted_utc": "2026-12-10T16:12Z",
-      "text": "Dwóch obywateli Uzbekistanu przebywających nielegalnie w Polsce zatrzymali funkcjonariusze @Karpacki_SG.",
-      "category": "bezpieczeństwo",
-      "urgency_hint": "dziennik",
-      "confidence": "wysoka",
-      "location": "Polska",
-      "media": "zdjęcie",
-      "cluster": "zatrzymanie-uzbekistan"
-    }
-  ]
+  "items": []
 }
