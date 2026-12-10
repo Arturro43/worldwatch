@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-10T10:05Z",
+  "generated_utc": "2026-12-10T18:05Z",
   "version": 4.0,
   "list": "brak",
   "groups_checked": ["G_fallback"],
@@ -11,96 +11,74 @@
   "error": "brak listy",
   "items": [
     {
-      "post_id": "2130966717060743675",
-      "handle": "RCB_RP",
-      "posted_utc": "2026-12-10T10:03Z",
-      "text": "Po pierwsze – alerty, nie alarmy. Warto znać nazwę tego systemu. Po drugie – zasięg stacji bazowych (BTS) nie pokrywa się z granicami administracyjnymi powiatów. Dlatego Alert RCB mogą otrzymać również osoby przebywające poza obszarem objętym ostrzeżeniem. Z tego też powodu za każdym razem publikujemy dokładną informację o tym, których powiatów dotyczy Alert RCB. Trudno nazywać wpadką coś, co wynika ze standardowego działania sieci komórkowych.",
-      "category": "bezpieczeństwo",
+      "post_id": "2131087092411457570",
+      "handle": "tvn24",
+      "posted_utc": "2026-12-10T18:02Z",
+      "text": "Kierujący samochodem osobowym wjechał pod nadjeżdżający pociąg na ulicy Strachocińskiej we Wrocławiu. Jak przekazała policja, mężczyzna zignorował sygnalizację na przejeździe i doprowadził do zderzenia.",
+      "category": "katastrofa",
       "urgency_hint": "dziennik",
       "confidence": "wysoka",
-      "location": "Polska",
-      "cluster": "alert-rcb-wyjasnienie"
+      "location": "Wrocław, Polska",
+      "cluster": "wypadek-kolejowy-wroclaw"
     },
     {
-      "post_id": "2130966652888273209",
+      "post_id": "2131081549973950567",
       "handle": "rmf24pl",
-      "posted_utc": "2026-12-10T10:03Z",
-      "text": "Gigantyczna kara UODO dla ALAB za wyciek danych setek tysięcy Polaków https://www.rmf24.pl/fakty/polska/news-wyciek-danych-medycznych-ponad-200-tys-polakow-rekordowa-kar,nIdn,1029732",
+      "posted_utc": "2026-12-10T17:40Z",
+      "text": "W czwartek w Moskwie wybuchł duży pożar na terenie dawnej fabryki elektromechanicznej imienia Władimira Iljicza przy Partyjnym Pierieułku. Ogień objął dwukondygnacyjny hangar o powierzchni około 200 metrów kwadratowych, powodując zawalenie się części dachu.",
+      "category": "katastrofa",
+      "urgency_hint": "dziennik",
+      "confidence": "średnia",
+      "location": "Moskwa, Rosja",
+      "media": "wideo",
+      "cluster": "pozar-moskwa-fabryka"
+    },
+    {
+      "post_id": "2131066008005747089",
+      "handle": "PolskaPolicja",
+      "posted_utc": "2026-12-10T16:38Z",
+      "text": "UWAGA ❗❗❗Ważne❗",
       "category": "cyber",
       "urgency_hint": "ważne",
       "confidence": "wysoka",
       "location": "Polska",
-      "cluster": "wyciek-danych-alab"
+      "media": "zdjęcie",
+      "cluster": "deepfake-oszustwo-policja"
     },
     {
-      "post_id": "2130966041920688599",
+      "post_id": "2131063593965588840",
       "handle": "PAPinformacje",
-      "posted_utc": "2026-12-10T10:01Z",
-      "text": "Szef MON o „wojskowym Schengen” : wsparcie sojuszników dotrze do nas szybciej, gdy będzie potrzebne #PAPinformacje https://www.pap.pl/aktualnosci/szef-mon-o-wojskowym-schengen-wsparcie-sojusznikow-dotrze-do-nas-szybciej-gdy-bedzie-0",
-      "category": "polityka",
+      "posted_utc": "2026-12-10T16:28Z",
+      "text": "Zełenski: Rosja chce utworzyć w obwodzie królewieckim ponad 40-tysięczną armię #PAPinformacje",
+      "category": "wojna",
       "urgency_hint": "ważne",
       "confidence": "wysoka",
-      "location": "Polska",
-      "cluster": "wojskowe-schengen"
+      "location": "Obwód królewiecki",
+      "cluster": "armia-krolewiec"
     },
     {
-      "post_id": "2130965680115659065",
-      "handle": "MON_GOV_PL",
-      "posted_utc": "2026-12-10T09:59Z",
-      "text": "Wicepremier W. @KosiniakKamysz: Legioniści, cyberlegioniści będą do tego powołani, żeby bardzo szybko reagować",
-      "category": "bezpieczeństwo",
-      "urgency_hint": "ważne",
-      "confidence": "wysoka",
-      "location": "Polska",
-      "media": "wideo",
-      "cluster": "cyberlegion"
-    },
-    {
-      "post_id": "2130964726184284462",
-      "handle": "MON_GOV_PL",
-      "posted_utc": "2026-12-10T09:55Z",
-      "text": "Wicepremier W. @KosiniakKamysz: W wojsku nie służy tylko żołnierz, w wojsku służy cała rodzina. #CyberLegion @CyberWojska",
-      "category": "bezpieczeństwo",
-      "urgency_hint": "dziennik",
-      "confidence": "wysoka",
-      "location": "Polska",
-      "media": "wideo",
-      "cluster": "cyberlegion"
-    },
-    {
-      "post_id": "2130963634893537585",
-      "handle": "MON_GOV_PL",
-      "posted_utc": "2026-12-10T09:51Z",
-      "text": "#CyberLegion #LegionMedyczny i najmłodszy, który powstaje #DronLegion - to wszystko pokazuje jak zmienia się #WojskoPolskie.",
-      "category": "bezpieczeństwo",
-      "urgency_hint": "dziennik",
-      "confidence": "wysoka",
-      "location": "Polska",
-      "media": "wideo",
-      "cluster": "cyberlegion"
-    },
-    {
-      "post_id": "2130961891123995029",
+      "post_id": "2131063196261781671",
       "handle": "Straz_Graniczna",
-      "posted_utc": "2026-12-10T09:44Z",
-      "text": "Nowoczesne samochody terenowe Ineos Grenadier zasiliły flotę @podlaski_sg i będą wspierać funkcjonariuszy w codziennej ochronie polskiej granicy. Pojazdy przygotowano do służby w wymagającym terenie. Wyposażono je m.in w wyciągarki o uciągu 5,5 tony, specjalne osłony podwozia oraz stały napęd 4x4.",
+      "posted_utc": "2026-12-10T16:27Z",
+      "text": "W Berlinie odbyło się spotkanie kierownictwa @Nadodrzanski_SG i @Morski_SG z przedstawicielami niemieckiej Policji Federalnej. Rozmowy dotyczyły sytuacji migracyjnej na wspólnie ochranianej granicy, doświadczeń z kontroli granicznej oraz dalszego rozwoju polsko-niemieckiej współpracy.",
       "category": "bezpieczeństwo",
       "urgency_hint": "ważne",
       "confidence": "wysoka",
-      "location": "Polska",
-      "media": "wideo",
-      "cluster": "granica-pojazdy"
+      "location": "Berlin, Niemcy / granica PL-DE",
+      "media": "zdjęcie",
+      "cluster": "spotkanie-sg-berlin"
     },
     {
-      "post_id": "2130950042483622009",
-      "handle": "PolskaPolicja",
-      "posted_utc": "2026-12-10T08:57Z",
-      "text": "Policjanci z Komendy Wojewódzkiej Policji w Gdańsku prowadzą czynności w ramach śledztwa nadzorowanego przez Prokuraturę Okręgową w Gdańsku. Postępowanie dotyczy podejrzenia przekroczenia uprawnień lub niedopełnienia obowiązków służbowych przez funkcjonariuszy publicznych zatrudnionych w Urzędzie Gminy Choczewo, w związku z realizacją zamówień publicznych.",
+      "post_id": "2131059428841464257",
+      "handle": "Straz_Graniczna",
+      "posted_utc": "2026-12-10T16:12Z",
+      "text": "Dwóch obywateli Uzbekistanu przebywających nielegalnie w Polsce zatrzymali funkcjonariusze @Karpacki_SG.",
       "category": "bezpieczeństwo",
       "urgency_hint": "dziennik",
       "confidence": "wysoka",
       "location": "Polska",
-      "cluster": "choczewo-korupcja"
+      "media": "zdjęcie",
+      "cluster": "zatrzymanie-uzbekistan"
     }
   ]
 }
