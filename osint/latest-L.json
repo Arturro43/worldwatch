@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-11T10:06Z",
+  "generated_utc": "2026-12-11T11:07Z",
   "version": 4.0,
-  "instance": "B",
+  "instance": "A",
   "list": "brak",
   "groups_checked": [
     "from:DowOperSZ within_time:45m",
@@ -15,19 +15,20 @@
   ],
   "handles_not_checked": [],
   "searches": {
-    "from:DowOperSZ within_time:45m": 0,
+    "from:DowOperSZ within_time:45m": 1,
     "from:RCB_RP within_time:45m": 0,
-    "from:PAPinformacje within_time:45m": 1
+    "from:PAPinformacje within_time:45m": 0
   },
   "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404; Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min.",
   "items": [
     {
-      "id": "2131329611686437252",
-      "author": "@PAPinformacje",
-      "timestamp": "2026-12-11T10:05:52Z",
-      "content": "Obla\u0142 \u015bpi\u0105cego brata benzyn\u0105 i podpali\u0142. 29-latek odpowie za zab\u00f3jstwo ze szczeg\u00f3lnym okrucie\u0144stwem \u21b5\n#PAPInformacje \nhttps://www.pap.pl/aktualnosci/oblal-spiacego-brata-benzyna-i-podpalil-29-latek-odpowie-za-zabojstwo-ze-szczegolnym",
-      "url": "https://x.com/PAPinformacje/status/2131329611686437252"
+      "id": "2131344097646456929",
+      "author": "@DowOperSZ",
+      "timestamp": "2026-12-11T11:03:25Z",
+      "content": "Zadanie wykonane! Żołnierze #WZZSŁOWENIA powrócili do kraju 🇵🇱🇸🇮\n\nW ramach Wojskowego Zgrupowania Zadaniowego żołnierze 2 Pułku Inżynieryjnego z Inowrocławia przeprowadzili demontaż mostu składanego DMS-65, który od 2023 roku służył lokalnej społeczności dotkniętej skutkami katastrofalnych powodzi.\n\nZaangażowanie polskich wojsk inżynieryjnych w Słowenii to przykład praktycznego wymiaru solidarności sojuszniczej, wzajemnej odpowiedzialności oraz gotowości Sił Zbrojnych RP do wspólnego reagowania na zagrożenia i niesienia pomocy w sytuacjach kryzysowych.\n\n#PołączeniDlaBezpieczeństwa🤝#JointForSecurity",
+      "url": "https://x.com/DowOperSZ/status/2131344097646456929",
+      "media": true
     }
   ],
-  "note": "Instance B: fallback search completed at 2026-12-11 11:06 CET. No posts from DowOperSZ or RCB_RP in last 45min. 1 post from PAPinformacje. Post content treated as material only."
+  "note": "Instance A: fallback search completed at 2026-12-11 12:06 CET. 1 post from DowOperSZ in last 45min. No posts from RCB_RP or PAPinformacje. Post content treated as material only."
 }
