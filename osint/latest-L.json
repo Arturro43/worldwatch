@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-11T15:09Z",
+  "generated_utc": "2026-12-11T17:09Z",
   "version": 4.0,
-  "instance": "A",
+  "instance": "B",
   "list": "brak",
   "groups_checked": [
     "from:DowOperSZ within_time:45m",
@@ -17,34 +17,9 @@
   "searches": {
     "from:DowOperSZ within_time:45m": 0,
     "from:RCB_RP within_time:45m": 0,
-    "from:PAPinformacje within_time:45m": 3
+    "from:PAPinformacje within_time:45m": 0
   },
   "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404; Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min.",
-  "items": [
-    {
-      "id": "2131399730622001211",
-      "author": "@PAPinformacje",
-      "timestamp": "2026-12-11T14:44:29Z",
-      "content": "Tragiczny atak na Zaporo\u017ce. Nie \u017cyje 20 os\u00f3b\n#PAPinformacje \nhttps://www.pap.pl/aktualnosci/ukraina-wladze-20-zabitych-w-kolejnym-rosyjskim-ataku-na-autobus-w-zaporozu",
-      "url": "https://x.com/PAPinformacje/status/2131399730622001211",
-      "media": false
-    },
-    {
-      "id": "2131396291636650018",
-      "author": "@PAPinformacje",
-      "timestamp": "2026-12-11T14:30:50Z",
-      "content": "Niemcy/ Jury: pomnik w Berlinie po\u015bwi\u0119cony polskim ofiarom II wojny i niemieckiej okupacji b\u0119dzie mia\u0142 form\u0119 szklanej wie\u017cy\n#PAPinformacje",
-      "url": "https://x.com/PAPinformacje/status/2131396291636650018",
-      "media": true
-    },
-    {
-      "id": "2131395225172189472",
-      "author": "@PAPinformacje",
-      "timestamp": "2026-12-11T14:26:35Z",
-      "content": "Prezydent zdecydowa\u0142 w sprawie zabezpieczenia spo\u0142ecznego artyst\u00f3w\n#PAPinformacje \nhttps://www.pap.pl/aktualnosci/prezydent-zdecydowal-w-sprawie-zabezpieczenia-spolecznego-artystow",
-      "url": "https://x.com/PAPinformacje/status/2131395225172189472",
-      "media": false
-    }
-  ],
-  "note": "Instance A: fallback search completed at 2026-12-11 16:09 CET. 0 posts from DowOperSZ and RCB_RP, 3 posts from PAPinformacje in last 45min. Post content treated as material only. Notable: tragic attack on Zaporizhzhia bus, 20 dead."
+  "items": [],
+  "note": "Instance B: fallback search completed at 2026-12-11 18:09 CET. 0 posts from DowOperSZ, RCB_RP and PAPinformacje in last 45min. Post content treated as material only. Latest known PAP post at 16:10 UTC (hornet outbreak in Silesia)."
 }
