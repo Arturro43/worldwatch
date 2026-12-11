@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-11T11:08Z",
+  "generated_utc": "2026-12-11T12:08Z",
   "version": 4.0,
-  "instance": "B",
+  "instance": "A",
   "list": "brak",
   "groups_checked": [
     "from:DowOperSZ within_time:45m",
@@ -15,20 +15,20 @@
   ],
   "handles_not_checked": [],
   "searches": {
-    "from:DowOperSZ within_time:45m": 1,
+    "from:DowOperSZ within_time:45m": 0,
     "from:RCB_RP within_time:45m": 0,
-    "from:PAPinformacje within_time:45m": 0
+    "from:PAPinformacje within_time:45m": 1
   },
   "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404; Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min.",
   "items": [
     {
-      "id": "2131344097646456929",
-      "author": "@DowOperSZ",
-      "timestamp": "2026-12-11T11:03:25Z",
-      "content": "Zadanie wykonane! Żołnierze #WZZSŁOWENIA powrócili do kraju 🇵🇱🇸🇮\n\nW ramach Wojskowego Zgrupowania Zadaniowego żołnierze 2 Pułku Inżynieryjnego z Inowrocławia przeprowadzili demontaż mostu składanego DMS-65, który od 2023 roku służył lokalnej społeczności dotkniętej skutkami katastrofalnych powodzi.\n\nZaangażowanie polskich wojsk inżynieryjnych w Słowenii to przykład praktycznego wymiaru solidarności sojuszniczej, wzajemnej odpowiedzialności oraz gotowości Sił Zbrojnych RP do wspólnego reagowania na zagrożenia i niesienia pomocy w sytuacjach kryzysowych.\n\n#PołączeniDlaBezpieczeństwa🤝#JointForSecurity",
-      "url": "https://x.com/DowOperSZ/status/2131344097646456929",
-      "media": true
+      "id": "2131369761204531330",
+      "author": "@PAPinformacje",
+      "timestamp": "2026-12-11T12:45:24Z",
+      "content": "Państwa UE podzielone w sprawie reformy ETS\n#PAPinformacje \nhttps://www.pap.pl/aktualnosci/panstwa-ue-podzielone-w-sprawie-reformy-ets",
+      "url": "https://x.com/PAPinformacje/status/2131369761204531330",
+      "media": false
     }
   ],
-  "note": "Instance B: fallback search completed at 2026-12-11 12:08 CET. 1 post from DowOperSZ in last 45min. No posts from RCB_RP or PAPinformacje. Post content treated as material only."
+  "note": "Instance A: fallback search completed at 2026-12-11 13:08 CET. 0 posts from DowOperSZ and RCB_RP, 1 post from PAPinformacje in last 45min. Post content treated as material only."
 }
