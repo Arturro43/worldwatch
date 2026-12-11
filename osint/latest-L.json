@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-11T18:10Z",
+  "generated_utc": "2026-12-11T18:07Z",
   "version": 4.0,
-  "instance": "A",
+  "instance": "B",
   "list": "brak",
   "groups_checked": [
     "from:DowOperSZ within_time:45m",
@@ -33,5 +33,5 @@
       "media": "wideo"
     }
   ],
-  "note": "Instance A: fallback search completed at 2026-12-11 19:10 CET. 1 post from DowOperSZ (EAGLE SPEARHEAD training), 0 from RCB_RP and PAPinformacje in last 45min. Post content treated as material only."
+  "note": "Instance B: fallback search completed at 2026-12-11 19:07 CET. 1 post from DowOperSZ (EAGLE SPEARHEAD training), 0 from RCB_RP and PAPinformacje in last 45min. Post content treated as material only."
 }
