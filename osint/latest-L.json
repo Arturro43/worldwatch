@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-11T09:10Z",
+  "generated_utc": "2026-12-11T10:06Z",
   "version": 4.0,
   "instance": "B",
   "list": "brak",
@@ -17,31 +17,17 @@
   "searches": {
     "from:DowOperSZ within_time:45m": 0,
     "from:RCB_RP within_time:45m": 0,
-    "from:PAPinformacje within_time:45m": 3
+    "from:PAPinformacje within_time:45m": 1
   },
   "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404; Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min.",
   "items": [
     {
-      "id": "2131311916098191817",
+      "id": "2131329611686437252",
       "author": "@PAPinformacje",
-      "timestamp": "2026-12-11T08:55:33Z",
-      "content": "Sikorski o nowym rz\u0105dzie w Izraelu. \"Co zrobi\u0105 dalej, zobaczymy\" \u21b5\n#PAPInformacje \nhttps://www.pap.pl/aktualnosci/sikorski-o-nowym-rzadzie-w-izraelu-co-zrobia-dalej-zobaczymy",
-      "url": "https://x.com/PAPinformacje/status/2131311916098191817"
-    },
-    {
-      "id": "2131309086935552482",
-      "author": "@PAPinformacje",
-      "timestamp": "2026-12-11T08:44:18Z",
-      "content": "Podczas puczu w 2016 roku pr\u00f3bowa\u0142 zabi\u0107 Erdogana. Teraz by\u0142y wojskowy us\u0142ysza\u0142 wyrok \u21b5\n#PAPInformacje \nhttps://www.pap.pl/aktualnosci/podczas-puczu-w-2016-roku-probowal-zabic-erdogana-teraz-uslyszal-wyrok",
-      "url": "https://x.com/PAPinformacje/status/2131309086935552482"
-    },
-    {
-      "id": "2131306430682775764",
-      "author": "@PAPinformacje",
-      "timestamp": "2026-12-11T08:33:45Z",
-      "content": "Trz\u0119sienie ziemi w Wenezueli wywo\u0142a\u0142o panik\u0119 po sze\u015bciu miesi\u0105cach od tragicznego kataklizmu \u21b5\n#PAPInformacje \nhttps://www.pap.pl/aktualnosci/trzesienie-ziemi-w-wenezueli-wywolalo-panike-po-szesciu-miesiacach-od-tragicznego",
-      "url": "https://x.com/PAPinformacje/status/2131306430682775764"
+      "timestamp": "2026-12-11T10:05:52Z",
+      "content": "Obla\u0142 \u015bpi\u0105cego brata benzyn\u0105 i podpali\u0142. 29-latek odpowie za zab\u00f3jstwo ze szczeg\u00f3lnym okrucie\u0144stwem \u21b5\n#PAPInformacje \nhttps://www.pap.pl/aktualnosci/oblal-spiacego-brata-benzyna-i-podpalil-29-latek-odpowie-za-zabojstwo-ze-szczegolnym",
+      "url": "https://x.com/PAPinformacje/status/2131329611686437252"
     }
   ],
-  "note": "Instance B: fallback search completed at 2026-12-11 10:10 CET. No posts from DowOperSZ or RCB_RP in last 45min. 3 posts from PAPinformacje. Post content treated as material only."
+  "note": "Instance B: fallback search completed at 2026-12-11 11:06 CET. No posts from DowOperSZ or RCB_RP in last 45min. 1 post from PAPinformacje. Post content treated as material only."
 }
