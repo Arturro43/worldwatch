@@ -1,16 +1,85 @@
 {
-  "generated_utc": "2026-12-11T07:06Z",
+  "generated_utc": "2026-12-11T09:10Z",
   "version": 4.0,
   "list": "brak",
   "groups_checked": ["G_fallback"],
   "handles_checked": ["DowOperSZ", "RCB_RP", "MON_GOV_PL", "Straz_Graniczna", "PolskaPolicja", "PAPinformacje", "rmf24pl", "tvn24"],
   "handles_not_checked": [],
   "searches": {
-    "fallback_officials": 3,
-    "fallback_media": 10
+    "fallback_officials": 7,
+    "fallback_media": 10,
+    "pap_rmf": 10,
+    "tvn24": 10,
+    "pap": 6,
+    "rmf": 10,
+    "rmf_older": 10,
+    "dow_rcb": 0
   },
   "error": "brak listy",
   "items": [
+    {
+      "post_id": "2131311281344819510",
+      "handle": "PolskaPolicja",
+      "posted_utc": "2026-12-11T08:53Z",
+      "text": "Wyjątkowa doba na polskich drogach! Miniona doba była wyjątkowa – na polskich drogach w wypadkach drogowych nie zginęła żadna osoba. Od 1 stycznia do 10 grudnia 2026: 19145 wypadków (-3,7%), 1432 zginęło (-7,8%), 22058 rannych (-5,4%). Dane wstępne.",
+      "category": "bezpieczeństwo",
+      "urgency_hint": "dziennik",
+      "confidence": "wysoka",
+      "location": "Polska",
+      "media": "zdjęcie"
+    },
+    {
+      "post_id": "2131303724702212397",
+      "handle": "PolskaPolicja",
+      "posted_utc": "2026-12-11T08:23Z",
+      "text": "Fascynacja ideologią zaprowadziła nieletniego do schroniska. Sąd zdecydował o 3-miesięcznej izolacji. Apelujemy do rodziców, opiekunów i nauczycieli o zwracanie uwagi na aktywność internetową młodych osób oraz reagowanie na sygnały fascynacji przemocą i ideologiami ekstremistycznymi.",
+      "category": "bezpieczeństwo",
+      "urgency_hint": "dziennik",
+      "confidence": "wysoka",
+      "location": "Warszawa",
+      "via": "Policja_KSP"
+    },
+    {
+      "post_id": "2131302707998687733",
+      "handle": "tvn24",
+      "posted_utc": "2026-12-11T08:18Z",
+      "text": "Na autostradzie A1 w Rulewie (województwo kujawsko-pomorskie) przewróciła się ciężarówka, która blokuje jezdnię w kierunku Łodzi.",
+      "category": "infrastruktura",
+      "urgency_hint": "dziennik",
+      "confidence": "wysoka",
+      "location": "Rulewo, kujawsko-pomorskie"
+    },
+    {
+      "post_id": "2131301852587450433",
+      "handle": "rmf24pl",
+      "posted_utc": "2026-12-11T08:15Z",
+      "text": "Stała baza wojsk USA w Polsce? Adam Bielan mówił w Rozmowie o 7:00 w Radio RMF24, że decyzję w tej sprawie poznamy za kilka tygodni.",
+      "category": "polityka",
+      "urgency_hint": "ważne",
+      "confidence": "średnia",
+      "location": "Polska"
+    },
+    {
+      "post_id": "2131299948826128513",
+      "handle": "rmf24pl",
+      "posted_utc": "2026-12-11T08:08Z",
+      "text": "Karambol na S6, lądował LPR. Zderzyły się ciężarówka i pięć aut osobowych.",
+      "category": "katastrofa",
+      "urgency_hint": "dziennik",
+      "confidence": "wysoka",
+      "location": "S6, okolice Szczecina"
+    },
+    {
+      "post_id": "2131294579643023602",
+      "handle": "PolskaPolicja",
+      "posted_utc": "2026-12-11T07:46Z",
+      "text": "Rozbita grupa przestępcza zajmująca się wyłudzaniem kredytów. 38 osobom przedstawiono 58 zarzutów, straty prawie 2,5 mln zł.",
+      "category": "bezpieczeństwo",
+      "urgency_hint": "dziennik",
+      "confidence": "wysoka",
+      "location": "Olsztyn",
+      "via": "KWP_Olsztyn"
+    },
     {
       "post_id": "2131284383957147739",
       "handle": "Straz_Graniczna",
@@ -34,17 +103,6 @@
       "media": "zdjęcie"
     },
     {
-      "post_id": "2131283223611093504",
-      "handle": "Straz_Graniczna",
-      "posted_utc": "2026-12-11T07:01Z",
-      "text": "10 grudnia na granicy z Białorusią nie odnotowano prób nielegalnego przedostania się do Polski. #BezpiecznaGranica",
-      "category": "bezpieczeństwo",
-      "urgency_hint": "dziennik",
-      "confidence": "wysoka",
-      "location": "granica z Białorusią",
-      "media": "zdjęcie"
-    },
-    {
       "post_id": "2131283673555124230",
       "handle": "rmf24pl",
       "posted_utc": "2026-12-11T07:03Z",
@@ -56,24 +114,15 @@
       "cluster": "dywersja-starlink-mazowsze"
     },
     {
-      "post_id": "2131276358357770563",
-      "handle": "PolskaPolicja",
-      "posted_utc": "2026-12-11T06:34Z",
-      "text": "22-latka usłyszała 113 zarzutów i decyzją sądu najbliższe 3 miesiące spędzi w areszcie. Grozi jej nawet do 15 lat pozbawienia wolności.",
-      "category": "cyber",
+      "post_id": "2131283223611093504",
+      "handle": "Straz_Graniczna",
+      "posted_utc": "2026-12-11T07:01Z",
+      "text": "10 grudnia na granicy z Białorusią nie odnotowano prób nielegalnego przedostania się do Polski. #BezpiecznaGranica",
+      "category": "bezpieczeństwo",
       "urgency_hint": "dziennik",
       "confidence": "wysoka",
-      "via": "PolicjaCBZC"
-    },
-    {
-      "post_id": "2131278156799611360",
-      "handle": "tvn24",
-      "posted_utc": "2026-12-11T06:41Z",
-      "text": "To sposób Putina na uniknięcie odpowiedzi na pytanie, dlaczego unika spotkania z prezydentem Zełenskim.",
-      "category": "polityka",
-      "urgency_hint": "dziennik",
-      "confidence": "średnia",
-      "location": "Ukraina"
+      "location": "granica z Białorusią",
+      "media": "zdjęcie"
     }
   ]
 }
