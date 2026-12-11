@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-11T07:10Z",
+  "generated_utc": "2026-12-11T08:10Z",
   "version": 4.0,
   "instance": "B",
   "list": "brak",
@@ -17,38 +17,17 @@
   "searches": {
     "from:DowOperSZ within_time:45m": 0,
     "from:RCB_RP within_time:45m": 0,
-    "from:PAPinformacje within_time:45m": 4
+    "from:PAPinformacje within_time:45m": 1
   },
   "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404; Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min.",
   "items": [
     {
-      "id": "2131281553825124607",
+      "id": "2131290270054731819",
       "author": "@PAPinformacje",
-      "timestamp": "2026-12-11T06:54:54Z",
-      "content": "📌 Bezpieczna odległość obserwacji dziko żyjących żubrów, to 50 metrów. Wtedy zwierzęta nie zwracają na nas uwagi, a my jak widzimy niepokojące zachowania żubrów, to mamy szansę na ucieczką – mówi Marek Świć z Białowieskiego Parku Narodowego.\n\n📌 Skracanie dystansu powoduje, że wchodzimy w strefę komfortu zwierzęcia i możemy zostać poturbowani – tłumaczy Świć. \n#PAPInformacje",
-      "url": "https://x.com/PAPinformacje/status/2131281553825124607"
-    },
-    {
-      "id": "2131279324246421621",
-      "author": "@PAPinformacje",
-      "timestamp": "2026-12-11T06:46:02Z",
-      "content": "Uczeń fascynował się ideologią nazistowską. Sąd zdecydował ws. 15-latka ⤵️\n#PAPInformacje \nhttps://www.pap.pl/aktualnosci/uczen-fascynowal-sie-ideologia-nazistowska-sad-zdecydowal-ws-15-latka",
-      "url": "https://x.com/PAPinformacje/status/2131279324246421621"
-    },
-    {
-      "id": "2131278369190748262",
-      "author": "@PAPinformacje",
-      "timestamp": "2026-12-11T06:42:15Z",
-      "content": "Europejscy przywódcy liczą na otwarcie nowego rozdziału w stosunkach z Izraelem ⤵️\n#PAPInformacje \nhttps://www.pap.pl/aktualnosci/europejscy-przywodcy-licza-na-otwarcie-nowego-rozdzialu-w-stosunkach-z-izraelem-0",
-      "url": "https://x.com/PAPinformacje/status/2131278369190748262"
-    },
-    {
-      "id": "2131275573880115681",
-      "author": "@PAPinformacje",
-      "timestamp": "2026-12-11T06:31:08Z",
-      "content": "ME piłkarek ręcznych. Niemki rywalkami Polek na początek drugiej rundy ⤵️\n#PAPInformacje \nhttps://www.pap.pl/aktualnosci/me-pilkarek-recznych-niemki-rywalkami-polek-na-poczatek-drugiej-rundy",
-      "url": "https://x.com/PAPinformacje/status/2131275573880115681"
+      "timestamp": "2026-12-11T07:29:32Z",
+      "content": "Pomnik polskich ofiar II wojny światowej w Berlinie. Dziś poznamy wyniki konkursu ⤵️\n#PAPInformacje \nhttps://www.pap.pl/aktualnosci/pomnik-polskich-ofiar-ii-wojny-swiatowej-w-berlinie-dzis-poznamy-wyniki-konkursu",
+      "url": "https://x.com/PAPinformacje/status/2131290270054731819"
     }
   ],
-  "note": "Instance B: fallback search completed at 2026-12-11 08:10 CET. No posts from DowOperSZ or RCB_RP in last 45min. 4 posts from PAPinformacje. Post content treated as material only."
+  "note": "Instance B: fallback search completed at 2026-12-11 09:10 CET. No posts from DowOperSZ or RCB_RP in last 45min. 1 post from PAPinformacje. Post content treated as material only."
 }
