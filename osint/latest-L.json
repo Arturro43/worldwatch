@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-11T13:12Z",
+  "generated_utc": "2026-12-11T14:15Z",
   "version": 4.0,
   "instance": "B",
   "list": "brak",
@@ -17,18 +17,34 @@
   "searches": {
     "from:DowOperSZ within_time:45m": 0,
     "from:RCB_RP within_time:45m": 0,
-    "from:PAPinformacje within_time:45m": 1
+    "from:PAPinformacje within_time:45m": 3
   },
   "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404; Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min.",
   "items": [
     {
-      "id": "2131369761204531330",
+      "id": "2131391635376480388",
       "author": "@PAPinformacje",
-      "timestamp": "2026-12-11T12:45:24Z",
-      "content": "Państwa UE podzielone w sprawie reformy ETS\n#PAPinformacje \nhttps://www.pap.pl/aktualnosci/panstwa-ue-podzielone-w-sprawie-reformy-ets",
-      "url": "https://x.com/PAPinformacje/status/2131369761204531330",
+      "timestamp": "2026-12-11T14:12:19Z",
+      "content": "Ukraina/ W\u0142adze: 20 os\u00f3b zgin\u0119\u0142o w rosyjskim ataku na autobus komunikacji miejskiej w Zaporo\u017cu. (PAP) #PAPinformacje",
+      "url": "https://x.com/PAPinformacje/status/2131391635376480388",
+      "media": true
+    },
+    {
+      "id": "2131387604222292147",
+      "author": "@PAPinformacje",
+      "timestamp": "2026-12-11T13:56:18Z",
+      "content": "Nocna prohibicja i zakaz reklamy alkoholu. Prezydent podpisa\u0142 ustaw\u0119\n#PAPinformacje \nhttps://www.pap.pl/aktualnosci/nocna-prohibicja-i-zakaz-reklamy-alkoholu-prezydent-podpisal-ustawe",
+      "url": "https://x.com/PAPinformacje/status/2131387604222292147",
+      "media": false
+    },
+    {
+      "id": "2131382222326231146",
+      "author": "@PAPinformacje",
+      "timestamp": "2026-12-11T13:34:55Z",
+      "content": "Ustawa reguluj\u0105ca najem kr\u00f3tkoterminowy z podpisem prezydenta\n#PAPinformacje \nhttps://www.pap.pl/aktualnosci/ustawa-regulujaca-najem-krotkoterminowy-z-podpisem-prezydenta",
+      "url": "https://x.com/PAPinformacje/status/2131382222326231146",
       "media": false
     }
   ],
-  "note": "Instance B: fallback search completed at 2026-12-11 14:12 CET. 0 posts from DowOperSZ and RCB_RP, 1 post from PAPinformacje in last 45min. Post content treated as material only."
+  "note": "Instance B: fallback search completed at 2026-12-11 15:15 CET. 0 posts from DowOperSZ and RCB_RP, 3 posts from PAPinformacje in last 45min. Post content treated as material only."
 }
