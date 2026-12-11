@@ -1,75 +1,94 @@
 {
-  "generated_utc": "2026-12-11T10:05Z",
+  "generated_utc": "2026-12-11T11:05Z",
   "version": 4.0,
   "list": "brak",
   "groups_checked": ["G_fallback"],
   "handles_checked": ["DowOperSZ", "RCB_RP", "MON_GOV_PL", "Straz_Graniczna", "PolskaPolicja", "PAPinformacje", "rmf24pl", "tvn24"],
   "handles_not_checked": [],
   "searches": {
-    "fallback_officials": 3,
-    "fallback_media": 3,
-    "pap": 2,
-    "rmf": 3,
-    "tvn": 3,
-    "policja": 3,
-    "keywords": 0
+    "fallback_officials": 1,
+    "fallback_police_pap": 4,
+    "fallback_media": 10,
+    "rcb": 0,
+    "mon": 0,
+    "straz": 0,
+    "pap": 2
   },
   "error": "brak listy",
   "items": [
     {
-      "post_id": "2131328792522375670",
-      "handle": "tvn24",
-      "posted_utc": "2026-12-11T10:02Z",
-      "text": "Policja zabezpieczy\u0142a urz\u0105dzenie. Spraw\u0105 zajmie si\u0119 s\u0105d rodzinny. https://tvn24.pl/kielce/siedem-uczennic-w-szpitalu-wdychaly-nieustalona-substancje-st9382765",
+      "post_id": "2131344097646456929",
+      "handle": "DowOperSZ",
+      "posted_utc": "2026-12-11T11:03Z",
+      "text": "Zadanie wykonane! \u017bo\u0142nierze #WZZS\u0141OWENIA powr\u00f3cili do kraju. \u017bo\u0142nierze 2 Pu\u0142ku In\u017cynieryjnego z Inowroc\u0142awia przeprowadzili demonta\u017c mostu sk\u0142adanego DMS-65 w S\u0142owenii, kt\u00f3ry s\u0142u\u017cy\u0142 spo\u0142eczno\u015bci po powodziach.",
       "category": "bezpiecze\u0144stwo",
       "urgency_hint": "dziennik",
       "confidence": "wysoka",
-      "location": "Kielce"
+      "location": "S\u0142owenia",
+      "media": "zdj\u0119cie"
     },
     {
-      "post_id": "2131326859006951595",
+      "post_id": "2131342920196219085",
+      "handle": "tvn24",
+      "posted_utc": "2026-12-11T10:58Z",
+      "text": "Do mieszkania 23-latka w Pyrzycach w wojew\u00f3dztwie zachodniopomorskim weszli antyterrory\u015bci. Grozi\u0142 zamachem bombowym w internecie.",
+      "category": "bezpiecze\u0144stwo",
+      "urgency_hint": "wa\u017cne",
+      "confidence": "wysoka",
+      "location": "Pyrzyce",
+      "media": "zdj\u0119cie"
+    },
+    {
+      "post_id": "2131340633235202239",
       "handle": "rmf24pl",
-      "posted_utc": "2026-12-11T09:54Z",
-      "text": "Tragiczny po\u017car w Mys\u0142akowicach. Nie \u017cyj\u0105 dwie osoby, policjant w szpitalu. https://www.rmf24.pl/regiony/wroclaw/news-tragiczny-pozar-w-myslakowicach-nie-zyja-dwie-osoby-policjan,nIdn,1029880",
+      "posted_utc": "2026-12-11T10:49Z",
+      "text": "Eksplozja samochodu w centrum Kijowa. Cztery osoby nie \u017cyj\u0105.",
+      "category": "wojna",
+      "urgency_hint": "wa\u017cne",
+      "confidence": "wysoka",
+      "location": "Kij\u00f3w"
+    },
+    {
+      "post_id": "2131338259686965321",
+      "handle": "rmf24pl",
+      "posted_utc": "2026-12-11T10:40Z",
+      "text": "Intensywne opady \u015bniegu utrudniaj\u0105 jazd\u0119 na Warmii i Mazurach. Od p\u00f3\u0142nocy dwa wypadki, pi\u0119ciu rannych, zablokowana droga wojew\u00f3dzka nr 544.",
+      "category": "katastrofa",
+      "urgency_hint": "dziennik",
+      "confidence": "wysoka",
+      "location": "Warmia i Mazury",
+      "media": "wideo"
+    },
+    {
+      "post_id": "2131333085702865222",
+      "handle": "rmf24pl",
+      "posted_utc": "2026-12-11T10:19Z",
+      "text": "Pot\u0119\u017cny cyberatak u naszych s\u0105siad\u00f3w. W\u0142adze musia\u0142y od\u0142\u0105czy\u0107 systemy od sieci.",
+      "category": "cyber",
+      "urgency_hint": "wa\u017cne",
+      "confidence": "\u015brednia",
+      "location": "Europa"
+    },
+    {
+      "post_id": "2131331349319700498",
+      "handle": "rmf24pl",
+      "posted_utc": "2026-12-11T10:12Z",
+      "text": "B\u0119dzie wsp\u00f3lny zesp\u00f3\u0142 \u015bledczy w sprawie podpale\u0144 obiekt\u00f3w \u0142\u0105czno\u015bci satelitarnej Starlink w Europie. Porozumienie podpisz\u0105 Polska, Niemcy, Bu\u0142garia i Litwa.",
+      "category": "bezpiecze\u0144stwo",
+      "urgency_hint": "wa\u017cne",
+      "confidence": "wysoka",
+      "location": "Europa",
+      "indicator": "SABOTAGE_EU"
+    },
+    {
+      "post_id": "2131330521124819121",
+      "handle": "PAPinformacje",
+      "posted_utc": "2026-12-11T10:09Z",
+      "text": "IMGW ostrzega przed oblodzeniem w czterech wojew\u00f3dztwach na po\u0142udniu Polski.",
       "category": "katastrofa",
       "urgency_hint": "wa\u017cne",
       "confidence": "wysoka",
-      "location": "Mys\u0142akowice"
-    },
-    {
-      "post_id": "2131324082016993440",
-      "handle": "PolskaPolicja",
-      "posted_utc": "2026-12-11T09:43Z",
-      "text": "\u27a1\ufe0f \u0141\u00f3dzcy policjanci konsekwentnie zwalczaj\u0105 nielegalne wy\u015bcigi. Kolejne zatrzymania!",
-      "category": "bezpiecze\u0144stwo",
-      "urgency_hint": "dziennik",
-      "confidence": "wysoka",
-      "location": "\u0141\u00f3d\u017a",
-      "via": "policja_lodzka",
-      "media": "wideo"
-    },
-    {
-      "post_id": "2131316298319528294",
-      "handle": "PolskaPolicja",
-      "posted_utc": "2026-12-11T09:12Z",
-      "text": "\u27a1\ufe0f Skuteczna wsp\u00f3\u0142praca wielu s\u0142u\u017cb. 23-latek zatrzymany po umieszczeniu wpisu o planowanym zamachu bombowym.",
-      "category": "bezpiecze\u0144stwo",
-      "urgency_hint": "wa\u017cne",
-      "confidence": "wysoka",
-      "location": "Szczecin",
-      "via": "KWPwSzczecinie",
-      "media": "wideo"
-    },
-    {
-      "post_id": "2131311281344819510",
-      "handle": "PolskaPolicja",
-      "posted_utc": "2026-12-11T08:53Z",
-      "text": "Wyj\u0105tkowa doba na polskich drogach! Miniona doba by\u0142a wyj\u0105tkowa \u2013 na polskich drogach w wypadkach drogowych nie zgin\u0119\u0142a \u017cadna osoba. Od 1 stycznia do 10 grudnia 2026: 19145 wypadk\u00f3w (-3,7%), 1432 zgin\u0119\u0142o (-7,8%), 22058 rannych (-5,4%). Dane wst\u0119pne.",
-      "category": "bezpiecze\u0144stwo",
-      "urgency_hint": "dziennik",
-      "confidence": "wysoka",
-      "location": "Polska",
-      "media": "zdj\u0119cie"
+      "location": "po\u0142udnie Polski"
     }
   ]
 }
