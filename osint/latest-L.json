@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-11T18:07Z",
+  "generated_utc": "2026-12-11T19:07Z",
   "version": 4.0,
   "instance": "B",
   "list": "brak",
@@ -15,23 +15,34 @@
   ],
   "handles_not_checked": [],
   "searches": {
-    "from:DowOperSZ within_time:45m": 1,
+    "from:DowOperSZ within_time:45m": 0,
     "from:RCB_RP within_time:45m": 0,
-    "from:PAPinformacje within_time:45m": 0
+    "from:PAPinformacje within_time:45m": 2
   },
   "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404; Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min.",
   "items": [
     {
-      "post_id": "2131439516841837051",
-      "handle": "DowOperSZ",
-      "posted_utc": "2026-12-11T17:22Z",
-      "text": "Wspólne szkolenie, nowoczesne technologie i interoperacyjność – to fundamenty skutecznego działania sił sojuszniczych. Podczas ćwiczenia EAGLE SPEARHEAD żołnierze #PKWRUMUNIA 🇵🇱 wraz z sojusznikami 🇫🇷 🇧🇪 🇱🇺 doskonalili współdziałanie w ramach jednego systemu dowodzenia oraz wspólnego komponentu rozpoznawczo-uderzeniowego opartego na dronach. Rozwijanie tych zdolności w wielonarodowym środowisku operacyjnym ma kluczowe znaczenie dla skuteczności całego Sojuszu. #PołączeniDlaBezpieczeństwa🤝#JointForSecurity",
-      "category": "bezpieczeństwo",
+      "post_id": "2131464430433259571",
+      "handle": "PAPinformacje",
+      "posted_utc": "2026-12-11T19:01Z",
+      "text": "Trump: Putin zgodził się na świąteczny rozejm i wymianę więźniów #PAPinformacje",
+      "category": "polityka zagraniczna",
       "urgency_hint": "dziennik",
       "confidence": "wysoka",
-      "location": "Rumunia",
+      "location": "",
+      "media": ""
+    },
+    {
+      "post_id": "2131460448000024586",
+      "handle": "PAPinformacje",
+      "posted_utc": "2026-12-11T18:45Z",
+      "text": "Polskie piłkarki ręczne przegrały z Niemkami 24:36 w kolejnym meczu mistrzostw Europy #PAPinformacje",
+      "category": "sport",
+      "urgency_hint": "dziennik",
+      "confidence": "wysoka",
+      "location": "",
       "media": "wideo"
     }
   ],
-  "note": "Instance B: fallback search completed at 2026-12-11 19:07 CET. 1 post from DowOperSZ (EAGLE SPEARHEAD training), 0 from RCB_RP and PAPinformacje in last 45min. Post content treated as material only."
+  "note": "Instance B: fallback search completed at 2026-12-11 20:07 CET. 0 posts from DowOperSZ and RCB_RP, 2 from PAPinformacje in last 45min. Post content treated as material only."
 }
