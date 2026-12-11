@@ -1,128 +1,75 @@
 {
-  "generated_utc": "2026-12-11T09:10Z",
+  "generated_utc": "2026-12-11T10:05Z",
   "version": 4.0,
   "list": "brak",
   "groups_checked": ["G_fallback"],
   "handles_checked": ["DowOperSZ", "RCB_RP", "MON_GOV_PL", "Straz_Graniczna", "PolskaPolicja", "PAPinformacje", "rmf24pl", "tvn24"],
   "handles_not_checked": [],
   "searches": {
-    "fallback_officials": 7,
-    "fallback_media": 10,
-    "pap_rmf": 10,
-    "tvn24": 10,
-    "pap": 6,
-    "rmf": 10,
-    "rmf_older": 10,
-    "dow_rcb": 0
+    "fallback_officials": 3,
+    "fallback_media": 3,
+    "pap": 2,
+    "rmf": 3,
+    "tvn": 3,
+    "policja": 3,
+    "keywords": 0
   },
   "error": "brak listy",
   "items": [
     {
+      "post_id": "2131328792522375670",
+      "handle": "tvn24",
+      "posted_utc": "2026-12-11T10:02Z",
+      "text": "Policja zabezpieczy\u0142a urz\u0105dzenie. Spraw\u0105 zajmie si\u0119 s\u0105d rodzinny. https://tvn24.pl/kielce/siedem-uczennic-w-szpitalu-wdychaly-nieustalona-substancje-st9382765",
+      "category": "bezpiecze\u0144stwo",
+      "urgency_hint": "dziennik",
+      "confidence": "wysoka",
+      "location": "Kielce"
+    },
+    {
+      "post_id": "2131326859006951595",
+      "handle": "rmf24pl",
+      "posted_utc": "2026-12-11T09:54Z",
+      "text": "Tragiczny po\u017car w Mys\u0142akowicach. Nie \u017cyj\u0105 dwie osoby, policjant w szpitalu. https://www.rmf24.pl/regiony/wroclaw/news-tragiczny-pozar-w-myslakowicach-nie-zyja-dwie-osoby-policjan,nIdn,1029880",
+      "category": "katastrofa",
+      "urgency_hint": "wa\u017cne",
+      "confidence": "wysoka",
+      "location": "Mys\u0142akowice"
+    },
+    {
+      "post_id": "2131324082016993440",
+      "handle": "PolskaPolicja",
+      "posted_utc": "2026-12-11T09:43Z",
+      "text": "\u27a1\ufe0f \u0141\u00f3dzcy policjanci konsekwentnie zwalczaj\u0105 nielegalne wy\u015bcigi. Kolejne zatrzymania!",
+      "category": "bezpiecze\u0144stwo",
+      "urgency_hint": "dziennik",
+      "confidence": "wysoka",
+      "location": "\u0141\u00f3d\u017a",
+      "via": "policja_lodzka",
+      "media": "wideo"
+    },
+    {
+      "post_id": "2131316298319528294",
+      "handle": "PolskaPolicja",
+      "posted_utc": "2026-12-11T09:12Z",
+      "text": "\u27a1\ufe0f Skuteczna wsp\u00f3\u0142praca wielu s\u0142u\u017cb. 23-latek zatrzymany po umieszczeniu wpisu o planowanym zamachu bombowym.",
+      "category": "bezpiecze\u0144stwo",
+      "urgency_hint": "wa\u017cne",
+      "confidence": "wysoka",
+      "location": "Szczecin",
+      "via": "KWPwSzczecinie",
+      "media": "wideo"
+    },
+    {
       "post_id": "2131311281344819510",
       "handle": "PolskaPolicja",
       "posted_utc": "2026-12-11T08:53Z",
-      "text": "Wyjątkowa doba na polskich drogach! Miniona doba była wyjątkowa – na polskich drogach w wypadkach drogowych nie zginęła żadna osoba. Od 1 stycznia do 10 grudnia 2026: 19145 wypadków (-3,7%), 1432 zginęło (-7,8%), 22058 rannych (-5,4%). Dane wstępne.",
-      "category": "bezpieczeństwo",
+      "text": "Wyj\u0105tkowa doba na polskich drogach! Miniona doba by\u0142a wyj\u0105tkowa \u2013 na polskich drogach w wypadkach drogowych nie zgin\u0119\u0142a \u017cadna osoba. Od 1 stycznia do 10 grudnia 2026: 19145 wypadk\u00f3w (-3,7%), 1432 zgin\u0119\u0142o (-7,8%), 22058 rannych (-5,4%). Dane wst\u0119pne.",
+      "category": "bezpiecze\u0144stwo",
       "urgency_hint": "dziennik",
       "confidence": "wysoka",
       "location": "Polska",
-      "media": "zdjęcie"
-    },
-    {
-      "post_id": "2131303724702212397",
-      "handle": "PolskaPolicja",
-      "posted_utc": "2026-12-11T08:23Z",
-      "text": "Fascynacja ideologią zaprowadziła nieletniego do schroniska. Sąd zdecydował o 3-miesięcznej izolacji. Apelujemy do rodziców, opiekunów i nauczycieli o zwracanie uwagi na aktywność internetową młodych osób oraz reagowanie na sygnały fascynacji przemocą i ideologiami ekstremistycznymi.",
-      "category": "bezpieczeństwo",
-      "urgency_hint": "dziennik",
-      "confidence": "wysoka",
-      "location": "Warszawa",
-      "via": "Policja_KSP"
-    },
-    {
-      "post_id": "2131302707998687733",
-      "handle": "tvn24",
-      "posted_utc": "2026-12-11T08:18Z",
-      "text": "Na autostradzie A1 w Rulewie (województwo kujawsko-pomorskie) przewróciła się ciężarówka, która blokuje jezdnię w kierunku Łodzi.",
-      "category": "infrastruktura",
-      "urgency_hint": "dziennik",
-      "confidence": "wysoka",
-      "location": "Rulewo, kujawsko-pomorskie"
-    },
-    {
-      "post_id": "2131301852587450433",
-      "handle": "rmf24pl",
-      "posted_utc": "2026-12-11T08:15Z",
-      "text": "Stała baza wojsk USA w Polsce? Adam Bielan mówił w Rozmowie o 7:00 w Radio RMF24, że decyzję w tej sprawie poznamy za kilka tygodni.",
-      "category": "polityka",
-      "urgency_hint": "ważne",
-      "confidence": "średnia",
-      "location": "Polska"
-    },
-    {
-      "post_id": "2131299948826128513",
-      "handle": "rmf24pl",
-      "posted_utc": "2026-12-11T08:08Z",
-      "text": "Karambol na S6, lądował LPR. Zderzyły się ciężarówka i pięć aut osobowych.",
-      "category": "katastrofa",
-      "urgency_hint": "dziennik",
-      "confidence": "wysoka",
-      "location": "S6, okolice Szczecina"
-    },
-    {
-      "post_id": "2131294579643023602",
-      "handle": "PolskaPolicja",
-      "posted_utc": "2026-12-11T07:46Z",
-      "text": "Rozbita grupa przestępcza zajmująca się wyłudzaniem kredytów. 38 osobom przedstawiono 58 zarzutów, straty prawie 2,5 mln zł.",
-      "category": "bezpieczeństwo",
-      "urgency_hint": "dziennik",
-      "confidence": "wysoka",
-      "location": "Olsztyn",
-      "via": "KWP_Olsztyn"
-    },
-    {
-      "post_id": "2131284383957147739",
-      "handle": "Straz_Graniczna",
-      "posted_utc": "2026-12-11T07:06Z",
-      "text": "10 grudnia podczas tymczasowego przywrócenia kontroli granicznej na granicy z Litwą: skontrolowano ponad 3,1 tys. osób, prawie 1,6 tys. środków transportu, zatrzymano 3 osoby, w tym odmówiono wjazdu 3 osobom. #BezpiecznaGranica",
-      "category": "bezpieczeństwo",
-      "urgency_hint": "dziennik",
-      "confidence": "wysoka",
-      "location": "granica z Litwą",
-      "media": "zdjęcie"
-    },
-    {
-      "post_id": "2131283867420254366",
-      "handle": "Straz_Graniczna",
-      "posted_utc": "2026-12-11T07:04Z",
-      "text": "10 grudnia podczas tymczasowego przywrócenia kontroli granicznej na granicy z Niemcami: skontrolowano ponad 2,1 tys. osób, ponad 830 środków transportu, odmówiono wjazdu 5 osobom. #BezpiecznaGranica",
-      "category": "bezpieczeństwo",
-      "urgency_hint": "dziennik",
-      "confidence": "wysoka",
-      "location": "granica z Niemcami",
-      "media": "zdjęcie"
-    },
-    {
-      "post_id": "2131283673555124230",
-      "handle": "rmf24pl",
-      "posted_utc": "2026-12-11T07:03Z",
-      "text": "Prokuratura chce przedłużenia aresztu dla Ukraińca zatrzymanego w Polsce za pomoc w podpaleniu naziemnej instalacji satelitarnej Starlink na Mazowszu. Dmytro D. to trzecia z osób, która ma odpowiadać za ten akt dywersji na zlecenie obcego wywiadu.",
-      "category": "bezpieczeństwo",
-      "urgency_hint": "ważne",
-      "confidence": "wysoka",
-      "location": "Mazowsze",
-      "cluster": "dywersja-starlink-mazowsze"
-    },
-    {
-      "post_id": "2131283223611093504",
-      "handle": "Straz_Graniczna",
-      "posted_utc": "2026-12-11T07:01Z",
-      "text": "10 grudnia na granicy z Białorusią nie odnotowano prób nielegalnego przedostania się do Polski. #BezpiecznaGranica",
-      "category": "bezpieczeństwo",
-      "urgency_hint": "dziennik",
-      "confidence": "wysoka",
-      "location": "granica z Białorusią",
-      "media": "zdjęcie"
+      "media": "zdj\u0119cie"
     }
   ]
 }
