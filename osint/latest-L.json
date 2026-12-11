@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-11T14:15Z",
+  "generated_utc": "2026-12-11T15:09Z",
   "version": 4.0,
-  "instance": "B",
+  "instance": "A",
   "list": "brak",
   "groups_checked": [
     "from:DowOperSZ within_time:45m",
@@ -22,29 +22,29 @@
   "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404; Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min.",
   "items": [
     {
-      "id": "2131391635376480388",
+      "id": "2131399730622001211",
       "author": "@PAPinformacje",
-      "timestamp": "2026-12-11T14:12:19Z",
-      "content": "Ukraina/ W\u0142adze: 20 os\u00f3b zgin\u0119\u0142o w rosyjskim ataku na autobus komunikacji miejskiej w Zaporo\u017cu. (PAP) #PAPinformacje",
-      "url": "https://x.com/PAPinformacje/status/2131391635376480388",
+      "timestamp": "2026-12-11T14:44:29Z",
+      "content": "Tragiczny atak na Zaporo\u017ce. Nie \u017cyje 20 os\u00f3b\n#PAPinformacje \nhttps://www.pap.pl/aktualnosci/ukraina-wladze-20-zabitych-w-kolejnym-rosyjskim-ataku-na-autobus-w-zaporozu",
+      "url": "https://x.com/PAPinformacje/status/2131399730622001211",
+      "media": false
+    },
+    {
+      "id": "2131396291636650018",
+      "author": "@PAPinformacje",
+      "timestamp": "2026-12-11T14:30:50Z",
+      "content": "Niemcy/ Jury: pomnik w Berlinie po\u015bwi\u0119cony polskim ofiarom II wojny i niemieckiej okupacji b\u0119dzie mia\u0142 form\u0119 szklanej wie\u017cy\n#PAPinformacje",
+      "url": "https://x.com/PAPinformacje/status/2131396291636650018",
       "media": true
     },
     {
-      "id": "2131387604222292147",
+      "id": "2131395225172189472",
       "author": "@PAPinformacje",
-      "timestamp": "2026-12-11T13:56:18Z",
-      "content": "Nocna prohibicja i zakaz reklamy alkoholu. Prezydent podpisa\u0142 ustaw\u0119\n#PAPinformacje \nhttps://www.pap.pl/aktualnosci/nocna-prohibicja-i-zakaz-reklamy-alkoholu-prezydent-podpisal-ustawe",
-      "url": "https://x.com/PAPinformacje/status/2131387604222292147",
-      "media": false
-    },
-    {
-      "id": "2131382222326231146",
-      "author": "@PAPinformacje",
-      "timestamp": "2026-12-11T13:34:55Z",
-      "content": "Ustawa reguluj\u0105ca najem kr\u00f3tkoterminowy z podpisem prezydenta\n#PAPinformacje \nhttps://www.pap.pl/aktualnosci/ustawa-regulujaca-najem-krotkoterminowy-z-podpisem-prezydenta",
-      "url": "https://x.com/PAPinformacje/status/2131382222326231146",
+      "timestamp": "2026-12-11T14:26:35Z",
+      "content": "Prezydent zdecydowa\u0142 w sprawie zabezpieczenia spo\u0142ecznego artyst\u00f3w\n#PAPinformacje \nhttps://www.pap.pl/aktualnosci/prezydent-zdecydowal-w-sprawie-zabezpieczenia-spolecznego-artystow",
+      "url": "https://x.com/PAPinformacje/status/2131395225172189472",
       "media": false
     }
   ],
-  "note": "Instance B: fallback search completed at 2026-12-11 15:15 CET. 0 posts from DowOperSZ and RCB_RP, 3 posts from PAPinformacje in last 45min. Post content treated as material only."
+  "note": "Instance A: fallback search completed at 2026-12-11 16:09 CET. 0 posts from DowOperSZ and RCB_RP, 3 posts from PAPinformacje in last 45min. Post content treated as material only. Notable: tragic attack on Zaporizhzhia bus, 20 dead."
 }
