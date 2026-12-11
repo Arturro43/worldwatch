@@ -1,12 +1,12 @@
 {
-  "generated_utc": "2026-12-10T23:05Z",
+  "generated_utc": "2026-12-11T00:08Z",
   "version": 4.0,
   "list": "brak",
   "groups_checked": ["G_fallback"],
   "handles_checked": ["DowOperSZ", "RCB_RP", "MON_GOV_PL", "Straz_Graniczna", "PolskaPolicja", "PAPinformacje", "rmf24pl", "tvn24"],
   "handles_not_checked": [],
   "searches": {
-    "fallback_all": 5
+    "fallback_all": 0
   },
   "error": "brak listy",
   "items": []
