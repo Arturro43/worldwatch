@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-11T19:07Z",
+  "generated_utc": "2026-12-11T21:06Z",
   "version": 4.0,
-  "instance": "B",
+  "instance": "A",
   "list": "brak",
   "groups_checked": [
     "from:DowOperSZ within_time:45m",
@@ -17,32 +17,21 @@
   "searches": {
     "from:DowOperSZ within_time:45m": 0,
     "from:RCB_RP within_time:45m": 0,
-    "from:PAPinformacje within_time:45m": 2
+    "from:PAPinformacje within_time:45m": 1
   },
   "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404; Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min.",
   "items": [
     {
-      "post_id": "2131464430433259571",
+      "post_id": "2131487698896781397",
       "handle": "PAPinformacje",
-      "posted_utc": "2026-12-11T19:01Z",
-      "text": "Trump: Putin zgodził się na świąteczny rozejm i wymianę więźniów #PAPinformacje",
-      "category": "polityka zagraniczna",
+      "posted_utc": "2026-12-11T20:34Z",
+      "text": "Para prezydencka wsparła akcję Szlachetna Paczka #PAPinformacje https://www.pap.pl/aktualnosci/kprp-para-prezydencka-wsparla-akcje-szlachetna-paczka",
+      "category": "społeczeństwo",
       "urgency_hint": "dziennik",
       "confidence": "wysoka",
       "location": "",
       "media": ""
-    },
-    {
-      "post_id": "2131460448000024586",
-      "handle": "PAPinformacje",
-      "posted_utc": "2026-12-11T18:45Z",
-      "text": "Polskie piłkarki ręczne przegrały z Niemkami 24:36 w kolejnym meczu mistrzostw Europy #PAPinformacje",
-      "category": "sport",
-      "urgency_hint": "dziennik",
-      "confidence": "wysoka",
-      "location": "",
-      "media": "wideo"
     }
   ],
-  "note": "Instance B: fallback search completed at 2026-12-11 20:07 CET. 0 posts from DowOperSZ and RCB_RP, 2 from PAPinformacje in last 45min. Post content treated as material only."
+  "note": "Instance A: fallback search completed at 2026-12-11 22:06 CET. 0 posts from DowOperSZ and RCB_RP, 1 from PAPinformacje in last 45min. Post content treated as material only."
 }
