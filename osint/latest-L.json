@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-11T17:09Z",
+  "generated_utc": "2026-12-11T18:10Z",
   "version": 4.0,
-  "instance": "B",
+  "instance": "A",
   "list": "brak",
   "groups_checked": [
     "from:DowOperSZ within_time:45m",
@@ -15,11 +15,23 @@
   ],
   "handles_not_checked": [],
   "searches": {
-    "from:DowOperSZ within_time:45m": 0,
+    "from:DowOperSZ within_time:45m": 1,
     "from:RCB_RP within_time:45m": 0,
     "from:PAPinformacje within_time:45m": 0
   },
   "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404; Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min.",
-  "items": [],
-  "note": "Instance B: fallback search completed at 2026-12-11 18:09 CET. 0 posts from DowOperSZ, RCB_RP and PAPinformacje in last 45min. Post content treated as material only. Latest known PAP post at 16:10 UTC (hornet outbreak in Silesia)."
+  "items": [
+    {
+      "post_id": "2131439516841837051",
+      "handle": "DowOperSZ",
+      "posted_utc": "2026-12-11T17:22Z",
+      "text": "Wspólne szkolenie, nowoczesne technologie i interoperacyjność – to fundamenty skutecznego działania sił sojuszniczych. Podczas ćwiczenia EAGLE SPEARHEAD żołnierze #PKWRUMUNIA 🇵🇱 wraz z sojusznikami 🇫🇷 🇧🇪 🇱🇺 doskonalili współdziałanie w ramach jednego systemu dowodzenia oraz wspólnego komponentu rozpoznawczo-uderzeniowego opartego na dronach. Rozwijanie tych zdolności w wielonarodowym środowisku operacyjnym ma kluczowe znaczenie dla skuteczności całego Sojuszu. #PołączeniDlaBezpieczeństwa🤝#JointForSecurity",
+      "category": "bezpieczeństwo",
+      "urgency_hint": "dziennik",
+      "confidence": "wysoka",
+      "location": "Rumunia",
+      "media": "wideo"
+    }
+  ],
+  "note": "Instance A: fallback search completed at 2026-12-11 19:10 CET. 1 post from DowOperSZ (EAGLE SPEARHEAD training), 0 from RCB_RP and PAPinformacje in last 45min. Post content treated as material only."
 }
