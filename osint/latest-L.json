@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-12T17:09Z",
+  "generated_utc": "2026-12-12T18:06Z",
   "version": 4.0,
   "instance": "B",
   "list": "brak",
@@ -16,32 +16,10 @@
   "handles_not_checked": [],
   "searches": {
     "from:DowOperSZ within_time:45m": 0,
-    "from:RCB_RP within_time:45m": 1,
-    "from:PAPinformacje within_time:45m": 2
+    "from:RCB_RP within_time:45m": 0,
+    "from:PAPinformacje within_time:45m": 0
   },
   "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404; Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min.",
-  "items": [
-    {
-      "id": "2131787856465006646",
-      "author": "RCB_RP",
-      "timestamp": "2026-12-12T16:26:46Z",
-      "content": "‼️Uwaga! Alert RCB‼️\n\n„UWAGA! Rosyjski atak powietrzny na Ukrainie. Sytuacja jest monitorowana. Podniesiono gotowość Systemu Obrony Powietrznej RP. Oczekuj dalszych komunikatów.”\n\nAlert RCB został wysłany do odbiorców na terenie części województwa lubelskiego - powiaty: włodawski, łęczyński, świdnicki, Chełm, chełmski, krasnostawski, łukowski, Biała Podlaska, bialski, rycki, radzyński, parczewski, lubartowski.",
-      "engagement": {"likes": 33, "reposts": 6, "replies": 6, "views": 19724}
-    },
-    {
-      "id": "2131793098879439060",
-      "author": "PAPinformacje",
-      "timestamp": "2026-12-12T16:47:36Z",
-      "content": "PŚ w skokach. Tomasiak dziewiąty w Titisee-Neustadt, zwycięstwo Lindvika\n#PAPinformacje\nhttps://www.pap.pl/aktualnosci/lindvik-triumfuje-w-titisee-neustadt-tomasiak-dziewiaty-zdjecia",
-      "engagement": {"likes": 0, "reposts": 0, "replies": 0, "views": 718}
-    },
-    {
-      "id": "2131790055123357990",
-      "author": "PAPinformacje",
-      "timestamp": "2026-12-12T16:35:30Z",
-      "content": "Rządowe Centrum Bezpieczeństwa poinformowało o wysłaniu alertu w związku z rosyjskim atakiem na Ukrainę. Dodano, że sytuacja jest monitorowana.\n\nALERT wysłano do mieszkańców powiatów z województwa/województw:\n\nLUBELSKIEGO: włodawski, łęczyński, świdnicki, Chełm, chełmski, krasnostawski, łukowski, Biała Podlaska, bialski, rycki, radzyński, parczewski, lubartowski.\n\nFot. PAP/Darek Delmanowicz",
-      "engagement": {"likes": 3, "reposts": 0, "replies": 0, "views": 1059}
-    }
-  ],
-  "note": "Instance B: fallback search completed at 2026-12-12 ~18:09 CET. 0 posts from DowOperSZ, 1 from RCB_RP, 2 from PAPinformacje in last 45min. Post content treated as material only. Alert RCB about Russian air attack on Ukraine and raised readiness of PL air defense in part of Lublin voivodeship."
+  "items": [],
+  "note": "Instance B: fallback search completed at 2026-12-12 19:06 CET (18:06Z). 0 posts from DowOperSZ, RCB_RP, PAPinformacje in last 45min. Post content treated as material only."
 }
