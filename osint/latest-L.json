@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-12T12:08Z",
+  "generated_utc": "2026-12-12T12:10Z",
   "version": 4.0,
-  "instance": "A",
+  "instance": "B",
   "list": "brak",
   "groups_checked": [
     "from:DowOperSZ within_time:45m",
@@ -25,16 +25,16 @@
       "id": "2131714840909500825",
       "author": "PAPinformacje",
       "timestamp": "2026-12-12T11:36:38Z",
-      "content": "Został zawieszony za zażywanie kokainy. Teraz może wrócić na Australian Open⤵️\n#PAPInformacje \nhttps://www.pap.pl/aktualnosci/zostal-zawieszony-za-zazywanie-kokainy-teraz-wraca-do-gry-po-zawieszeniu",
-      "engagement": {"likes": 0, "reposts": 1, "replies": 0, "views": 788}
+      "content": "Zosta\u0142 zawieszony za za\u017cywanie kokainy. Teraz mo\u017ce wr\u00f3ci\u0107 na Australian Open\u2935\n#PAPInformacje \nhttps://www.pap.pl/aktualnosci/zostal-zawieszony-za-zazywanie-kokainy-teraz-wraca-do-gry-po-zawieszeniu",
+      "engagement": {"likes": 0, "reposts": 1, "replies": 0, "views": 799}
     },
     {
       "id": "2131714471454196040",
       "author": "PAPinformacje",
       "timestamp": "2026-12-12T11:35:09Z",
-      "content": "Wniosek o paszport w USA można już składać przez internet. \"To rewolucja\" ⤵️\n#PAPInformacje \nhttps://www.pap.pl/aktualnosci/wniosek-o-paszport-mozna-juz-skladac-przez-internet",
-      "engagement": {"likes": 0, "reposts": 2, "replies": 0, "views": 714}
+      "content": "Wniosek o paszport w USA mo\u017cna ju\u017c sk\u0142ada\u0107 przez internet. \"To rewolucja\" \u2935\n#PAPInformacje \nhttps://www.pap.pl/aktualnosci/wniosek-o-paszport-mozna-juz-skladac-przez-internet",
+      "engagement": {"likes": 0, "reposts": 2, "replies": 0, "views": 722}
     }
   ],
-  "note": "Instance A: fallback search completed at 2026-12-12 13:08 CET. 0 posts from DowOperSZ, 0 from RCB_RP, 2 from PAPinformacje in last 45min. Post content treated as material only."
+  "note": "Instance B: fallback search completed at 2026-12-12 ~13:10 CET. 0 posts from DowOperSZ, 0 from RCB_RP, 2 from PAPinformacje in last 45min. Post content treated as material only."
 }
