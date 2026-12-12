@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-11T22:08Z",
+  "generated_utc": "2026-12-12T01:08Z",
   "version": 4.0,
   "instance": "B",
   "list": "brak",
@@ -17,21 +17,9 @@
   "searches": {
     "from:DowOperSZ within_time:45m": 0,
     "from:RCB_RP within_time:45m": 0,
-    "from:PAPinformacje within_time:45m": 1
+    "from:PAPinformacje within_time:45m": 0
   },
   "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404; Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min.",
-  "items": [
-    {
-      "post_id": "2131509682795675653",
-      "handle": "PAPinformacje",
-      "posted_utc": "2026-12-11T22:01Z",
-      "text": "Kibice Legii zaskoczyli. Świąteczna oprawa zachwyca [ZDJĘCIA]\n#PAPinformacje \nhttps://www.pap.pl/aktualnosci/kibice-legii-zaskoczyli-swiateczna-oprawa-zachwyca-zdjecia",
-      "category": "sport",
-      "urgency_hint": "dziennik",
-      "confidence": "wysoka",
-      "location": "",
-      "media": ""
-    }
-  ],
-  "note": "Instance B: fallback search completed at 2026-12-11 23:08 CET. 0 posts from DowOperSZ and RCB_RP, 1 from PAPinformacje in last 45min. Post content treated as material only."
+  "items": [],
+  "note": "Instance B: fallback search completed at 2026-12-12 02:08 CET. 0 posts from DowOperSZ, RCB_RP and PAPinformacje in last 45min. Post content treated as material only."
 }
