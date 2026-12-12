@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-12T09:08Z",
+  "generated_utc": "2026-12-12T10:05Z",
   "version": 4.0,
   "instance": "B",
   "list": "brak",
@@ -15,26 +15,26 @@
   ],
   "handles_not_checked": [],
   "searches": {
-    "from:DowOperSZ within_time:45m": 1,
-    "from:RCB_RP within_time:45m": 1,
-    "from:PAPinformacje within_time:45m": 0
+    "from:DowOperSZ within_time:45m": 0,
+    "from:RCB_RP within_time:45m": 0,
+    "from:PAPinformacje within_time:45m": 2
   },
   "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404; Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min.",
   "items": [
     {
-      "id": "2131674931934949471",
-      "author": "DowOperSZ",
-      "timestamp": "2026-12-12T08:58:03Z",
-      "content": "❗️ Uwaga. W związku z aktywnością lotnictwa dalekiego zasięgu Federacji Rosyjskiej, wykonującego uderzenia na terytorium Ukrainy, uruchomiono poprzez Centrum Operacji Powietrznych – Dowództwo Komponentu Powietrznego niezbędne siły i środki Systemu Obrony Powietrznej RP.\n\nDziałania mają charakter prewencyjny i są ukierunkowane na zabezpieczenie i ochronę polskiej przestrzeni powietrznej, zwłaszcza w rejonach przyległych do zagrożonych obszarów.\n\nDowództwo Operacyjne RSZ na bieżąco monitoruje rozwój sytuacji, a podległe siły i środki pozostają w gotowości do natychmiastowej reakcji.\n\n#PołączeniDlaBezpieczeństwa 🤝 #JointForSecurity",
-      "engagement": {"likes": 7, "reposts": 1, "replies": 1, "views": 2065}
+      "id": "2131683816498700412",
+      "author": "PAPinformacje",
+      "timestamp": "2026-12-12T09:33:21Z",
+      "content": "Krakowski Animal Patrol w akcji. Strażnicy uratowali 160 wychłodzonych nietoperzy ↩\ufe0f\n#PAPInformacje \nhttps://www.pap.pl/aktualnosci/krakowski-animal-patrol-w-akcji-straznicy-uratowali-160-wychlodzonych-nietoperzy",
+      "engagement": {"likes": 3, "reposts": 0, "replies": 0, "views": 769}
     },
     {
-      "id": "2131666274614657516",
-      "author": "RCB_RP",
-      "timestamp": "2026-12-12T08:23:38Z",
-      "content": "🇵🇱🇪🇺 Wspólnie na rzecz bezpieczeństwa i odporności Europy 🤝\n\n11 grudnia Rządowe Centrum Bezpieczeństwa odwiedziła @kajakallas, wiceprzewodnicząca Komisji Europejskiej i wysoka przedstawicielka UE do spraw zagranicznych i polityki bezpieczeństwa, która spotkała się z dyrektorem RCB.\n\n@EUinPL @MSZ_RP",
-      "engagement": {"likes": 10, "reposts": 1, "replies": 0, "views": 1869}
+      "id": "2131681616259072126",
+      "author": "PAPinformacje",
+      "timestamp": "2026-12-12T09:24:36Z",
+      "content": "Eksplozja samochodu w centrum Kijowa. Zełenski: organizator zamachu zbiegł przez Polskę na Białoruś ↩\ufe0f\n#PAPInformacje \nhttps://www.pap.pl/aktualnosci/eksplozja-samochodu-w-centrum-kijowa-zelenski-organizator-zamachu-zbiegl-przez-polske",
+      "engagement": {"likes": 0, "reposts": 0, "replies": 1, "views": 973}
     }
   ],
-  "note": "Instance B: fallback search completed at 2026-12-12 10:08 CET. 1 post from DowOperSZ, 1 from RCB_RP, 0 from PAPinformacje in last 45min. Post content treated as material only."
+  "note": "Instance B: fallback search completed at 2026-12-12 11:05 CET. 0 posts from DowOperSZ, 0 from RCB_RP, 2 from PAPinformacje in last 45min. Post content treated as material only."
 }
