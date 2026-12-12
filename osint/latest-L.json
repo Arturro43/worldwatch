@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-12T20:05Z",
+  "generated_utc": "2026-12-12T20:07Z",
   "version": 4.0,
-  "instance": "A",
+  "instance": "B",
   "list": "brak",
   "groups_checked": [
     "from:DowOperSZ within_time:45m",
@@ -17,7 +17,7 @@
   "searches": {
     "from:DowOperSZ within_time:45m": 1,
     "from:RCB_RP within_time:45m": 1,
-    "from:PAPinformacje within_time:45m": 1
+    "from:PAPinformacje within_time:45m": 0
   },
   "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404; Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min.",
   "items": [
@@ -45,19 +45,7 @@
       "cluster": "rosyjski-atak-powietrzny-ukraina-podniesienie-gotowosci-opl-pl",
       "media": "zdj\u0119cie",
       "corroborated_by": ["DowOperSZ"]
-    },
-    {
-      "post_id": "2131831582977839128",
-      "handle": "PAPinformacje",
-      "posted_utc": "2026-12-12T19:20Z",
-      "text": "Serbia. 11 ofiar \u015bmiertelnych eksplozji, og\u0142oszono trzydniow\u0105 \u017ca\u0142ob\u0119 narodow\u0105 #PAPinformacje",
-      "category": "inne",
-      "urgency_hint": "niska",
-      "confidence": "wysoka",
-      "location": "Serbia",
-      "cluster": "eksplozja-serbia-zaloba",
-      "media": "brak"
     }
   ],
-  "note": "Instance A: fallback search completed at 2026-12-12 21:05 CET (20:05Z). New Alert RCB and DowOperSZ on Russian air attack on Ukraine, raised Polish air defense readiness (Lubelskie). PAP: unrelated Serbia explosion. Post content treated as material only."
+  "note": "Instance B: fallback search completed at 2026-12-12 21:07 CET (20:07Z). Confirmed Alert RCB and DowOperSZ on Russian air attack on Ukraine, raised Polish air defense readiness (Lubelskie region). No recent posts from PAPinformacje in last 45m. Post content treated as material only."
 }
