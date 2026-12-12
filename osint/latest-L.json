@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-12T12:10Z",
+  "generated_utc": "2026-12-12T13:09Z",
   "version": 4.0,
-  "instance": "B",
+  "instance": "A",
   "list": "brak",
   "groups_checked": [
     "from:DowOperSZ within_time:45m",
@@ -22,19 +22,19 @@
   "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404; Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min.",
   "items": [
     {
-      "id": "2131714840909500825",
+      "id": "2131737737573105783",
       "author": "PAPinformacje",
-      "timestamp": "2026-12-12T11:36:38Z",
-      "content": "Zosta\u0142 zawieszony za za\u017cywanie kokainy. Teraz mo\u017ce wr\u00f3ci\u0107 na Australian Open\u2935\n#PAPInformacje \nhttps://www.pap.pl/aktualnosci/zostal-zawieszony-za-zazywanie-kokainy-teraz-wraca-do-gry-po-zawieszeniu",
-      "engagement": {"likes": 0, "reposts": 1, "replies": 0, "views": 799}
+      "timestamp": "2026-12-12T13:07:37Z",
+      "content": "Tragiczna eksplozja w fabryce pod Belgradem. Nie \u017cyje co najmniej 7 os\u00f3b, 1300 zosta\u0142o rannych \u2935\n#PAPInformacje \nhttps://www.pap.pl/aktualnosci/tragiczna-eksplozja-w-fabryce-pod-belgradem-nie-zyje-co-najmniej-7-osob-1300-zostalo",
+      "engagement": {"likes": 0, "reposts": 0, "replies": 0, "views": 328}
     },
     {
-      "id": "2131714471454196040",
+      "id": "2131734885932933257",
       "author": "PAPinformacje",
-      "timestamp": "2026-12-12T11:35:09Z",
-      "content": "Wniosek o paszport w USA mo\u017cna ju\u017c sk\u0142ada\u0107 przez internet. \"To rewolucja\" \u2935\n#PAPInformacje \nhttps://www.pap.pl/aktualnosci/wniosek-o-paszport-mozna-juz-skladac-przez-internet",
-      "engagement": {"likes": 0, "reposts": 2, "replies": 0, "views": 722}
+      "timestamp": "2026-12-12T12:56:17Z",
+      "content": "Wyciek\u0142y dane pasa\u017cer\u00f3w Wizz Air. Przewo\u017anik zabra\u0142 g\u0142os po cyberataku \u2935\n#PAPInformacje \nhttps://www.pap.pl/aktualnosci/wyciekly-dane-pasazerow-wizz-air-przewoznik-zabral-glos-po-cyberataku",
+      "engagement": {"likes": 5, "reposts": 0, "replies": 0, "views": 727}
     }
   ],
-  "note": "Instance B: fallback search completed at 2026-12-12 ~13:10 CET. 0 posts from DowOperSZ, 0 from RCB_RP, 2 from PAPinformacje in last 45min. Post content treated as material only."
+  "note": "Instance A: fallback search completed at 2026-12-12 ~14:09 CET. 0 posts from DowOperSZ, 0 from RCB_RP, 2 from PAPinformacje in last 45min. Post content treated as material only."
 }
