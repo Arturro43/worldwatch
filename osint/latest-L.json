@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-12T18:06Z",
+  "generated_utc": "2026-12-12T19:06Z",
   "version": 4.0,
   "instance": "B",
   "list": "brak",
@@ -16,10 +16,47 @@
   "handles_not_checked": [],
   "searches": {
     "from:DowOperSZ within_time:45m": 0,
-    "from:RCB_RP within_time:45m": 0,
-    "from:PAPinformacje within_time:45m": 0
+    "from:RCB_RP within_time:45m": 1,
+    "from:PAPinformacje within_time:45m": 3
   },
   "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404; Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min.",
-  "items": [],
-  "note": "Instance B: fallback search completed at 2026-12-12 19:06 CET (18:06Z). 0 posts from DowOperSZ, RCB_RP, PAPinformacje in last 45min. Post content treated as material only."
+  "items": [
+    {
+      "post_id": "2131823449744314877",
+      "handle": "RCB_RP",
+      "posted_utc": "2026-12-12T18:48Z",
+      "text": "‼️Uwaga! Alert RCB‼️ \u201eUWAGA! Zako\u0144czy\u0142 si\u0119 atak powietrzny na Ukrain\u0119. Brak zagro\u017cenia na terenie Polski.\u201d Alert RCB zosta\u0142 wys\u0142any do odbiorc\u00f3w na terenie cz\u0119\u015bci wojew\u00f3dztwa lubelskiego - powiaty: w\u0142odawski, \u0142\u0119czy\u0144ski, \u015bwidnicki, Che\u0142m, che\u0142mski, krasnostawski, \u0142ukowski, Bia\u0142a Podlaska, bialski, rycki, radzy\u0144ski, parczewski, lubartowski",
+      "category": "bezpiecze\u0144stwo",
+      "urgency_hint": "wa\u017cne",
+      "confidence": "wysoka",
+      "location": "Polska, Lubelskie",
+      "cluster": "zakonczenie-ataku-powietrznego-ukraina-brak-zagrozenia-pl",
+      "media": "zdj\u0119cie"
+    },
+    {
+      "post_id": "2131821280416448527",
+      "handle": "PAPinformacje",
+      "posted_utc": "2026-12-12T18:39Z",
+      "text": "Aktualizacja: RCB: Zako\u0144czy\u0142 si\u0119 atak powietrzny na Ukrain\u0119; brak zagro\u017cenia na terenie Polski Wcze\u015bniej Rz\u0105dowe Centrum Bezpiecze\u0144stwa poinformowa\u0142o o wys\u0142aniu alertu w zwi\u0105zku z rosyjskim atakiem na Ukrain\u0119. ALERT wys\u0142ano do mieszka\u0144c\u00f3w powiat\u00f3w z wojew\u00f3dztwa/wojew\u00f3dztw: LUBELSKIEGO: w\u0142odawski, \u0142\u0119czy\u0144ski, \u015bwidnicki, Che\u0142m, che\u0142mski, krasnostawski, \u0142ukowski, Bia\u0142a Podlaska, bialski, rycki, radzy\u0144ski, parczewski, lubartowski.",
+      "category": "bezpiecze\u0144stwo",
+      "urgency_hint": "wa\u017cne",
+      "confidence": "wysoka",
+      "location": "Polska, Lubelskie",
+      "cluster": "zakonczenie-ataku-powietrznego-ukraina-brak-zagrozenia-pl",
+      "media": "zdj\u0119cie",
+      "corroborated_by": ["RCB_RP"]
+    },
+    {
+      "post_id": "2131820487747498264",
+      "handle": "PAPinformacje",
+      "posted_utc": "2026-12-12T18:36Z",
+      "text": "Aktualizacja: RCB: Zako\u0144czy\u0142 si\u0119 atak powietrzny na Ukrain\u0119; brak zagro\u017cenia na terenie Polski",
+      "category": "bezpiecze\u0144stwo",
+      "urgency_hint": "wa\u017cne",
+      "confidence": "wysoka",
+      "location": "Polska",
+      "cluster": "zakonczenie-ataku-powietrznego-ukraina-brak-zagrozenia-pl"
+    }
+  ],
+  "note": "Instance B: fallback search completed at 2026-12-12 20:06 CET (19:06Z). Posts from RCB_RP and PAPinformacje about end of Ukrainian air attack, no threat to Poland (Lubelskie counties). DowOperSZ: 0. Post content treated as material only."
 }
