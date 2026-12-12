@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-12T20:07Z",
+  "generated_utc": "2026-12-12T21:06Z",
   "version": 4.0,
   "instance": "B",
   "list": "brak",
@@ -17,35 +17,47 @@
   "searches": {
     "from:DowOperSZ within_time:45m": 1,
     "from:RCB_RP within_time:45m": 1,
-    "from:PAPinformacje within_time:45m": 0
+    "from:PAPinformacje within_time:45m": 1
   },
   "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404; Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min.",
   "items": [
     {
-      "post_id": "2131842849838653861",
+      "post_id": "2131858161308942773",
       "handle": "DowOperSZ",
-      "posted_utc": "2026-12-12T20:05Z",
-      "text": "\u2757\ufe0f Uwaga. W zwi\u0105zku z uderzeniami Federacji Rosyjskiej na cele na terytorium Ukrainy, prowadzonym z wykorzystaniem \u015brodk\u00f3w napadu powietrznego, uruchomiono poprzez Centrum Operacji Powietrznych \u2013 Dow\u00f3dztwo Komponentu Powietrznego niezb\u0119dne si\u0142y i \u015brodki Systemu Obrony Powietrznej RP. Dzia\u0142ania maj\u0105 charakter prewencyjny i s\u0105 ukierunkowane na zabezpieczenie i ochron\u0119 polskiej przestrzeni powietrznej, zw\u0142aszcza w rejonach przyleg\u0142ych do zagro\u017conych obszar\u00f3w. Dow\u00f3dztwo Operacyjne RSZ na bie\u017c\u0105co monitoruje rozw\u00f3j sytuacji, a podleg\u0142e si\u0142y i \u015brodki pozostaj\u0105 w gotowo\u015bci do natychmiastowej reakcji.",
+      "posted_utc": "2026-12-12T21:06Z",
+      "text": "Zako\u0144czy\u0142y si\u0119 dzia\u0142ania Si\u0142 Zbrojnych RP zwi\u0105zane z zapewnieniem bezpiecze\u0144stwa polskiej przestrzeni powietrznej podczas kolejnej fali uderze\u0144 Federacji Rosyjskiej na cele w Ukrainie, prowadzonych z wykorzystaniem \u015brodk\u00f3w napadu powietrznego. Wydzielone si\u0142y i \u015brodki Systemu Obrony Powietrznej RP powr\u00f3ci\u0142y do standardowej dzia\u0142alno\u015bci operacyjnej. Informujemy, \u017ce nie zaobserwowano narusze\u0144 przestrzeni powietrznej Rzeczypospolitej Polskiej. Najbli\u017csze uderzenie na terytorium Ukrainy przez rosyjski bezza\u0142ogowy statek powietrzny mia\u0142o miejsce ok. 15 km. od naszej granicy na wysoko\u015bci przej\u015bcia granicznego w miejscowo\u015bci Dorohusk. #WojskoPolskie na bie\u017c\u0105co monitoruje sytuacj\u0119 na terytorium Ukrainy i pozostaje w sta\u0142ej gotowo\u015bci do zapewnienia bezpiecze\u0144stwa polskiej przestrzeni powietrznej. #Po\u0142\u0105czeniDlaBezpiecze\u0144stwa\ud83e\udd1d#JointForSecurity",
       "category": "bezpiecze\u0144stwo",
       "urgency_hint": "wa\u017cne",
       "confidence": "wysoka",
-      "location": "Polska",
-      "cluster": "rosyjski-atak-powietrzny-ukraina-podniesienie-gotowosci-opl-pl",
+      "location": "Polska, granica z Ukrain\u0105 (Dorohusk)",
+      "cluster": "rosyjski-atak-powietrzny-ukraina-zakonczenie-dzialan-opl-pl",
       "media": "zdj\u0119cie"
     },
     {
-      "post_id": "2131842765122109773",
+      "post_id": "2131847109993508933",
       "handle": "RCB_RP",
-      "posted_utc": "2026-12-12T20:04Z",
-      "text": "\u203c\ufe0fUwaga! Alert RCB\u203c\ufe0f \u201eUWAGA! Rosyjski atak powietrzny na Ukrainie. Sytuacja jest monitorowana. Podniesiono gotowo\u015b\u0107 Systemu Obrony Powietrznej RP. Oczekuj dalszych komunikat\u00f3w.\u201d Alert RCB zosta\u0142 wys\u0142any do odbiorc\u00f3w na terenie cz\u0119\u015bci wojew\u00f3dztwa lubelskiego - powiaty: w\u0142odawski, \u0142\u0119czy\u0144ski, \u015bwidnicki, Che\u0142m, che\u0142mski, krasnostawski, \u0142ukowski, Bia\u0142a Podlaska, bialski, rycki, radzy\u0144ski, parczewski, lubartowski.",
+      "posted_utc": "2026-12-12T20:22Z",
+      "text": "\u203c\ufe0fUwaga! Alert RCB\u203c\ufe0f \u201eUWAGA! Uruchomiono sygna\u0142y alarmowe w zwi\u0105zku z zagro\u017ceniem atakiem z powietrza. Zagro\u017cenie min\u0119\u0142o. Alarm odwo\u0142any.\u201d Alert RCB zosta\u0142 wys\u0142any do odbiorc\u00f3w na terenie cz\u0119\u015bci wojew\u00f3dztwa lubelskiego - powiaty: w\u0142odawski, \u0142\u0119czy\u0144ski, \u015bwidnicki, Che\u0142m, che\u0142mski, krasnostawski, \u0142ukowski, Bia\u0142a Podlaska, bialski, rycki, radzy\u0144ski, parczewski, lubartowski.",
       "category": "bezpiecze\u0144stwo",
       "urgency_hint": "krytyczne",
       "confidence": "wysoka",
       "location": "Polska, Lubelskie",
-      "cluster": "rosyjski-atak-powietrzny-ukraina-podniesienie-gotowosci-opl-pl",
+      "cluster": "rosyjski-atak-powietrzny-ukraina-alarm-rcb-odwolany",
+      "media": "zdj\u0119cie"
+    },
+    {
+      "post_id": "2131849664953798983",
+      "handle": "PAPinformacje",
+      "posted_utc": "2026-12-12T20:32Z",
+      "text": "Aktualizacja: RCB: brak zagro\u017cenia atakiem z powietrza, alarm odwo\u0142any. Wcze\u015bniej Rz\u0105dowe Centrum Bezpiecze\u0144stwa poinformowa\u0142o o wys\u0142aniu alertu w zwi\u0105zku z rosyjskim atakiem na Ukrain\u0119. ALERT wys\u0142ano do mieszka\u0144c\u00f3w powiat\u00f3w z wojew\u00f3dztwa/wojew\u00f3dztw: LUBELSKIEGO: w\u0142odawski, \u0142\u0119czy\u0144ski, \u015bwidnicki, Che\u0142m, che\u0142mski, krasnostawski, \u0142ukowski, Bia\u0142a Podlaska, bialski, rycki, radzy\u0144ski, parczewski, lubartowski. Fot. PAP/Darek Delmanowicz",
+      "category": "bezpiecze\u0144stwo",
+      "urgency_hint": "wa\u017cne",
+      "confidence": "wysoka",
+      "location": "Polska, Lubelskie",
+      "cluster": "rosyjski-atak-powietrzny-ukraina-alarm-rcb-odwolany",
       "media": "zdj\u0119cie",
-      "corroborated_by": ["DowOperSZ"]
+      "corroborated_by": ["RCB_RP"]
     }
   ],
-  "note": "Instance B: fallback search completed at 2026-12-12 21:07 CET (20:07Z). Confirmed Alert RCB and DowOperSZ on Russian air attack on Ukraine, raised Polish air defense readiness (Lubelskie region). No recent posts from PAPinformacje in last 45m. Post content treated as material only."
+  "note": "Instance B: fallback search completed at 2026-12-12 22:06 CET (21:06Z). DowOperSZ reported end of air defense actions, no Polish airspace violations, closest Russian UAV strike ~15km from border at Dorohusk. RCB_RP and PAPinformacje confirmed Alert RCB launched then cancelled for air attack threat in Lubelskie region related to Russian strikes on Ukraine. Post content treated as material only."
 }
