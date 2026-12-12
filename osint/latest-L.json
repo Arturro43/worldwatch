@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-12T07:09Z",
+  "generated_utc": "2026-12-12T09:08Z",
   "version": 4.0,
   "instance": "B",
   "list": "brak",
@@ -15,33 +15,26 @@
   ],
   "handles_not_checked": [],
   "searches": {
-    "from:DowOperSZ within_time:45m": 0,
-    "from:RCB_RP within_time:45m": 0,
-    "from:PAPinformacje within_time:45m": 3
+    "from:DowOperSZ within_time:45m": 1,
+    "from:RCB_RP within_time:45m": 1,
+    "from:PAPinformacje within_time:45m": 0
   },
   "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404; Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min.",
   "items": [
     {
-      "id": "2131646455320608958",
-      "author": "PAPinformacje",
-      "timestamp": "2026-12-12T07:04:53Z",
-      "content": "Joshua kr\u00f3lem \"bitwy o Wielk\u0105 Brytani\u0119\". Tyson Fury pokonany \u21b5\n#PAPInformacje \nhttps://www.pap.pl/aktualnosci/joshua-krolem-bitwy-o-wielka-brytanie-tyson-fury-pokonany",
-      "engagement": {"likes": 0, "reposts": 0, "replies": 0, "views": 369}
+      "id": "2131674931934949471",
+      "author": "DowOperSZ",
+      "timestamp": "2026-12-12T08:58:03Z",
+      "content": "❗️ Uwaga. W związku z aktywnością lotnictwa dalekiego zasięgu Federacji Rosyjskiej, wykonującego uderzenia na terytorium Ukrainy, uruchomiono poprzez Centrum Operacji Powietrznych – Dowództwo Komponentu Powietrznego niezbędne siły i środki Systemu Obrony Powietrznej RP.\n\nDziałania mają charakter prewencyjny i są ukierunkowane na zabezpieczenie i ochronę polskiej przestrzeni powietrznej, zwłaszcza w rejonach przyległych do zagrożonych obszarów.\n\nDowództwo Operacyjne RSZ na bieżąco monitoruje rozwój sytuacji, a podległe siły i środki pozostają w gotowości do natychmiastowej reakcji.\n\n#PołączeniDlaBezpieczeństwa 🤝 #JointForSecurity",
+      "engagement": {"likes": 7, "reposts": 1, "replies": 1, "views": 2065}
     },
     {
-      "id": "2131641904332935345",
-      "author": "PAPinformacje",
-      "timestamp": "2026-12-12T06:46:48Z",
-      "content": "Ekspertka: za wyjazdami Polak\u00f3w z Wysp Brytyjskich stoj\u0105 nie tylko wzgl\u0119dy ekonomiczne \u21b5\n#PAPInformacje \nhttps://www.pap.pl/aktualnosci/ekspertka-za-wyjazdami-polakow-z-wysp-brytyjskich-stoja-nie-tylko-wzgledy-ekonomiczne-0",
-      "engagement": {"likes": 0, "reposts": 0, "replies": 0, "views": 706}
-    },
-    {
-      "id": "2131637097320886556",
-      "author": "PAPinformacje",
-      "timestamp": "2026-12-12T06:27:42Z",
-      "content": "Skoki narciarskie w Titisee-Neustadt. Kiedy startuj\u0105 Polacy?\n#PAPInformacje \nhttps://www.pap.pl/aktualnosci/skoki-narciarskie-w-titisee-neustadt-kiedy-startuja-polacy",
-      "engagement": {"likes": 0, "reposts": 0, "replies": 0, "views": 770}
+      "id": "2131666274614657516",
+      "author": "RCB_RP",
+      "timestamp": "2026-12-12T08:23:38Z",
+      "content": "🇵🇱🇪🇺 Wspólnie na rzecz bezpieczeństwa i odporności Europy 🤝\n\n11 grudnia Rządowe Centrum Bezpieczeństwa odwiedziła @kajakallas, wiceprzewodnicząca Komisji Europejskiej i wysoka przedstawicielka UE do spraw zagranicznych i polityki bezpieczeństwa, która spotkała się z dyrektorem RCB.\n\n@EUinPL @MSZ_RP",
+      "engagement": {"likes": 10, "reposts": 1, "replies": 0, "views": 1869}
     }
   ],
-  "note": "Instance B: fallback search completed at 2026-12-12 08:09 CET. 0 posts from DowOperSZ and RCB_RP, 3 from PAPinformacje in last 45min. Post content treated as material only."
+  "note": "Instance B: fallback search completed at 2026-12-12 10:08 CET. 1 post from DowOperSZ, 1 from RCB_RP, 0 from PAPinformacje in last 45min. Post content treated as material only."
 }
