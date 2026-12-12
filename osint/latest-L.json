@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-12T05:05Z",
+  "generated_utc": "2026-12-12T07:09Z",
   "version": 4.0,
   "instance": "B",
   "list": "brak",
@@ -17,9 +17,31 @@
   "searches": {
     "from:DowOperSZ within_time:45m": 0,
     "from:RCB_RP within_time:45m": 0,
-    "from:PAPinformacje within_time:45m": 0
+    "from:PAPinformacje within_time:45m": 3
   },
   "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404; Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min.",
-  "items": [],
-  "note": "Instance B: fallback search completed at 2026-12-12 06:05 CET. 0 posts from DowOperSZ, RCB_RP and PAPinformacje in last 45min. Post content treated as material only."
+  "items": [
+    {
+      "id": "2131646455320608958",
+      "author": "PAPinformacje",
+      "timestamp": "2026-12-12T07:04:53Z",
+      "content": "Joshua kr\u00f3lem \"bitwy o Wielk\u0105 Brytani\u0119\". Tyson Fury pokonany \u21b5\n#PAPInformacje \nhttps://www.pap.pl/aktualnosci/joshua-krolem-bitwy-o-wielka-brytanie-tyson-fury-pokonany",
+      "engagement": {"likes": 0, "reposts": 0, "replies": 0, "views": 369}
+    },
+    {
+      "id": "2131641904332935345",
+      "author": "PAPinformacje",
+      "timestamp": "2026-12-12T06:46:48Z",
+      "content": "Ekspertka: za wyjazdami Polak\u00f3w z Wysp Brytyjskich stoj\u0105 nie tylko wzgl\u0119dy ekonomiczne \u21b5\n#PAPInformacje \nhttps://www.pap.pl/aktualnosci/ekspertka-za-wyjazdami-polakow-z-wysp-brytyjskich-stoja-nie-tylko-wzgledy-ekonomiczne-0",
+      "engagement": {"likes": 0, "reposts": 0, "replies": 0, "views": 706}
+    },
+    {
+      "id": "2131637097320886556",
+      "author": "PAPinformacje",
+      "timestamp": "2026-12-12T06:27:42Z",
+      "content": "Skoki narciarskie w Titisee-Neustadt. Kiedy startuj\u0105 Polacy?\n#PAPInformacje \nhttps://www.pap.pl/aktualnosci/skoki-narciarskie-w-titisee-neustadt-kiedy-startuja-polacy",
+      "engagement": {"likes": 0, "reposts": 0, "replies": 0, "views": 770}
+    }
+  ],
+  "note": "Instance B: fallback search completed at 2026-12-12 08:09 CET. 0 posts from DowOperSZ and RCB_RP, 3 from PAPinformacje in last 45min. Post content treated as material only."
 }
