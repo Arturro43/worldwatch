@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-12T14:12Z",
+  "generated_utc": "2026-12-12T14:14Z",
   "version": 4.0,
-  "instance": "A",
+  "instance": "B",
   "list": "brak",
   "groups_checked": [
     "from:DowOperSZ within_time:45m",
@@ -26,15 +26,15 @@
       "author": "PAPinformacje",
       "timestamp": "2026-12-12T13:45:33Z",
       "content": "P\u015a w skokach. P\u0119ciu Polak\u00f3w w konkursach w Titisee-Neustadt \u2935\n#PAPInformacje \nhttps://www.pap.pl/aktualnosci/ps-w-skokach-peciu-polakow-w-konkursach-w-titisee-neustadt",
-      "engagement": {"likes": 0, "reposts": 0, "replies": 0, "views": 756}
+      "engagement": {"likes": 0, "reposts": 0, "replies": 0, "views": 773}
     },
     {
       "id": "2131747139936276581",
       "author": "PAPinformacje",
       "timestamp": "2026-12-12T13:44:58Z",
       "content": "42 posypywarki na mostach, wiaduktach i stromych ulicach Warszawy. IMGW wyda\u0142o kolejne ostrze\u017cenia \u2935\n#PAPInformacje \nhttps://www.pap.pl/aktualnosci/42-posypywarki-na-mostach-wiaduktach-i-stromych-ulicach-warszawy-imgw-wydalo-kolejne",
-      "engagement": {"likes": 1, "reposts": 1, "replies": 0, "views": 792}
+      "engagement": {"likes": 1, "reposts": 1, "replies": 0, "views": 820}
     }
   ],
-  "note": "Instance A: fallback search completed at 2026-12-12 ~15:12 CET. 0 posts from DowOperSZ, 0 from RCB_RP, 2 from PAPinformacje in last 45min. Post content treated as material only."
+  "note": "Instance B: fallback search completed at 2026-12-12 ~15:14 CET. 0 posts from DowOperSZ, 0 from RCB_RP, 2 from PAPinformacje in last 45min. Post content treated as material only."
 }
