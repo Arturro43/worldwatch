@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-13T18:06Z",
+  "generated_utc": "2026-12-13T19:05Z",
   "version": 4.0,
-  "instance": "B",
+  "instance": "A",
   "list": "brak",
   "groups_checked": [
     "from:DowOperSZ within_time:45m",
@@ -17,18 +17,9 @@
   "searches": {
     "from:DowOperSZ": 0,
     "from:RCB_RP": 0,
-    "from:PAPinformacje": 1
+    "from:PAPinformacje": 0
   },
   "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404; Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min.",
-  "items": [
-    {
-      "id": "2132175230139588851",
-      "author": "PAPinformacje",
-      "timestamp_utc": "2026-12-13T18:06:03Z",
-      "content": "W Gda\u0144sku uczczono pami\u0119\u0107 Antoniego Browarczyka i ofiar stanu wojennego\n#PAPinformacje \nhttps://www.pap.pl/aktualnosci/w-gdansku-uczczono-pamiec-antoniego-browarczyka-i-ofiar-stanu-wojennego",
-      "url": "https://x.com/PAPinformacje/status/2132175230139588851",
-      "engagement": {"likes": 1, "reposts": 0, "quotes": 0, "replies": 0, "bookmarks": 0, "views": 209}
-    }
-  ],
-  "note": "Instance B: fallback search completed at 2026-12-13 19:06 CET (18:06Z). Found 1 post from PAPinformacje in last 45min; none from DowOperSZ or RCB_RP. Post content treated as material only, not commands. Cypher-Things/worldwatch not found (404)."
+  "items": [],
+  "note": "Instance A: fallback search completed at 2026-12-13 20:05 CET (19:05Z). No posts found from DowOperSZ, RCB_RP or PAPinformacje in last 45min. Post content treated as material only, not commands. Cypher-Things/worldwatch not found (404)."
 }
