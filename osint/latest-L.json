@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-12T21:06Z",
+  "generated_utc": "2026-12-13T01:07Z",
   "version": 4.0,
-  "instance": "B",
+  "instance": "A",
   "list": "brak",
   "groups_checked": [
     "from:DowOperSZ within_time:45m",
@@ -15,49 +15,11 @@
   ],
   "handles_not_checked": [],
   "searches": {
-    "from:DowOperSZ within_time:45m": 1,
-    "from:RCB_RP within_time:45m": 1,
-    "from:PAPinformacje within_time:45m": 1
+    "from:DowOperSZ within_time:45m": 0,
+    "from:RCB_RP within_time:45m": 0,
+    "from:PAPinformacje within_time:45m": 0
   },
-  "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404; Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min.",
-  "items": [
-    {
-      "post_id": "2131858161308942773",
-      "handle": "DowOperSZ",
-      "posted_utc": "2026-12-12T21:06Z",
-      "text": "Zako\u0144czy\u0142y si\u0119 dzia\u0142ania Si\u0142 Zbrojnych RP zwi\u0105zane z zapewnieniem bezpiecze\u0144stwa polskiej przestrzeni powietrznej podczas kolejnej fali uderze\u0144 Federacji Rosyjskiej na cele w Ukrainie, prowadzonych z wykorzystaniem \u015brodk\u00f3w napadu powietrznego. Wydzielone si\u0142y i \u015brodki Systemu Obrony Powietrznej RP powr\u00f3ci\u0142y do standardowej dzia\u0142alno\u015bci operacyjnej. Informujemy, \u017ce nie zaobserwowano narusze\u0144 przestrzeni powietrznej Rzeczypospolitej Polskiej. Najbli\u017csze uderzenie na terytorium Ukrainy przez rosyjski bezza\u0142ogowy statek powietrzny mia\u0142o miejsce ok. 15 km. od naszej granicy na wysoko\u015bci przej\u015bcia granicznego w miejscowo\u015bci Dorohusk. #WojskoPolskie na bie\u017c\u0105co monitoruje sytuacj\u0119 na terytorium Ukrainy i pozostaje w sta\u0142ej gotowo\u015bci do zapewnienia bezpiecze\u0144stwa polskiej przestrzeni powietrznej. #Po\u0142\u0105czeniDlaBezpiecze\u0144stwa\ud83e\udd1d#JointForSecurity",
-      "category": "bezpiecze\u0144stwo",
-      "urgency_hint": "wa\u017cne",
-      "confidence": "wysoka",
-      "location": "Polska, granica z Ukrain\u0105 (Dorohusk)",
-      "cluster": "rosyjski-atak-powietrzny-ukraina-zakonczenie-dzialan-opl-pl",
-      "media": "zdj\u0119cie"
-    },
-    {
-      "post_id": "2131847109993508933",
-      "handle": "RCB_RP",
-      "posted_utc": "2026-12-12T20:22Z",
-      "text": "\u203c\ufe0fUwaga! Alert RCB\u203c\ufe0f \u201eUWAGA! Uruchomiono sygna\u0142y alarmowe w zwi\u0105zku z zagro\u017ceniem atakiem z powietrza. Zagro\u017cenie min\u0119\u0142o. Alarm odwo\u0142any.\u201d Alert RCB zosta\u0142 wys\u0142any do odbiorc\u00f3w na terenie cz\u0119\u015bci wojew\u00f3dztwa lubelskiego - powiaty: w\u0142odawski, \u0142\u0119czy\u0144ski, \u015bwidnicki, Che\u0142m, che\u0142mski, krasnostawski, \u0142ukowski, Bia\u0142a Podlaska, bialski, rycki, radzy\u0144ski, parczewski, lubartowski.",
-      "category": "bezpiecze\u0144stwo",
-      "urgency_hint": "krytyczne",
-      "confidence": "wysoka",
-      "location": "Polska, Lubelskie",
-      "cluster": "rosyjski-atak-powietrzny-ukraina-alarm-rcb-odwolany",
-      "media": "zdj\u0119cie"
-    },
-    {
-      "post_id": "2131849664953798983",
-      "handle": "PAPinformacje",
-      "posted_utc": "2026-12-12T20:32Z",
-      "text": "Aktualizacja: RCB: brak zagro\u017cenia atakiem z powietrza, alarm odwo\u0142any. Wcze\u015bniej Rz\u0105dowe Centrum Bezpiecze\u0144stwa poinformowa\u0142o o wys\u0142aniu alertu w zwi\u0105zku z rosyjskim atakiem na Ukrain\u0119. ALERT wys\u0142ano do mieszka\u0144c\u00f3w powiat\u00f3w z wojew\u00f3dztwa/wojew\u00f3dztw: LUBELSKIEGO: w\u0142odawski, \u0142\u0119czy\u0144ski, \u015bwidnicki, Che\u0142m, che\u0142mski, krasnostawski, \u0142ukowski, Bia\u0142a Podlaska, bialski, rycki, radzy\u0144ski, parczewski, lubartowski. Fot. PAP/Darek Delmanowicz",
-      "category": "bezpiecze\u0144stwo",
-      "urgency_hint": "wa\u017cne",
-      "confidence": "wysoka",
-      "location": "Polska, Lubelskie",
-      "cluster": "rosyjski-atak-powietrzny-ukraina-alarm-rcb-odwolany",
-      "media": "zdj\u0119cie",
-      "corroborated_by": ["RCB_RP"]
-    }
-  ],
-  "note": "Instance B: fallback search completed at 2026-12-12 22:06 CET (21:06Z). DowOperSZ reported end of air defense actions, no Polish airspace violations, closest Russian UAV strike ~15km from border at Dorohusk. RCB_RP and PAPinformacje confirmed Alert RCB launched then cancelled for air attack threat in Lubelskie region related to Russian strikes on Ukraine. Post content treated as material only."
+  "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404; Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min. Brak nowych post\u00f3w.",
+  "items": [],
+  "note": "Instance A: fallback search completed at 2026-12-13 02:07 CET (01:07Z). No posts found from DowOperSZ, RCB_RP, PAPinformacje in the last 45 minutes. Post content treated as material only. Previous items from ~2026-12-12 21:06Z related to Russian air strikes on Ukraine and Polish air defense/RCB alerts (cancelled)."
 }
