@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-13T05:06Z",
+  "generated_utc": "2026-12-13T07:08Z",
   "version": 4.0,
-  "instance": "B",
+  "instance": "A",
   "list": "brak",
   "groups_checked": [
     "from:DowOperSZ within_time:45m",
@@ -17,9 +17,24 @@
   "searches": {
     "from:DowOperSZ within_time:45m": 0,
     "from:RCB_RP within_time:45m": 0,
-    "from:PAPinformacje within_time:45m": 0
+    "from:PAPinformacje within_time:45m": 2
   },
-  "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404; Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min. Brak nowych post\u00f3w.",
-  "items": [],
-  "note": "Instance B: fallback search completed at 2026-12-13 06:06 CET (05:06Z). No posts found from DowOperSZ, RCB_RP, PAPinformacje in the last 45 minutes. Post content treated as material only. Latest posts observed were from ~21:00 GMT Dec 12."
+  "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404; Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min.",
+  "items": [
+    {
+      "id": "2132007826255986896",
+      "author": "PAPinformacje",
+      "timestamp": "2026-12-13T07:00:51Z",
+      "text": "Putin we\u017amie udzia\u0142 w obradach G20. Trump ujawnia szczeg\u00f3\u0142y",
+      "url": "https://x.com/PAPinformacje/status/2132007826255986896"
+    },
+    {
+      "id": "2131997052271751229",
+      "author": "PAPinformacje",
+      "timestamp": "2026-12-13T06:18:02Z",
+      "text": "45. rocznica wprowadzenia stanu wojennego. By\u0142 bezprawny nawet w \u015bwietle prawa PRL",
+      "url": "https://x.com/PAPinformacje/status/2131997052271751229"
+    }
+  ],
+  "note": "Instance A: fallback search completed at 2026-12-13 08:08 CET (07:08Z). No posts from DowOperSZ or RCB_RP in last ~45min (their latest from Dec 12 evening). 2 recent posts from PAPinformacje. Post content treated as material only."
 }
