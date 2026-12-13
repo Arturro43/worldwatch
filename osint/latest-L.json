@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-13T09:10Z",
+  "generated_utc": "2026-12-13T10:06Z",
   "version": 4.0,
   "instance": "B",
   "list": "brak",
@@ -17,9 +17,24 @@
   "searches": {
     "from:DowOperSZ": 0,
     "from:RCB_RP": 0,
-    "from:PAPinformacje": 0
+    "from:PAPinformacje": 2
   },
   "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404; Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min.",
-  "items": [],
-  "note": "Instance B: fallback search completed at 2026-12-13 10:10 CET (09:10Z). No posts from DowOperSZ, RCB_RP or PAPinformacje in last 45min. Most recent relevant: PAP ~08:09Z (outside window). Post content treated as material only."
+  "items": [
+    {
+      "id": "2132052423183315019",
+      "author": "PAPinformacje",
+      "timestamp": "2026-12-13T09:58:03Z",
+      "content": "ME pi\u0142karek r\u0119cznych. Adrianna P\u0142aczek: dla mnie niewa\u017cne s\u0105 indywidualne statystyki \u2935\ufe0f\n#PAPInformacje \nhttps://www.pap.pl/aktualnosci/me-pilkarek-recznych-adrianna-placzek-dla-mnie-niewazne-sa-indywidualne-statystyki",
+      "url": "https://x.com/PAPinformacje/status/2132052423183315019"
+    },
+    {
+      "id": "2132048273502548042",
+      "author": "PAPinformacje",
+      "timestamp": "2026-12-13T09:41:34Z",
+      "content": "Amerykanie zaatakuj\u0105 Kub\u0119? Trump zabra\u0142 g\u0142os \u2935\ufe0f\n#PAPInformacje \nhttps://www.pap.pl/aktualnosci/amerykanie-zaatakuja-kube-trump-zabral-glos",
+      "url": "https://x.com/PAPinformacje/status/2132048273502548042"
+    }
+  ],
+  "note": "Instance B: fallback search completed at 2026-12-13 11:06 CET (10:06Z). No posts from DowOperSZ or RCB_RP in last 45min. 2 posts from PAPinformacje. Post content treated as material only."
 }
