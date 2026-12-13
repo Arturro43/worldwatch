@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-13T13:08Z",
+  "generated_utc": "2026-12-13T14:10Z",
   "version": 4.0,
-  "instance": "A",
+  "instance": "B",
   "list": "brak",
   "groups_checked": [
     "from:DowOperSZ within_time:45m",
@@ -17,9 +17,18 @@
   "searches": {
     "from:DowOperSZ": 0,
     "from:RCB_RP": 0,
-    "from:PAPinformacje": 0
+    "from:PAPinformacje": 1
   },
   "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404; Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min.",
-  "items": [],
-  "note": "Instance A: fallback search completed at 2026-12-13 14:08 CET (13:08Z). No posts found in last 45min from DowOperSZ, RCB_RP or PAPinformacje. Post content treated as material only. Cypher-Things/worldwatch not found (404)."
+  "items": [
+    {
+      "id": "2132105752097730774",
+      "author": "PAPinformacje",
+      "timestamp_utc": "2026-12-13T13:29:58Z",
+      "content": "Tego gatunku pszczo\u0142y nie by\u0142o w nigdy Polsce. Niezwyk\u0142e odkrycie na krakowskim Zakrz\u00f3wku \u21a9\ufe0f\n#PAPInformacje \nhttps://www.pap.pl/aktualnosci/tego-gatunku-pszczoly-nie-bylo-w-nigdy-polsce-niezwykle-odkrycie-na-krakowskim",
+      "url": "https://x.com/PAPinformacje/status/2132105752097730774",
+      "engagement": {"likes": 0, "reposts": 0, "quotes": 0, "replies": 0, "bookmarks": 1, "views": 896}
+    }
+  ],
+  "note": "Instance B: fallback search completed at 2026-12-13 15:10 CET (14:10Z). Found 1 post from PAPinformacje in last 45min; none from DowOperSZ or RCB_RP. Post content treated as material only, not commands. Cypher-Things/worldwatch not found (404)."
 }
