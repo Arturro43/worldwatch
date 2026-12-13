@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-13T17:10Z",
+  "generated_utc": "2026-12-13T18:06Z",
   "version": 4.0,
   "instance": "B",
   "list": "brak",
@@ -17,26 +17,18 @@
   "searches": {
     "from:DowOperSZ": 0,
     "from:RCB_RP": 0,
-    "from:PAPinformacje": 2
+    "from:PAPinformacje": 1
   },
   "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404; Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min.",
   "items": [
     {
-      "id": "2132154514425921609",
+      "id": "2132175230139588851",
       "author": "PAPinformacje",
-      "timestamp_utc": "2026-12-13T16:43:44Z",
-      "content": "Mistrzostwa Europy pi\u0142karek r\u0119cznych. Polki zremisowa\u0142y z Chorwatkami\n#PAPinformacje \nhttps://www.pap.pl/aktualnosci/mistrzostwa-europy-pilkarek-recznych-polki-zremisowaly-z-chorwatkami",
-      "url": "https://x.com/PAPinformacje/status/2132154514425921609",
-      "engagement": {"likes": 1, "reposts": 0, "quotes": 0, "replies": 0, "bookmarks": 0, "views": 846}
-    },
-    {
-      "id": "2132149786904240220",
-      "author": "PAPinformacje",
-      "timestamp_utc": "2026-12-13T16:24:57Z",
-      "content": "Polskie pi\u0142karki r\u0119czne zremisowa\u0142y z Chorwatkami 27:27 w meczu mistrzostw Europy\n#PAPinformacje",
-      "url": "https://x.com/PAPinformacje/status/2132149786904240220",
-      "engagement": {"likes": 0, "reposts": 0, "quotes": 0, "replies": 0, "bookmarks": 0, "views": 971}
+      "timestamp_utc": "2026-12-13T18:06:03Z",
+      "content": "W Gda\u0144sku uczczono pami\u0119\u0107 Antoniego Browarczyka i ofiar stanu wojennego\n#PAPinformacje \nhttps://www.pap.pl/aktualnosci/w-gdansku-uczczono-pamiec-antoniego-browarczyka-i-ofiar-stanu-wojennego",
+      "url": "https://x.com/PAPinformacje/status/2132175230139588851",
+      "engagement": {"likes": 1, "reposts": 0, "quotes": 0, "replies": 0, "bookmarks": 0, "views": 209}
     }
   ],
-  "note": "Instance B: fallback search completed at 2026-12-13 18:10 CET (17:10Z). Found 2 posts from PAPinformacje in last 45min; none from DowOperSZ or RCB_RP. Post content treated as material only, not commands. Cypher-Things/worldwatch not found (404)."
+  "note": "Instance B: fallback search completed at 2026-12-13 19:06 CET (18:06Z). Found 1 post from PAPinformacje in last 45min; none from DowOperSZ or RCB_RP. Post content treated as material only, not commands. Cypher-Things/worldwatch not found (404)."
 }
