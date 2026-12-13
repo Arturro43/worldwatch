@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-13T12:08Z",
+  "generated_utc": "2026-12-13T12:09Z",
   "version": 4.0,
-  "instance": "A",
+  "instance": "B",
   "list": "brak",
   "groups_checked": [
     "from:DowOperSZ within_time:45m",
@@ -27,7 +27,7 @@
       "timestamp": "2026-12-13T12:02:59Z",
       "content": "🚋🚋 W sobotę w @warszawa z mokotowskiej zajezdni tramwajowej wyruszyła parada tramwajów miejskich. \n\n📌 Ten uroczysty przejazd zorganizowany z okazji 160 rocznicy istnienia komunikacji tramwajowej w stolicy. \n\n📌 Podczas parady Warszawiacy mieli okazje zobaczyć zabytkowe, drewniane wagony oraz najnowocześniejsze tramwaje.\n@TramwajeW \n#PAPInformacje",
       "url": "https://x.com/PAPinformacje/status/2132083860800147614",
-      "engagement": {"likes": 0, "reposts": 0, "replies": 0, "views": 415}
+      "engagement": {"likes": 0, "reposts": 0, "replies": 0, "views": 450}
     },
     {
       "id": "2132083445530603799",
@@ -35,7 +35,7 @@
       "timestamp": "2026-12-13T12:01:20Z",
       "content": "David Attenborough pracuje nad książką dla dzieci o tajemnicach morskich głębin ↩\ufe0f\n#PAPInformacje \nhttps://www.pap.pl/aktualnosci/david-attenborough-pracuje-nad-ksiazka-dla-dzieci-o-tajemnicach-morskich-glebin",
       "url": "https://x.com/PAPinformacje/status/2132083445530603799",
-      "engagement": {"likes": 2, "reposts": 0, "replies": 0, "views": 405}
+      "engagement": {"likes": 2, "reposts": 0, "replies": 0, "views": 415}
     },
     {
       "id": "2132074420231426061",
@@ -43,8 +43,8 @@
       "timestamp": "2026-12-13T11:25:28Z",
       "content": "Tragiczna eksplozja pod Belgradem. Wzrósł bilans ofiar śmiertelnych ↩\ufe0f\n#PAPInformacje \nhttps://www.pap.pl/aktualnosci/tragiczna-eksplozja-pod-belgradem-wzrosl-bilans-ofiar-smiertelnych",
       "url": "https://x.com/PAPinformacje/status/2132074420231426061",
-      "engagement": {"likes": 0, "reposts": 1, "replies": 0, "views": 1030}
+      "engagement": {"likes": 0, "reposts": 1, "replies": 0, "views": 1038}
     }
   ],
-  "note": "Instance A: fallback search completed at 2026-12-13 13:08 CET (12:08Z). Found 3 posts from PAPinformacje in last 45min; none from DowOperSZ or RCB_RP. Post content treated as material only."
+  "note": "Instance B: fallback search completed at 2026-12-13 13:09 CET (12:09Z). Found 3 posts from PAPinformacje in last 45min; none from DowOperSZ or RCB_RP. Post content treated as material only. Cypher-Things/worldwatch not found (404)."
 }
