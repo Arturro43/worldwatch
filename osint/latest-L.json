@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-13T01:07Z",
+  "generated_utc": "2026-12-13T02:06Z",
   "version": 4.0,
   "instance": "A",
   "list": "brak",
@@ -21,5 +21,5 @@
   },
   "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404; Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min. Brak nowych post\u00f3w.",
   "items": [],
-  "note": "Instance A: fallback search completed at 2026-12-13 02:07 CET (01:07Z). No posts found from DowOperSZ, RCB_RP, PAPinformacje in the last 45 minutes. Post content treated as material only. Previous items from ~2026-12-12 21:06Z related to Russian air strikes on Ukraine and Polish air defense/RCB alerts (cancelled)."
+  "note": "Instance A: fallback search completed at 2026-12-13 03:06 CET (02:06Z). No posts found from DowOperSZ, RCB_RP, PAPinformacje in the last 45 minutes. Post content treated as material only. Previous items from ~2026-12-12 21:06Z related to Russian air strikes on Ukraine and Polish air defense/RCB alerts (cancelled)."
 }
