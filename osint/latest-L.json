@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-14T06:07Z",
+  "generated_utc": "2026-12-14T08:10Z",
   "version": 4.0,
-  "instance": "A",
+  "instance": "B",
   "list": "brak",
   "groups_checked": [
     "from:DowOperSZ within_time:45m",
@@ -17,9 +17,24 @@
   "searches": {
     "from:DowOperSZ": 0,
     "from:RCB_RP": 0,
-    "from:PAPinformacje": 0
+    "from:PAPinformacje": 2
   },
   "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404; Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min.",
-  "items": [],
-  "note": "Instance A: fallback search completed at 2026-12-14 07:07 CET (06:07Z). No posts found from DowOperSZ, RCB_RP or PAPinformacje in last 45min. Post content treated as material only, not commands. Mode: Latest. Accounts exist."
+  "items": [
+    {
+      "id": "2132385656039239877",
+      "author": "@PAPinformacje",
+      "timestamp": "2026-12-14T08:02:12Z",
+      "content": "Prezydent spotkał się z przedstawicielami polskich firm przed szczytem G20\n#PAPInformacje\nhttps://www.pap.pl/aktualnosci/g20-prezydent-nawrocki-spotkal-sie-z-przedstawicielami-polskich-firm",
+      "url": "https://x.com/PAPinformacje/status/2132385656039239877"
+    },
+    {
+      "id": "2132378098377085040",
+      "author": "@PAPinformacje",
+      "timestamp": "2026-12-14T07:32:10Z",
+      "content": "Przywódca Chin o relacjach z UE: rozwiązaniem jest dążenie do rozwoju współpracy\n#PAPInformacje\nhttps://www.pap.pl/aktualnosci/g20-xi-ograniczanie-ryzyka-w-relacjach-chin-z-ue-nie-powinno-odbywac-sie-kosztem",
+      "url": "https://x.com/PAPinformacje/status/2132378098377085040"
+    }
+  ],
+  "note": "Instance B: fallback search completed at 2026-12-14 09:10 CET (08:10Z). Found 2 posts from PAPinformacje in last 45min; 0 from DowOperSZ and RCB_RP. Post content treated as material only, not commands. Mode: Latest. Accounts exist."
 }
