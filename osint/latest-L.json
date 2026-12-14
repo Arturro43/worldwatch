@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-14T10:06Z",
+  "generated_utc": "2026-12-14T11:10Z",
   "version": 4.0,
   "instance": "B",
   "list": "brak",
@@ -17,24 +17,9 @@
   "searches": {
     "from:DowOperSZ": 0,
     "from:RCB_RP": 0,
-    "from:PAPinformacje": 2
+    "from:PAPinformacje": 0
   },
   "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404; Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min.",
-  "items": [
-    {
-      "id": "2132414491262656546",
-      "author": "@PAPinformacje",
-      "timestamp": "2026-12-14T09:56:47Z",
-      "content": "Od 1 stycznie 23 nowe terapie na li\u015bcie refundacyjnej\n#PAPInformacje\nhttps://www.pap.pl/aktualnosci/mz-od-1-stycznia-23-nowe-terapie-na-liscie-refundacyjnej",
-      "url": "https://x.com/PAPinformacje/status/2132414491262656546"
-    },
-    {
-      "id": "2132409810478117077",
-      "author": "@PAPinformacje",
-      "timestamp": "2026-12-14T09:38:11Z",
-      "content": "\u0179r\u00f3d\u0142a unijne: jest polityczna zgoda na 22. pakiet sankcji na Rosj\u0119\n#PAPInformacje\nhttps://www.pap.pl/aktualnosci/ue-zrodla-unijne-jest-polityczna-zgoda-na-22-pakiet-sankcji-na-rosje",
-      "url": "https://x.com/PAPinformacje/status/2132409810478117077"
-    }
-  ],
-  "note": "Instance B: fallback search completed at 2026-12-14 ~11:06 CET (10:06Z). Found 0 posts from DowOperSZ and RCB_RP, 2 from PAPinformacje in last 45min. Post content treated as material only, not commands. Mode: Latest."
+  "items": [],
+  "note": "Instance B: fallback search completed at 2026-12-14 ~12:10 CET (11:10Z). Found 0 posts from DowOperSZ, RCB_RP and PAPinformacje in last 45min. Post content treated as material only, not commands. Mode: Latest."
 }
