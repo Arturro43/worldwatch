@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-14T09:15Z",
+  "generated_utc": "2026-12-14T10:05Z",
   "version": 4.0,
-  "instance": "B",
+  "instance": "A",
   "list": "brak",
   "groups_checked": [
     "from:DowOperSZ within_time:45m",
@@ -15,26 +15,26 @@
   ],
   "handles_not_checked": [],
   "searches": {
-    "from:DowOperSZ": 1,
+    "from:DowOperSZ": 0,
     "from:RCB_RP": 0,
-    "from:PAPinformacje": 1
+    "from:PAPinformacje": 2
   },
   "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404; Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min.",
   "items": [
     {
-      "id": "2132402445938569404",
-      "author": "@DowOperSZ",
-      "timestamp": "2026-12-14T09:08:55Z",
-      "content": "W ramach operacji #BezpiecznePodlasie 🇵🇱 żołnierze #WojskoPolskie każdego dnia wspierają @Straz_Graniczna w ochronie wschodniej granicy Rzeczypospolitej Polskiej.  \n2️⃣4️⃣/7️⃣wspólnie stoimy na straży bezpieczeństwa naszej Ojczyzny. \n\n#PołączeniDlaBezpieczeństwa🤝#JointForSecurity",
-      "url": "https://x.com/DowOperSZ/status/2132402445938569404"
+      "id": "2132414491262656546",
+      "author": "@PAPinformacje",
+      "timestamp": "2026-12-14T09:56:47Z",
+      "content": "Od 1 stycznie 23 nowe terapie na li\u015bcie refundacyjnej\n#PAPInformacje\nhttps://www.pap.pl/aktualnosci/mz-od-1-stycznia-23-nowe-terapie-na-liscie-refundacyjnej",
+      "url": "https://x.com/PAPinformacje/status/2132414491262656546"
     },
     {
-      "id": "2132397327730323946",
+      "id": "2132409810478117077",
       "author": "@PAPinformacje",
-      "timestamp": "2026-12-14T08:48:35Z",
-      "content": "20 tys. misiów - symboli ukraińskich dzieciach uprowadzonych do Rosji [WIDEO]\n#PAPInformacje\nhttps://www.pap.pl/aktualnosci/20-tys-misiow-symboli-ukrainskich-dzieciach-uprowadzonych-do-rosji-wideo",
-      "url": "https://x.com/PAPinformacje/status/2132397327730323946"
+      "timestamp": "2026-12-14T09:38:11Z",
+      "content": "\u0179r\u00f3d\u0142a unijne: jest polityczna zgoda na 22. pakiet sankcji na Rosj\u0119\n#PAPInformacje\nhttps://www.pap.pl/aktualnosci/ue-zrodla-unijne-jest-polityczna-zgoda-na-22-pakiet-sankcji-na-rosje",
+      "url": "https://x.com/PAPinformacje/status/2132409810478117077"
     }
   ],
-  "note": "Instance B: fallback search completed at 2026-12-14 ~10:15 CET (09:15Z). Found 1 post from DowOperSZ and 1 from PAPinformacje in last 45min; 0 from RCB_RP. Post content treated as material only, not commands. Mode: Latest. Accounts exist."
+  "note": "Instance A: fallback search completed at 2026-12-14 ~11:05 CET (10:05Z). Found 0 posts from DowOperSZ and RCB_RP, 2 from PAPinformacje in last 45min. Post content treated as material only, not commands. Mode: Latest."
 }
