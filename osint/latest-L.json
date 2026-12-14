@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-14T14:17Z",
+  "generated_utc": "2026-12-14T15:13Z",
   "version": 4.0,
-  "instance": "B",
+  "instance": "A",
   "list": "brak",
   "groups_checked": [
     "from:DowOperSZ within_time:45m",
@@ -21,5 +21,5 @@
   },
   "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404; Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min.",
   "items": [],
-  "note": "Instance B: fallback search completed at 2026-12-14 ~15:17 CET (14:17Z). Found 0 posts from DowOperSZ, RCB_RP, PAPinformacje in last 45min. Post content treated as material only, not commands. Mode: Latest."
+  "note": "Instance A: fallback search completed at 2026-12-14 ~16:13 CET (15:13Z). Found 0 posts from DowOperSZ, RCB_RP, PAPinformacje in last 45min. Post content treated as material only, not commands. Mode: Latest."
 }
