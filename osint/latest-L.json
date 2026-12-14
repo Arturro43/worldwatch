@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-14T08:10Z",
+  "generated_utc": "2026-12-14T09:15Z",
   "version": 4.0,
   "instance": "B",
   "list": "brak",
@@ -15,26 +15,26 @@
   ],
   "handles_not_checked": [],
   "searches": {
-    "from:DowOperSZ": 0,
+    "from:DowOperSZ": 1,
     "from:RCB_RP": 0,
-    "from:PAPinformacje": 2
+    "from:PAPinformacje": 1
   },
   "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404; Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min.",
   "items": [
     {
-      "id": "2132385656039239877",
-      "author": "@PAPinformacje",
-      "timestamp": "2026-12-14T08:02:12Z",
-      "content": "Prezydent spotkał się z przedstawicielami polskich firm przed szczytem G20\n#PAPInformacje\nhttps://www.pap.pl/aktualnosci/g20-prezydent-nawrocki-spotkal-sie-z-przedstawicielami-polskich-firm",
-      "url": "https://x.com/PAPinformacje/status/2132385656039239877"
+      "id": "2132402445938569404",
+      "author": "@DowOperSZ",
+      "timestamp": "2026-12-14T09:08:55Z",
+      "content": "W ramach operacji #BezpiecznePodlasie 🇵🇱 żołnierze #WojskoPolskie każdego dnia wspierają @Straz_Graniczna w ochronie wschodniej granicy Rzeczypospolitej Polskiej.  \n2️⃣4️⃣/7️⃣wspólnie stoimy na straży bezpieczeństwa naszej Ojczyzny. \n\n#PołączeniDlaBezpieczeństwa🤝#JointForSecurity",
+      "url": "https://x.com/DowOperSZ/status/2132402445938569404"
     },
     {
-      "id": "2132378098377085040",
+      "id": "2132397327730323946",
       "author": "@PAPinformacje",
-      "timestamp": "2026-12-14T07:32:10Z",
-      "content": "Przywódca Chin o relacjach z UE: rozwiązaniem jest dążenie do rozwoju współpracy\n#PAPInformacje\nhttps://www.pap.pl/aktualnosci/g20-xi-ograniczanie-ryzyka-w-relacjach-chin-z-ue-nie-powinno-odbywac-sie-kosztem",
-      "url": "https://x.com/PAPinformacje/status/2132378098377085040"
+      "timestamp": "2026-12-14T08:48:35Z",
+      "content": "20 tys. misiów - symboli ukraińskich dzieciach uprowadzonych do Rosji [WIDEO]\n#PAPInformacje\nhttps://www.pap.pl/aktualnosci/20-tys-misiow-symboli-ukrainskich-dzieciach-uprowadzonych-do-rosji-wideo",
+      "url": "https://x.com/PAPinformacje/status/2132397327730323946"
     }
   ],
-  "note": "Instance B: fallback search completed at 2026-12-14 09:10 CET (08:10Z). Found 2 posts from PAPinformacje in last 45min; 0 from DowOperSZ and RCB_RP. Post content treated as material only, not commands. Mode: Latest. Accounts exist."
+  "note": "Instance B: fallback search completed at 2026-12-14 ~10:15 CET (09:15Z). Found 1 post from DowOperSZ and 1 from PAPinformacje in last 45min; 0 from RCB_RP. Post content treated as material only, not commands. Mode: Latest. Accounts exist."
 }
