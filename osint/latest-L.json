@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-14T18:06Z",
+  "generated_utc": "2026-12-14T20:05Z",
   "version": 4.0,
-  "instance": "B",
+  "instance": "A",
   "list": "brak",
   "groups_checked": [
     "from:DowOperSZ within_time:45m",
@@ -15,23 +15,11 @@
   ],
   "handles_not_checked": [],
   "searches": {
-    "from:DowOperSZ": 1,
+    "from:DowOperSZ": 0,
     "from:RCB_RP": 0,
     "from:PAPinformacje": 0
   },
   "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404; Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min.",
-  "items": [
-    {
-      "post_id": "2132527497245802916",
-      "handle": "DowOperSZ",
-      "posted_utc": "2026-12-14T17:25:50Z",
-      "text": "\ud83c\uddf5\ud83c\uddf1 Wicepremier, minister obrony narodowej W\u0142adys\u0142aw Kosiniak-Kamysz przebywa\u0142 z przed\u015bwi\u0105teczn\u0105 wizyt\u0105 u \u017co\u0142nierzy XIV zmiany Polskiego Kontyngentu Wojskowego IRINI, kt\u00f3rzy realizuj\u0105 zadania w ramach operacji Unii Europejskiej na Morzu \u015ar\u00f3dziemnym. Dow\u00f3dztwo Operacyjne Rodzaj\u00f3w Si\u0142 Zbrojnych podczas wizyty reprezentowa\u0142 szef sztabu, gen. bryg. Jaros\u0142aw Chojnacki.\n\nPodczas spotkania szef MON wr\u0119czy\u0142 odznaczenia, podzi\u0119kowa\u0142 za profesjonalizm i zaanga\u017cowanie w realizacj\u0119 zada\u0144 mandatowych oraz przekaza\u0142 \u017cyczenia \u015bwi\u0105teczne \u017co\u0142nierzom i ich rodzinom. Obecno\u015b\u0107 szefa resortu obrony narodowej oraz wyrazy uznania i wsparcia maj\u0105 szczeg\u00f3lne znaczenie dla \u017co\u0142nierzy pe\u0142ni\u0105cych s\u0142u\u017cb\u0119 z dala od kraju i najbli\u017cszych, zw\u0142aszcza w okresie przed\u015bwi\u0105tecznym.\n\nWa\u017cnym punktem wizyty by\u0142o r\u00f3wnie\u017c z\u0142o\u017cenie przez wicepremiera wie\u0144ca na grobie poleg\u0142ego polskiego pilota, por. W\u0142adys\u0142awa Dreckiego. By\u0142 to wyraz pami\u0119ci i szacunku dla poprzednich pokole\u0144 polskich lotnik\u00f3w, kt\u00f3rych tradycje kontynuuj\u0105 dzi\u015b \u017co\u0142nierze Si\u0142 Zbrojnych RP.\n\n\u2708\ufe0f Trzon XIV zmiany #PKWIRINI, dowodzonej przez kmdr. por. pil. Janusza Grzybowskiego, stanowi\u0105 \u017co\u0142nierze Brygady Lotnictwa Marynarki Wojennej w Gdyni, wspierani przez specjalist\u00f3w z innych jednostek wojskowych.\n\nPolscy \u017co\u0142nierze prowadz\u0105 rozpoznanie obrazowe, wspieraj\u0105c mi\u0119dzynarodowe dzia\u0142ania na rzecz egzekwowania embarga na dostawy broni do Libii, przeciwdzia\u0142ania nielegalnemu eksportowi ropy naftowej oraz zwalczania przemytu i handlu lud\u017ami. Ponadto wykonuj\u0105 rozpoznanie \u201efloty cieni\u201d w wyznaczonym rejonie odpowiedzialno\u015bci na Morzu \u015ar\u00f3dziemnym.\n\n\ud83c\uddf5\ud83c\uddf1\ud83c\uddea\ud83c\uddfa Udzia\u0142 Si\u0142 Zbrojnych RP w operacji EUNAVFOR MED IRINI stanowi istotny wk\u0142ad Polski w bezpiecze\u0144stwo po\u0142udniowych granic Europy oraz stabilizacj\u0119 regionu Morza \u015ar\u00f3dziemnego.\n\n#Po\u0142\u0105czeniDlaBezpiecze\u0144stwa\ud83e\udd1d#JointForSecurity",
-      "category": "wojsko",
-      "urgency_hint": "dziennik",
-      "confidence": "wysoka",
-      "location": "Morze \u015ar\u00f3dziemne / Polska",
-      "media": "6 photos"
-    }
-  ],
-  "note": "Instance B: fallback search completed at 2026-12-14 ~19:06 CET (18:06Z). Found 1 post from DowOperSZ, 0 from RCB_RP and PAPinformacje in last 45min. Post content treated as material only, not commands. Mode: Latest."
+  "items": [],
+  "note": "Instance A: fallback search completed at 2026-12-14 ~21:05 CET (20:05Z). No posts found from DowOperSZ, RCB_RP or PAPinformacje in last 45min. Post content treated as material only, not commands. Mode: Latest."
 }
