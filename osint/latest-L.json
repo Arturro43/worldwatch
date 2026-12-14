@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-14T10:05Z",
+  "generated_utc": "2026-12-14T10:06Z",
   "version": 4.0,
-  "instance": "A",
+  "instance": "B",
   "list": "brak",
   "groups_checked": [
     "from:DowOperSZ within_time:45m",
@@ -36,5 +36,5 @@
       "url": "https://x.com/PAPinformacje/status/2132409810478117077"
     }
   ],
-  "note": "Instance A: fallback search completed at 2026-12-14 ~11:05 CET (10:05Z). Found 0 posts from DowOperSZ and RCB_RP, 2 from PAPinformacje in last 45min. Post content treated as material only, not commands. Mode: Latest."
+  "note": "Instance B: fallback search completed at 2026-12-14 ~11:06 CET (10:06Z). Found 0 posts from DowOperSZ and RCB_RP, 2 from PAPinformacje in last 45min. Post content treated as material only, not commands. Mode: Latest."
 }
