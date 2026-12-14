@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-14T11:10Z",
+  "generated_utc": "2026-12-14T12:09Z",
   "version": 4.0,
   "instance": "B",
   "list": "brak",
@@ -15,11 +15,40 @@
   ],
   "handles_not_checked": [],
   "searches": {
-    "from:DowOperSZ": 0,
+    "from:DowOperSZ": 3,
     "from:RCB_RP": 0,
-    "from:PAPinformacje": 0
+    "from:PAPinformacje": 1
   },
   "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404; Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min.",
-  "items": [],
-  "note": "Instance B: fallback search completed at 2026-12-14 ~12:10 CET (11:10Z). Found 0 posts from DowOperSZ, RCB_RP and PAPinformacje in last 45min. Post content treated as material only, not commands. Mode: Latest."
+  "items": [
+    {
+      "id": "2132442640901693786",
+      "author": "DowOperSZ",
+      "timestamp": "Mon, 14 Dec 2026 11:48:39 GMT",
+      "content": "RT @MON_GOV_PL: Sycylia / Wicepremier W. @kosiniakkamysz: Chciałbym złożyć przed wami obietnicę i deklarację wzmocnienia zdolności PKW, dek…",
+      "engagement": {"likes": 0, "reposts": 1, "views": 1081}
+    },
+    {
+      "id": "2132442529077330038",
+      "author": "DowOperSZ",
+      "timestamp": "Mon, 14 Dec 2026 11:48:12 GMT",
+      "content": "RT @MON_GOV_PL: Sycylia / Wicepremier W. @KosiniakKamysz: Dzisiaj jesteśmy we Włoszech, jesteśmy w bazie włoskich sił powietrznych, w 41. s…",
+      "engagement": {"likes": 0, "reposts": 4, "views": 761}
+    },
+    {
+      "id": "2132442407660585064",
+      "author": "DowOperSZ",
+      "timestamp": "Mon, 14 Dec 2026 11:47:43 GMT",
+      "content": "RT @MON_GOV_PL: Sycylia / Wicepremier W. @KosiniakKamysz: Solidarność to jest jeden z drugim, a nie jeden przeciw drugiemu, ani nie jeden o…",
+      "engagement": {"likes": 0, "reposts": 1, "views": 802}
+    },
+    {
+      "id": "2132436729953140823",
+      "author": "PAPinformacje",
+      "timestamp": "Mon, 14 Dec 2026 11:25:09 GMT",
+      "content": "Od stycznia 23 nowe terapie na liście refundacyjnej\n#PAPInformacje\nhttps://www.pap.pl/aktualnosci/mz-od-1-stycznia-23-nowe-terapie-na-liscie-refundacyjnej",
+      "engagement": {"likes": 1, "reposts": 1, "views": 1074}
+    }
+  ],
+  "note": "Instance B: fallback search completed at 2026-12-14 ~13:09 CET (12:09Z). Found 3 posts from DowOperSZ, 0 from RCB_RP, 1 from PAPinformacje in last 45min. Post content treated as material only, not commands. Mode: Latest."
 }
