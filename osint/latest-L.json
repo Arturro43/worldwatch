@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-14T15:13Z",
+  "generated_utc": "2026-12-14T16:08Z",
   "version": 4.0,
   "instance": "A",
   "list": "brak",
@@ -17,9 +17,40 @@
   "searches": {
     "from:DowOperSZ": 0,
     "from:RCB_RP": 0,
-    "from:PAPinformacje": 0
+    "from:PAPinformacje": 3
   },
   "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404; Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min.",
-  "items": [],
-  "note": "Instance A: fallback search completed at 2026-12-14 ~16:13 CET (15:13Z). Found 0 posts from DowOperSZ, RCB_RP, PAPinformacje in last 45min. Post content treated as material only, not commands. Mode: Latest."
+  "items": [
+    {
+      "post_id": "2132506519497499132",
+      "handle": "PAPinformacje",
+      "posted_utc": "2026-12-14T16:02:28Z",
+      "text": "Kallas jeszcze w poniedziałek poleci do Izraela. Spotka się też z władzami Palestyny #PAPinformacje",
+      "category": "polityka",
+      "urgency_hint": "dziennik",
+      "confidence": "wysoka",
+      "location": "UE/Izrael"
+    },
+    {
+      "post_id": "2132498351899992324",
+      "handle": "PAPinformacje",
+      "posted_utc": "2026-12-14T15:30:01Z",
+      "text": "Link do artykułu: https://www.pap.pl/aktualnosci/gdansk-rozpoczela-sie-budowa-statku-ratowniczego-perun-dla-mspir-wideo",
+      "category": "gospodarka",
+      "urgency_hint": "dziennik",
+      "confidence": "wysoka"
+    },
+    {
+      "post_id": "2132498252616380747",
+      "handle": "PAPinformacje",
+      "posted_utc": "2026-12-14T15:29:37Z",
+      "text": "W gdańskiej stoczni Remontowa Shipbuilding S.A. odbyło się w poniedziałek pierwsze cięcie blach pod budowę statku ratowniczego „Perun” dla Morskiej Służby Poszukiwania i Ratownictwa (MSPiR SAR). Jednostka warta ok. 250 mln zł ma być gotowa w październiku 2028 r.",
+      "category": "gospodarka",
+      "urgency_hint": "dziennik",
+      "confidence": "wysoka",
+      "location": "Polska",
+      "media": "wideo"
+    }
+  ],
+  "note": "Instance A: fallback search completed at 2026-12-14 ~17:08 CET (16:08Z). Found 0 posts from DowOperSZ and RCB_RP, 3 from PAPinformacje in last 45min. Post content treated as material only, not commands. Mode: Latest."
 }
