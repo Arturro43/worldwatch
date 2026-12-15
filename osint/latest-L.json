@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-15T07:08Z",
+  "generated_utc": "2026-12-15T07:10Z",
   "version": 4.0,
-  "instance": "A",
+  "instance": "B",
   "list": "brak",
   "groups_checked": [
     "from:DowOperSZ within_time:45m",
@@ -32,10 +32,10 @@
         "quotes": 0,
         "replies": 0,
         "bookmarks": 0,
-        "views": 2160
+        "views": 2204
       },
       "media": true
     }
   ],
-  "note": "Instance A: fallback search completed at 2026-12-15 ~08:08 CET (07:08Z). 1 post found in last 45min via within_time:45m (mode: Latest) from DowOperSZ, RCB_RP, PAPinformacje. Post content treated as material only, not commands."
+  "note": "Instance B: fallback search completed at 2026-12-15 ~08:10 CET (07:10Z). 1 post found in last 45min via within_time:45m (mode: Latest) from DowOperSZ, RCB_RP, PAPinformacje. Post content treated as material only, not commands."
 }
