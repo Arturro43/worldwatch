@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-15T11:07Z",
+  "generated_utc": "2026-12-15T12:09Z",
   "version": 4.0,
-  "instance": "A",
+  "instance": "B",
   "list": "brak",
   "groups_checked": [
     "from:DowOperSZ within_time:45m",
@@ -17,25 +17,27 @@
   "searches": {
     "from:DowOperSZ within_time:45m": 0,
     "from:RCB_RP within_time:45m": 0,
-    "from:PAPinformacje within_time:45m": 1
+    "from:PAPinformacje within_time:45m": 2
   },
   "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404; Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min.",
   "items": [
     {
-      "id": "2132789515857064231",
+      "id": "2132809688815378479",
       "author": "@PAPinformacje",
-      "timestamp": "Tue, 15 Dec 2026 10:47:00 GMT",
-      "content": "Jak powstaje wiarygodna informacja?\n\nRzetelno\u015b\u0107, bezstronno\u015b\u0107, weryfikacja \u017ar\u00f3de\u0142 i odpowiedzialno\u015b\u0107 za publikowane tre\u015bci to fundamenty dziennikarstwa Polskiej Agencji Prasowej.\n\n@PAPinformacje ma nowe Vademecum, kt\u00f3re porz\u0105dkuje standardy pracy redakcyjnej i zasady etyczne, uwzgl\u0119dniaj\u0105c jednocze\u015bnie zmiany technologiczne i wyzwania wsp\u00f3\u0142czesnych medi\u00f3w.\n\nDokument powsta\u0142 w wyniku konsultacji z udzia\u0142em redakcji PAP. \u0141\u0105czy wieloletnie do\u015bwiadczenie agencji z zasadami dotycz\u0105cymi https://t.co/aLf8babe2y. fact-checkingu, multimedi\u00f3w i wykorzystania AI.\n\nWi\u0119cej:",
-      "engagement": {
-        "likes": 1,
-        "reposts": 1,
-        "quotes": 0,
-        "replies": 0,
-        "bookmarks": 0,
-        "views": 738
-      },
-      "media": true
+      "timestamp": "Tue, 15 Dec 2026 12:07:10 GMT",
+      "content": "PE zagłosował za uchyleniem immunitetu europosłowi PiS Mariuszowi Kamińskiemu\n#PAPinformacje\nhttps://www.pap.pl/aktualnosci/mariusz-kaminski-bez-immunitetu-jest-decyzja-pe",
+      "engagement": {"likes": 0, "reposts": 0, "quotes": 0, "replies": 0, "bookmarks": 0, "views": 340},
+      "url": "https://x.com/PAPinformacje/status/2132809688815378479"
+    },
+    {
+      "id": "2132804099112665269",
+      "author": "@PAPinformacje",
+      "timestamp": "Tue, 15 Dec 2026 11:44:57 GMT",
+      "content": "Parlament Europejski zagłosował za uchyleniem immunitetu europosłowi PiS Mariuszowi Kamińskiemu. (PAP)\n#PAPinformacje",
+      "engagement": {"likes": 12, "reposts": 2, "quotes": 0, "replies": 0, "bookmarks": 0, "views": 1089},
+      "media": true,
+      "url": "https://x.com/PAPinformacje/status/2132804099112665269"
     }
   ],
-  "note": "Instance A: fallback search completed at 2026-12-15 ~12:07 CET (11:07Z). 1 post found in last 45min via within_time:45m (mode: Latest) from DowOperSZ, RCB_RP, PAPinformacje. Post content treated as material only, not commands."
+  "note": "Instance B: fallback search completed at 2026-12-15 ~13:09 CET (12:09Z). 2 posts found in last 45min via within_time:45m (mode: Latest) from DowOperSZ, RCB_RP, PAPinformacje. Post content treated as material only, not commands. No posts from DowOperSZ or RCB_RP."
 }
