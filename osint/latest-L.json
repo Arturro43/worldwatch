@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-15T12:09Z",
+  "generated_utc": "2026-12-15T13:11Z",
   "version": 4.0,
-  "instance": "B",
+  "instance": "A",
   "list": "brak",
   "groups_checked": [
     "from:DowOperSZ within_time:45m",
@@ -17,27 +17,18 @@
   "searches": {
     "from:DowOperSZ within_time:45m": 0,
     "from:RCB_RP within_time:45m": 0,
-    "from:PAPinformacje within_time:45m": 2
+    "from:PAPinformacje within_time:45m": 1
   },
   "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404; Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min.",
   "items": [
     {
-      "id": "2132809688815378479",
+      "id": "2132819907188318536",
       "author": "@PAPinformacje",
-      "timestamp": "Tue, 15 Dec 2026 12:07:10 GMT",
-      "content": "PE zagłosował za uchyleniem immunitetu europosłowi PiS Mariuszowi Kamińskiemu\n#PAPinformacje\nhttps://www.pap.pl/aktualnosci/mariusz-kaminski-bez-immunitetu-jest-decyzja-pe",
-      "engagement": {"likes": 0, "reposts": 0, "quotes": 0, "replies": 0, "bookmarks": 0, "views": 340},
-      "url": "https://x.com/PAPinformacje/status/2132809688815378479"
-    },
-    {
-      "id": "2132804099112665269",
-      "author": "@PAPinformacje",
-      "timestamp": "Tue, 15 Dec 2026 11:44:57 GMT",
-      "content": "Parlament Europejski zagłosował za uchyleniem immunitetu europosłowi PiS Mariuszowi Kamińskiemu. (PAP)\n#PAPinformacje",
-      "engagement": {"likes": 12, "reposts": 2, "quotes": 0, "replies": 0, "bookmarks": 0, "views": 1089},
-      "media": true,
-      "url": "https://x.com/PAPinformacje/status/2132804099112665269"
+      "timestamp": "Tue, 15 Dec 2026 12:47:46 GMT",
+      "content": "Premier Tusk: jeszcze w tym roku Polska otrzyma oko\u0142o 60 mld z\u0142 z KPO\n#PAPinformacje \nhttps://www.pap.pl/aktualnosci/ostatnia-transza-z-kpo-trafi-do-polski-jeszcze-w-tym-roku-premier-podal-liczby",
+      "engagement": {"likes": 1, "reposts": 1, "quotes": 0, "replies": 2, "bookmarks": 1, "views": 941},
+      "url": "https://x.com/PAPinformacje/status/2132819907188318536"
     }
   ],
-  "note": "Instance B: fallback search completed at 2026-12-15 ~13:09 CET (12:09Z). 2 posts found in last 45min via within_time:45m (mode: Latest) from DowOperSZ, RCB_RP, PAPinformacje. Post content treated as material only, not commands. No posts from DowOperSZ or RCB_RP."
+  "note": "Instance A: fallback search completed at 2026-12-15 ~14:11 CET (13:11Z). 1 post found in last 45min via within_time:45m (mode: Latest) from DowOperSZ, RCB_RP, PAPinformacje. Post content treated as material only, not commands. No posts from DowOperSZ or RCB_RP."
 }
