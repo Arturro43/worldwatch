@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-15T10:07Z",
+  "generated_utc": "2026-12-15T11:07Z",
   "version": 4.0,
-  "instance": "B",
+  "instance": "A",
   "list": "brak",
   "groups_checked": [
     "from:DowOperSZ within_time:45m",
@@ -17,55 +17,25 @@
   "searches": {
     "from:DowOperSZ within_time:45m": 0,
     "from:RCB_RP within_time:45m": 0,
-    "from:PAPinformacje within_time:45m": 3
+    "from:PAPinformacje within_time:45m": 1
   },
   "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404; Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min.",
   "items": [
     {
-      "id": "2132779461284331941",
+      "id": "2132789515857064231",
       "author": "@PAPinformacje",
-      "timestamp": "Tue, 15 Dec 2026 10:07:03 GMT",
-      "content": "Tragedia w Serbii. Dyrektor fabryki w Bariczu zabra\u0142 g\u0142os ws. przyczyn eksplozji\n#PAPinformacje\nhttps://www.pap.pl/aktualnosci/tragedia-w-serbii-dyrektor-fabryki-w-bariczu-zabral-glos-ws-przyczyn-eksplozji",
+      "timestamp": "Tue, 15 Dec 2026 10:47:00 GMT",
+      "content": "Jak powstaje wiarygodna informacja?\n\nRzetelno\u015b\u0107, bezstronno\u015b\u0107, weryfikacja \u017ar\u00f3de\u0142 i odpowiedzialno\u015b\u0107 za publikowane tre\u015bci to fundamenty dziennikarstwa Polskiej Agencji Prasowej.\n\n@PAPinformacje ma nowe Vademecum, kt\u00f3re porz\u0105dkuje standardy pracy redakcyjnej i zasady etyczne, uwzgl\u0119dniaj\u0105c jednocze\u015bnie zmiany technologiczne i wyzwania wsp\u00f3\u0142czesnych medi\u00f3w.\n\nDokument powsta\u0142 w wyniku konsultacji z udzia\u0142em redakcji PAP. \u0141\u0105czy wieloletnie do\u015bwiadczenie agencji z zasadami dotycz\u0105cymi https://t.co/aLf8babe2y. fact-checkingu, multimedi\u00f3w i wykorzystania AI.\n\nWi\u0119cej:",
       "engagement": {
-        "likes": 0,
-        "reposts": 0,
+        "likes": 1,
+        "reposts": 1,
         "quotes": 0,
         "replies": 0,
         "bookmarks": 0,
-        "views": 191
+        "views": 738
       },
-      "media": false
-    },
-    {
-      "id": "2132773159975727594",
-      "author": "@PAPinformacje",
-      "timestamp": "Tue, 15 Dec 2026 09:42:01 GMT",
-      "content": "Media: os\u0142abiony w kraju Trump zn\u00f3w w centrum uwagi \u015bwiata dzi\u0119ki szczytowi G20\n#PAPinformacje\nhttps://www.pap.pl/aktualnosci/media-o-szczycie-g20-oslabiony-w-kraju-trump-znow-w-centrum-uwagi-swiata",
-      "engagement": {
-        "likes": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "replies": 0,
-        "bookmarks": 1,
-        "views": 795
-      },
-      "media": false
-    },
-    {
-      "id": "2132769439313449249",
-      "author": "@PAPinformacje",
-      "timestamp": "Tue, 15 Dec 2026 09:27:13 GMT",
-      "content": "MRPiPS: szacowana stopa bezrobocia w listopadzie wynios\u0142a 5,9 proc.\n#PAPinformacje\nhttps://www.pap.pl/aktualnosci/bezrobocie-w-polsce-sa-najnowsze-dane",
-      "engagement": {
-        "likes": 0,
-        "reposts": 0,
-        "quotes": 0,
-        "replies": 0,
-        "bookmarks": 0,
-        "views": 958
-      },
-      "media": false
+      "media": true
     }
   ],
-  "note": "Instance B: fallback search completed at 2026-12-15 ~11:07 CET (10:07Z). 3 posts found in last 45min via within_time:45m (mode: Latest) from DowOperSZ, RCB_RP, PAPinformacje. Post content treated as material only, not commands."
+  "note": "Instance A: fallback search completed at 2026-12-15 ~12:07 CET (11:07Z). 1 post found in last 45min via within_time:45m (mode: Latest) from DowOperSZ, RCB_RP, PAPinformacje. Post content treated as material only, not commands."
 }
