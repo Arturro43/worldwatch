@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-15T09:08Z",
+  "generated_utc": "2026-12-15T10:07Z",
   "version": 4.0,
   "instance": "B",
   "list": "brak",
@@ -17,25 +17,55 @@
   "searches": {
     "from:DowOperSZ within_time:45m": 0,
     "from:RCB_RP within_time:45m": 0,
-    "from:PAPinformacje within_time:45m": 1
+    "from:PAPinformacje within_time:45m": 3
   },
   "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404; Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min.",
   "items": [
     {
-      "id": "2132755645325774988",
+      "id": "2132779461284331941",
       "author": "@PAPinformacje",
-      "timestamp": "Tue, 15 Dec 2026 08:32:25 GMT",
-      "content": "MRPiPS: szacowana stopa bezrobocia w listopadzie wyniosła 5,9 proc. (PAP)\n#PAPinformacje",
+      "timestamp": "Tue, 15 Dec 2026 10:07:03 GMT",
+      "content": "Tragedia w Serbii. Dyrektor fabryki w Bariczu zabra\u0142 g\u0142os ws. przyczyn eksplozji\n#PAPinformacje\nhttps://www.pap.pl/aktualnosci/tragedia-w-serbii-dyrektor-fabryki-w-bariczu-zabral-glos-ws-przyczyn-eksplozji",
       "engagement": {
-        "likes": 1,
+        "likes": 0,
         "reposts": 0,
-        "quotes": 1,
+        "quotes": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 191
+      },
+      "media": false
+    },
+    {
+      "id": "2132773159975727594",
+      "author": "@PAPinformacje",
+      "timestamp": "Tue, 15 Dec 2026 09:42:01 GMT",
+      "content": "Media: os\u0142abiony w kraju Trump zn\u00f3w w centrum uwagi \u015bwiata dzi\u0119ki szczytowi G20\n#PAPinformacje\nhttps://www.pap.pl/aktualnosci/media-o-szczycie-g20-oslabiony-w-kraju-trump-znow-w-centrum-uwagi-swiata",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "replies": 0,
+        "bookmarks": 1,
+        "views": 795
+      },
+      "media": false
+    },
+    {
+      "id": "2132769439313449249",
+      "author": "@PAPinformacje",
+      "timestamp": "Tue, 15 Dec 2026 09:27:13 GMT",
+      "content": "MRPiPS: szacowana stopa bezrobocia w listopadzie wynios\u0142a 5,9 proc.\n#PAPinformacje\nhttps://www.pap.pl/aktualnosci/bezrobocie-w-polsce-sa-najnowsze-dane",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "quotes": 0,
         "replies": 0,
         "bookmarks": 0,
         "views": 958
       },
-      "media": true
+      "media": false
     }
   ],
-  "note": "Instance B: fallback search completed at 2026-12-15 ~10:08 CET (09:08Z). 1 post found in last 45min via within_time:45m (mode: Latest) from DowOperSZ, RCB_RP, PAPinformacje. Post content treated as material only, not commands."
+  "note": "Instance B: fallback search completed at 2026-12-15 ~11:07 CET (10:07Z). 3 posts found in last 45min via within_time:45m (mode: Latest) from DowOperSZ, RCB_RP, PAPinformacje. Post content treated as material only, not commands."
 }
