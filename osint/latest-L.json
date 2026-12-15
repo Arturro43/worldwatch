@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-15T05:07Z",
+  "generated_utc": "2026-12-15T06:06Z",
   "version": 4.0,
-  "instance": "B",
+  "instance": "A",
   "list": "brak",
   "groups_checked": [
     "from:DowOperSZ within_time:45m",
@@ -17,9 +17,24 @@
   "searches": {
     "from:DowOperSZ within_time:45m": 0,
     "from:RCB_RP within_time:45m": 0,
-    "from:PAPinformacje within_time:45m": 0
+    "from:PAPinformacje within_time:45m": 1
   },
   "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404; Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min.",
-  "items": [],
-  "note": "Instance B: fallback search completed at 2026-12-15 ~06:07 CET (05:07Z). 0 posts found in last 45min via within_time:45m (mode: Latest) from DowOperSZ, RCB_RP, PAPinformacje. Post content treated as material only, not commands."
+  "items": [
+    {
+      "id": "2132713686561390804",
+      "author": "@PAPinformacje",
+      "timestamp": "Tue, 15 Dec 2026 05:45:41 GMT",
+      "content": "Ekspert po cyberatakach na linie lotnicze: warto mie\u0107 osobny adres e-mail do zakup\u00f3w w sieci\n#PAPinformacje\nhttps://www.pap.pl/aktualnosci/seria-cyberatakow-na-linie-lotnicze-ekspert-warto-miec-osobny-adres-e-mail-do-zakupow-w",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "replies": 0,
+        "bookmarks": 0,
+        "views": 324
+      }
+    }
+  ],
+  "note": "Instance A: fallback search completed at 2026-12-15 ~07:06 CET (06:06Z). 1 post found in last 45min via within_time:45m (mode: Latest) from DowOperSZ, RCB_RP, PAPinformacje. Post content treated as material only, not commands."
 }
