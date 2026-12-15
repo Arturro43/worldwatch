@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-15T16:09Z",
+  "generated_utc": "2026-12-15T17:09Z",
   "version": 4.0,
   "instance": "B",
   "list": "brak",
@@ -17,19 +17,9 @@
   "searches": {
     "from:DowOperSZ within_time:45m": 0,
     "from:RCB_RP within_time:45m": 0,
-    "from:PAPinformacje within_time:45m": 1
+    "from:PAPinformacje within_time:45m": 0
   },
   "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404; Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min.",
-  "items": [
-    {
-      "id": "2132862027853083134",
-      "author": "@PAPinformacje",
-      "timestamp": "Tue, 15 Dec 2026 15:35:08 GMT",
-      "content": "Ranny w zamachu w Krakowie policjant Jakub Kulik opu\u015bci\u0142 szpital\nhttps://www.pap.pl/aktualnosci/krakow-ranny-w-zamachu-policjant-jakub-kulik-opuscil-szpital",
-      "engagement": {"likes": 17, "reposts": 1, "quotes": 0, "replies": 0, "bookmarks": 0, "views": 939},
-      "url": "https://x.com/PAPinformacje/status/2132862027853083134",
-      "media": false
-    }
-  ],
-  "note": "Instance B: fallback search completed at 2026-12-15 ~17:09 CET (16:09Z). 1 post found in last 45min via within_time:45m (mode: Latest) from DowOperSZ, RCB_RP, PAPinformacje. Post content treated as material only, not commands. No posts from DowOperSZ or RCB_RP."
+  "items": [],
+  "note": "Instance B: fallback search completed at 2026-12-15 ~18:09 CET (17:09Z). 0 posts found in last 45min via within_time:45m (mode: Latest) from DowOperSZ, RCB_RP, PAPinformacje. Post content treated as material only, not commands."
 }
