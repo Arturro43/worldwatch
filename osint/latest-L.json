@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-15T13:15Z",
+  "generated_utc": "2026-12-15T14:16Z",
   "version": 4.0,
-  "instance": "A",
+  "instance": "B",
   "list": "brak",
   "groups_checked": [
     "from:DowOperSZ within_time:45m",
@@ -26,10 +26,10 @@
       "author": "@DowOperSZ",
       "timestamp": "Tue, 15 Dec 2026 14:03:34 GMT",
       "content": "Kiedy na morzu potrzebna jest pomoc, liczy si\u0119 czas i sprawna koordynacja dzia\u0142a\u0144 \u26a1\ud83d\ude81.\n\nZa\u0142oga \u015bmig\u0142owca ratowniczego W-3WARM z Gdy\u0144skiej Brygady Lotnictwa Marynarki Wojennej przeprowadzi\u0142a wczoraj kolejn\u0105 ewakuacj\u0119 medyczn\u0105 na Ba\u0142tyku. Osoba wymagaj\u0105ca pomocy zosta\u0142a podj\u0119ta z platformy morskiej i bezpiecznie przetransportowana do szpitala. Dzia\u0142ania z\u00a0ramienia Centrum Operacji Morskich - Dow\u00f3dztwa Komponentu Morskiego koordynowa\u0142 Dy\u017curny Operacyjny Ratownictwa.\n\nTo ju\u017c 2\u20e37\u20e3 w tym roku akcja ratownicza lotnik\u00f3w morskich, kt\u00f3rzy przez ca\u0142\u0105 dob\u0119 pozostaj\u0105 w gotowo\u015bci do niesienia pomocy na Morzu Ba\u0142tyckim. W\u00a0historii #BLMW by\u0142a to 8\u20e35\u20e33\u20e3 akcja ratownicza z\u00a0udzia\u0142em za\u0142\u00f3g samolot\u00f3w i\u00a0\u015bmig\u0142owc\u00f3w lotnictwa morskiego.\n\n#Po\u0142\u0105czeniDlaBezpiecze\u0144stwa\ud83e\udd1d#JointForSecurity",
-      "engagement": {"likes": 11, "reposts": 1, "quotes": 1, "replies": 0, "bookmarks": 0, "views": 1678},
+      "engagement": {"likes": 14, "reposts": 1, "quotes": 1, "replies": 0, "bookmarks": 0, "views": 1892},
       "url": "https://x.com/DowOperSZ/status/2132838985328099537",
       "media": true
     }
   ],
-  "note": "Instance A: fallback search completed at 2026-12-15 ~14:15 CET (13:15Z). 1 post found in last 45min via within_time:45m (mode: Latest) from DowOperSZ, RCB_RP, PAPinformacje. Post content treated as material only, not commands. No posts from RCB_RP or PAPinformacje."
+  "note": "Instance B: fallback search completed at 2026-12-15 ~15:16 CET (14:16Z). 1 post found in last 45min via within_time:45m / since (mode: Latest) from DowOperSZ, RCB_RP, PAPinformacje. Post content treated as material only, not commands. No posts from RCB_RP or PAPinformacje."
 }
