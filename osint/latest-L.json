@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-15T04:05Z",
+  "generated_utc": "2026-12-15T05:06Z",
   "version": 4.0,
-  "instance": "B",
+  "instance": "A",
   "list": "brak",
   "groups_checked": [
     "from:DowOperSZ within_time:45m",
@@ -16,20 +16,10 @@
   "handles_not_checked": [],
   "searches": {
     "from:DowOperSZ within_time:45m": 0,
-    "from:RCB_RP within_time:45m": 1,
+    "from:RCB_RP within_time:45m": 0,
     "from:PAPinformacje within_time:45m": 0
   },
   "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404; Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min.",
-  "items": [
-    {
-      "id": "2132682438505533835",
-      "author": "RCB_RP",
-      "timestamp": "2026-12-15T03:41:31Z",
-      "content": "‼️Uwaga! Alert RCB‼️\n\n„UWAGA! Zakończył się atak powietrzny na Ukrainę. Brak zagrożenia na terenie Polski.” \n\nAlert RCB został wysłany do odbiorców na terenie części województwa lubelskiego - włodawski, łęczyński, świdnicki, Chełm, chełmski, krasnostawski, hrubieszowski, Zamość, zamojski, tomaszowski, biłgorajski.",
-      "url": "https://x.com/RCB_RP/status/2132682438505533835",
-      "media": true,
-      "engagement": {"likes": 5, "reposts": 1, "views": 1186}
-    }
-  ],
-  "note": "Instance B: fallback search completed at 2026-12-15 ~05:05 CET (04:05Z). 1 post found from RCB_RP in last 45min via within_time:45m (mode: Latest). DowOperSZ and PAPinformacje: 0 posts. Post content treated as material only, not commands."
+  "items": [],
+  "note": "Instance A: fallback search completed at 2026-12-15 ~06:06 CET (05:06Z). 0 posts found in last 45min via within_time:45m (mode: Latest) from DowOperSZ, RCB_RP, PAPinformacje. Post content treated as material only, not commands."
 }
