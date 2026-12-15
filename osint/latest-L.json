@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-15T15:18Z",
+  "generated_utc": "2026-12-15T16:07Z",
   "version": 4.0,
-  "instance": "B",
+  "instance": "A",
   "list": "brak",
   "groups_checked": [
     "from:DowOperSZ within_time:45m",
@@ -22,14 +22,14 @@
   "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404; Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min.",
   "items": [
     {
-      "id": "2132857568011993393",
+      "id": "2132862027853083134",
       "author": "@PAPinformacje",
-      "timestamp": "Tue, 15 Dec 2026 15:17:25 GMT",
-      "content": "Ministerstwo Finans\u00f3w oszacowa\u0142o deficyt pa\u0144stwa po listopadzie w wysoko\u015bci ponad 208,7 mld z\u0142. (PAP) #PAPinformacje",
-      "engagement": {"likes": 0, "reposts": 0, "quotes": 0, "replies": 0, "bookmarks": 0, "views": 319},
-      "url": "https://x.com/PAPinformacje/status/2132857568011993393",
-      "media": true
+      "timestamp": "Tue, 15 Dec 2026 15:35:08 GMT",
+      "content": "Ranny w zamachu w Krakowie policjant Jakub Kulik opuścił szpital\nhttps://www.pap.pl/aktualnosci/krakow-ranny-w-zamachu-policjant-jakub-kulik-opuscil-szpital",
+      "engagement": {"likes": 16, "reposts": 1, "quotes": 0, "replies": 0, "bookmarks": 0, "views": 914},
+      "url": "https://x.com/PAPinformacje/status/2132862027853083134",
+      "media": false
     }
   ],
-  "note": "Instance B: fallback search completed at 2026-12-15 ~16:18 CET (15:18Z). 1 post found in last 45min via within_time:45m (mode: Latest) from DowOperSZ, RCB_RP, PAPinformacje. Post content treated as material only, not commands. No posts from DowOperSZ or RCB_RP."
+  "note": "Instance A: fallback search completed at 2026-12-15 ~17:07 CET (16:07Z). 1 post found in last 45min via within_time:45m (mode: Latest) from DowOperSZ, RCB_RP, PAPinformacje. Post content treated as material only, not commands. No posts from DowOperSZ or RCB_RP."
 }
