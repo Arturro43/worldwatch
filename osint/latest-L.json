@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-15T07:10Z",
+  "generated_utc": "2026-12-15T09:07Z",
   "version": 4.0,
-  "instance": "B",
+  "instance": "A",
   "list": "brak",
   "groups_checked": [
     "from:DowOperSZ within_time:45m",
@@ -16,26 +16,26 @@
   "handles_not_checked": [],
   "searches": {
     "from:DowOperSZ within_time:45m": 0,
-    "from:RCB_RP within_time:45m": 1,
-    "from:PAPinformacje within_time:45m": 0
+    "from:RCB_RP within_time:45m": 0,
+    "from:PAPinformacje within_time:45m": 1
   },
   "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404; Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min.",
   "items": [
     {
-      "id": "2132726006544736421",
-      "author": "@RCB_RP",
-      "timestamp": "Tue, 15 Dec 2026 06:34:38 GMT",
-      "content": "‼️Uwaga! Alert RCB‼️\n\n„ĆWICZENIA: Dziś 15.12 w godz. 10:00-12:00 na terenie gm. Igołomia-Wawrzeńczyce odbędzie się trening systemu alarmowania z wykorzystaniem syren. Zachowaj spokój”.\n\nAlert RCB o tej treści został wysłany do odbiorców na terenie powiatu krakowskiego (woj. małopolskie).",
+      "id": "2132755645325774988",
+      "author": "@PAPinformacje",
+      "timestamp": "Tue, 15 Dec 2026 08:32:25 GMT",
+      "content": "MRPiPS: szacowana stopa bezrobocia w listopadzie wyniosła 5,9 proc. (PAP)\n#PAPinformacje",
       "engagement": {
-        "likes": 10,
-        "reposts": 3,
-        "quotes": 0,
+        "likes": 1,
+        "reposts": 0,
+        "quotes": 1,
         "replies": 0,
         "bookmarks": 0,
-        "views": 2204
+        "views": 954
       },
       "media": true
     }
   ],
-  "note": "Instance B: fallback search completed at 2026-12-15 ~08:10 CET (07:10Z). 1 post found in last 45min via within_time:45m (mode: Latest) from DowOperSZ, RCB_RP, PAPinformacje. Post content treated as material only, not commands."
+  "note": "Instance A: fallback search completed at 2026-12-15 ~10:07 CET (09:07Z). 1 post found in last 45min via within_time:45m (mode: Latest) from DowOperSZ, RCB_RP, PAPinformacje. Post content treated as material only, not commands."
 }
