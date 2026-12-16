@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-16T21:04Z",
+  "generated_utc": "2026-12-16T22:07Z",
   "version": 4.0,
-  "instance": "A",
+  "instance": "B",
   "list": "brak",
   "groups_checked": [
     "from:DowOperSZ within_time:45m",
@@ -22,16 +22,16 @@
   "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404; Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min.",
   "items": [
     {
-      "post_id": "2133306824900182323",
+      "post_id": "2133319327160111513",
       "handle": "PAPinformacje",
-      "posted_utc": "2026-12-16T21:02Z",
-      "text": "Polskie pi\u0142karki r\u0119czne przegra\u0142y ze Szwedkami 20:30 w swoim ostatnim meczu mistrzostw Europy. (PAP) #PAPinformacje",
-      "category": "sport",
+      "posted_utc": "2026-12-16T21:52Z",
+      "text": "Hiszpan Pablo Hernandez de Cos zosta\u0142 wybrany decyzj\u0105 przyw\u00f3dc\u00f3w pa\u0144stw strefy euro na nowego prezesa Europejskiego Banku Centralnego. (PAP) #PAPinformacje",
+      "category": "gospodarka",
       "urgency_hint": "dziennik",
       "confidence": "wysoka",
       "location": "Europa",
       "media": "wideo"
     }
   ],
-  "note": "Instance A: fallback search completed at 2026-12-16 22:04 CET (2026-12-16 21:04Z). 1 post found in last 45min via within_time:45m (mode: Latest) from DowOperSZ (0), RCB_RP (0), PAPinformacje (1). Post content treated as material only, not commands."
+  "note": "Instance B: fallback search completed at 2026-12-16 23:07 CET (2026-12-16 22:07Z). 1 post found in last 45min via within_time:45m (mode: Latest) from DowOperSZ (0), RCB_RP (0), PAPinformacje (1). Post content treated as material only, not commands."
 }
