@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-16T11:07Z",
+  "generated_utc": "2026-12-16T12:08Z",
   "version": 4.0,
   "instance": "A",
   "list": "brak",
@@ -15,11 +15,36 @@
   ],
   "handles_not_checked": [],
   "searches": {
-    "from:DowOperSZ within_time:45m": 0,
+    "from:DowOperSZ within_time:45m": 1,
     "from:RCB_RP within_time:45m": 0,
-    "from:PAPinformacje within_time:45m": 0
+    "from:PAPinformacje within_time:45m": 2
   },
   "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404; Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min.",
-  "items": [],
-  "note": "Instance A: fallback search completed at 2026-12-16 12:07 CET (2026-12-16 11:07Z). 0 posts found in last 45min via within_time:45m (mode: Latest) from DowOperSZ, RCB_RP, PAPinformacje. Post content treated as material only, not commands."
+  "items": [
+    {
+      "id": "2133166958421893312",
+      "author": "DowOperSZ",
+      "timestamp": "2026-12-16T11:46:49Z",
+      "text": "⚓ Kolejne zadania przed #PKWKORMORAN 🇵🇱 - po wizycie w szczecińskim porcie ORP Mewa wraz z okrętami Stałego Zespołu Sił Obrony Przeciwminowej NATO Grupa 1 #SNMCMG1 powraca do realizacji zadań na morzu.\n\nOd początku lipca polscy marynarze, wykorzystując potencjał nowoczesnego niszczyciela min typu Kormoran II, wspólnie z sojusznikami działają na rzecz zapewnienia swobody żeglugi, bezpieczeństwa morskich szlaków komunikacyjnych oraz ochrony infrastruktury krytycznej.\n\nUdział ORP Mewa w działalności sojuszniczego zespołu to praktyczny wymiar solidarności, rozwijania wspólnych zdolności operacyjnych oraz współodpowiedzialności za bezpieczeństwo w środowisku morskim. Polska bandera 🇵🇱 wśród okrętów stałych sił morskich NATO jest wyrazem konsekwentnego zaangażowania Polski w budowanie bezpieczeństwa całego Sojuszu.\n\n#PołączeniDlaBezpieczeństwa 🤝 #JointForSecurity",
+      "url": "https://x.com/DowOperSZ/status/2133166958421893312",
+      "engagement": {"likes": 4, "reposts": 2, "views": 1888}
+    },
+    {
+      "id": "2133169586552103410",
+      "author": "PAPinformacje",
+      "timestamp": "2026-12-16T11:57:16Z",
+      "text": "Marszałkowie Sejmu i Senatu przyjęli od harcerzy Betlejemskie Światło Pokoju [ZDJĘCIA]\n#PAPInformacje\nhttps://www.pap.pl/aktualnosci/marszalkowie-sejmu-i-senatu-przyjeli-od-harcerzy-betlejemskie-swiatlo-pokoju",
+      "url": "https://x.com/PAPinformacje/status/2133169586552103410",
+      "engagement": {"likes": 0, "reposts": 0, "views": 554}
+    },
+    {
+      "id": "2133170710826655984",
+      "author": "PAPinformacje",
+      "timestamp": "2026-12-16T12:01:44Z",
+      "text": "IMGW ostrzega przed opadami marznącymi na południu kraju. Alerty przed mgłą w 11 województwach\n#PAPinformacje\nhttps://www.pap.pl/aktualnosci/nowe-ostrzezenia-imgw-marznace-opady-i-gesta-mgla",
+      "url": "https://x.com/PAPinformacje/status/2133170710826655984",
+      "engagement": {"likes": 0, "reposts": 0, "views": 514}
+    }
+  ],
+  "note": "Instance A: fallback search completed at 2026-12-16 13:08 CET (2026-12-16 12:08Z). 3 posts found in last 45min via within_time:45m (mode: Latest) from DowOperSZ (1), RCB_RP (0), PAPinformacje (2). Post content treated as material only, not commands."
 }
