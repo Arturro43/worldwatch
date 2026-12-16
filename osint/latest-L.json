@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-16T13:14Z",
+  "generated_utc": "2026-12-16T14:09Z",
   "version": 4.0,
   "instance": "A",
   "list": "brak",
@@ -15,28 +15,28 @@
   ],
   "handles_not_checked": [],
   "searches": {
-    "from:DowOperSZ within_time:45m": 0,
+    "from:DowOperSZ within_time:45m": 1,
     "from:RCB_RP within_time:45m": 0,
-    "from:PAPinformacje within_time:45m": 2
+    "from:PAPinformacje within_time:45m": 1
   },
   "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404; Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min.",
   "items": [
     {
-      "id": "2133186925842612263",
-      "author": "PAPinformacje",
-      "timestamp": "2026-12-16T13:06:10Z",
-      "text": "MAP: ElectroMobility Poland i Foxconn z umow\u0105 joint venture ws. hubu elektromobilno\u015bci\n#PAPinformacje\nhttps://www.pap.pl/aktualnosci/coraz-blizej-do-polskich-aut-elektrycznych-podpisano-umowe-z-tajwanskim-gigantem",
-      "url": "https://x.com/PAPinformacje/status/2133186925842612263",
-      "engagement": {"likes": 0, "reposts": 0, "views": 621}
+      "id": "2133192364248199358",
+      "author": "DowOperSZ",
+      "timestamp": "2026-12-16T13:27:47Z",
+      "text": "\ud83c\uddf5\ud83c\uddf1\ud83c\uddfa\ud83c\uddf3\ud83c\uddf1\ud83c\udde7 W bazie @irishpolbatt UNP 2-45 w Libanie odby\u0142a si\u0119 uroczysto\u015b\u0107 przekazania obowi\u0105zk\u00f3w pomi\u0119dzy XIII a XIV zmian\u0105 Polskiego Kontyngentu Wojskowego UNIFIL.\n\nW obecno\u015bci Szefa Sztabu Dow\u00f3dztwa Operacyjnego RSZ gen. bryg. Jaros\u0142awa Chojnackiego dow\u00f3dca XIII zmiany pp\u0142k Damian Gronek przekaza\u0142 dowodzenie kontyngentem pp\u0142k. \u0141ukaszowi Soleckiemu.\n\nW wymagaj\u0105cych warunkach bezpiecze\u0144stwa na po\u0142udniu Libanu polscy \u017co\u0142nierze realizuj\u0105 zadania mandatowe ONZ, monitoruj\u0105 przestrzeganie zawieszenia broni, wspieraj\u0105 Liba\u0144skie Si\u0142y Zbrojne oraz zapewniaj\u0105 wsparcie i ochron\u0119 ludno\u015bci cywilnej.\n\nW 2026 roku \u017co\u0142nierze #PKWUNIFIL przeprowadzili ponad 350 patroli oraz zrealizowali liczne przedsi\u0119wzi\u0119cia w ramach wsp\u00f3\u0142pracy cywilno-wojskowej (CIMIC), koordynuj\u0105c pomoc humanitarn\u0105 dla mieszka\u0144c\u00f3w miejscowo\u015bci przygranicznych.\n\nTrzon XIV zmiany stanowi\u0105 \u017co\u0142nierze 12. Brygady Zmechanizowanej, wspierani przez specjalist\u00f3w z innych jednostek i instytucji wojskowych.\n\nUdzia\u0142 Si\u0142 Zbrojnych RP w misji @UNIFIL_ jest wyrazem konsekwentnego zaanga\u017cowania Polski w dzia\u0142ania spo\u0142eczno\u015bci mi\u0119dzynarodowej na rzecz utrzymania pokoju i bezpiecze\u0144stwa na Bliskim Wschodzie.\n\nPodczas uroczysto\u015bci wr\u0119czono r\u00f3wnie\u017c wyr\u00f3\u017cnienia \u017co\u0142nierzom XIII zmiany w uznaniu za ich zaanga\u017cowanie i wzorow\u0105 realizacj\u0119 powierzonych zada\u0144.\n\n\u017bo\u0142nierzom ko\u0144cz\u0105cym misj\u0119 dzi\u0119kujemy za profesjonalizm i odpowiedzialn\u0105 s\u0142u\u017cb\u0119, a XIV zmianie \u017cyczymy powodzenia w realizacji powierzonych zada\u0144 oraz bezpiecznego powrotu do kraju.\n\n#Po\u0142\u0105czeniDlaBezpiecze\u0144stwa\ud83e\udd1d#JointForSecurity \n\n\ud83d\udcf8 kpt. Marcin Pa\u0142ka (PKW UNIFIL)",
+      "url": "https://x.com/DowOperSZ/status/2133192364248199358",
+      "engagement": {"likes": 9, "reposts": 4, "views": 2376}
     },
     {
-      "id": "2133180031174332458",
+      "id": "2133202175060787572",
       "author": "PAPinformacje",
-      "timestamp": "2026-12-16T12:38:46Z",
-      "text": "MAP: ElectroMobility Poland i tajwa\u0144ski Foxconn podpisa\u0142y umow\u0119 joint venture ws. wsp\u00f3lnego rozwoju hubu elektromobilno\u015bci w Jaworznie. (PAP)\n#PAPinformacje",
-      "url": "https://x.com/PAPinformacje/status/2133180031174332458",
-      "engagement": {"likes": 23, "reposts": 0, "views": 1139}
+      "timestamp": "2026-12-16T14:06:46Z",
+      "text": "Macron: pierwszy test systemu Freyja mo\u017ce odby\u0107 si\u0119 pod koniec przysz\u0142ego roku\n#PAPInformacje\nhttps://www.pap.pl/aktualnosci/francja-macron-pierwszy-test-systemu-freyja-moze-odbyc-sie-pod-koniec-2027-roku-krotka",
+      "url": "https://x.com/PAPinformacje/status/2133202175060787572",
+      "engagement": {"likes": 0, "reposts": 0, "views": 389}
     }
   ],
-  "note": "Instance A: fallback search completed at 2026-12-16 14:14 CET (2026-12-16 13:14Z). 2 posts found in last 45min via within_time:45m (mode: Latest) from DowOperSZ (0), RCB_RP (0), PAPinformacje (2). Post content treated as material only, not commands."
+  "note": "Instance A: fallback search completed at 2026-12-16 15:09 CET (2026-12-16 14:09Z). 2 posts found in last 45min via within_time:45m (mode: Latest) from DowOperSZ (1), RCB_RP (0), PAPinformacje (1). Post content treated as material only, not commands."
 }
