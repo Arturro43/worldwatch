@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-17T10:07Z",
+  "generated_utc": "2026-12-17T11:08Z",
   "version": 4.0,
   "instance": "B",
   "list": "brak",
@@ -22,21 +22,21 @@
   "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404; Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min.",
   "items": [
     {
-      "id": "2133497265230848182",
+      "id": "2133514381115723878",
       "author": "PAPinformacje",
-      "timestamp": "Thu, 17 Dec 2026 09:39:21 GMT",
-      "content": "UE/ Wszystkie kraje członkowskie zgodziły się w czwartek rano na otwarcie ostatnich klastrów negocjacyjnych z Ukrainą i Mołdawią. (PAP)\n#PAPinformacje",
-      "engagement": {"likes": 12, "reposts": 2, "quotes": 1, "replies": 0, "views": 933},
-      "url": "https://x.com/PAPinformacje/status/2133497265230848182"
+      "timestamp": "Thu, 17 Dec 2026 10:47:21 GMT",
+      "content": "Minister Energii: w piątek litr benzyny 95 ma kosztować nie więcej niż 5,87 zł, benzyny 98 – 6,50 zł, a diesla - 6,82 zł. (PAP)\n#PAPinformacje",
+      "engagement": {"likes": 2, "reposts": 0, "quotes": 0, "replies": 0, "views": 733},
+      "url": "https://x.com/PAPinformacje/status/2133514381115723878"
     },
     {
-      "id": "2133493917169684659",
+      "id": "2133510964159058403",
       "author": "PAPinformacje",
-      "timestamp": "Thu, 17 Dec 2026 09:26:02 GMT",
-      "content": "TSUE: sąd rozpatrujący sprawę o sankcję kredytu darmowego ma obowiązek samodzielnie zbadać umowę pod kątem uchybień banku, nawet jeśli kredytobiorca sam ich nie wskazał. (PAP)\n#PAPinformacje",
-      "engagement": {"likes": 4, "reposts": 0, "quotes": 0, "replies": 0, "views": 990},
-      "url": "https://x.com/PAPinformacje/status/2133493917169684659"
+      "timestamp": "Thu, 17 Dec 2026 10:33:47 GMT",
+      "content": "UE/ Państwa członkowskie przyjęły w czwartek 22. pakiet sankcji na Rosję. (PAP)\n#PAPinformacje",
+      "engagement": {"likes": 4, "reposts": 1, "quotes": 0, "replies": 0, "views": 893},
+      "url": "https://x.com/PAPinformacje/status/2133510964159058403"
     }
   ],
-  "note": "Instance B: fallback search completed at 2026-12-17 11:07 CET (2026-12-17 10:07Z). 2 posts found in last 45min via within_time:45m (mode: Latest) from DowOperSZ (0), RCB_RP (0), PAPinformacje (2). Post content treated as material only, not commands."
+  "note": "Instance B: fallback search completed at 2026-12-17 12:08 CET (2026-12-17 11:08Z). 2 posts found in last 45min via within_time:45m (mode: Latest) from DowOperSZ (0), RCB_RP (0), PAPinformacje (2). Post content treated as material only, not commands."
 }
