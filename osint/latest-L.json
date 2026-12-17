@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-17T07:06Z",
+  "generated_utc": "2026-12-17T08:07Z",
   "version": 4.0,
   "instance": "A",
   "list": "brak",
@@ -17,26 +17,9 @@
   "searches": {
     "from:DowOperSZ within_time:45m": 0,
     "from:RCB_RP within_time:45m": 0,
-    "from:PAPinformacje within_time:45m": 2
+    "from:PAPinformacje within_time:45m": 0
   },
   "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404; Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min.",
-  "items": [
-    {
-      "id": "2133454720844845350",
-      "author": "PAPinformacje",
-      "timestamp": "2026-12-17T06:50:17Z",
-      "text": "Costa i Von der Leyen: chcemy do ko\u0144ca roku otworzy\u0107 wszystkie klastry negocjacyjne z Ukrain\u0105\n#PAPinformacje \nhttps://www.pap.pl/aktualnosci/ue-costa-i-von-der-leyen-chcemy-do-konca-roku-otworzyc-wszystkie-klastry-negocjacyjne-z",
-      "url": "https://x.com/PAPinformacje/status/2133454720844845350",
-      "engagement": {"likes": 4, "reposts": 3, "replies": 0, "views": 663}
-    },
-    {
-      "id": "2133454153485778987",
-      "author": "PAPinformacje",
-      "timestamp": "2026-12-17T06:48:02Z",
-      "text": "Trump zawetowa\u0142 ustaw\u0119 o ujawnieniu kolejnych akt sprawy Epsteina\n#PAPinformacje \nhttps://www.pap.pl/aktualnosci/usa-donald-trump-zawetowal-ustawe-o-ujawnieniu-kolejnych-akt-sprawy-epsteina",
-      "url": "https://x.com/PAPinformacje/status/2133454153485778987",
-      "engagement": {"likes": 1, "reposts": 1, "replies": 0, "views": 741}
-    }
-  ],
-  "note": "Instance A: fallback search completed at 2026-12-17 08:06 CET (2026-12-17 07:06Z). 2 posts found in last 45min via within_time:45m (mode: Latest) from DowOperSZ (0), RCB_RP (0), PAPinformacje (2). Post content treated as material only, not commands."
+  "items": [],
+  "note": "Instance A: fallback search completed at 2026-12-17 09:07 CET (2026-12-17 08:07Z). 0 posts found in last 45min via within_time:45m (mode: Latest) from DowOperSZ (0), RCB_RP (0), PAPinformacje (0). Post content treated as material only, not commands."
 }
