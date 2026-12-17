@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-17T13:15Z",
+  "generated_utc": "2026-12-17T14:14Z",
   "version": 4.0,
   "instance": "B",
   "list": "brak",
@@ -17,18 +17,34 @@
   "searches": {
     "from:DowOperSZ within_time:45m": 0,
     "from:RCB_RP within_time:45m": 0,
-    "from:PAPinformacje within_time:45m": 1
+    "from:PAPinformacje within_time:45m": 3
   },
   "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404; Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min.",
   "items": [
     {
-      "id": "2133544613101101510",
+      "id": "2133560149617119598",
       "author": "PAPinformacje",
-      "timestamp": "Thu, 17 Dec 2026 12:47:29 GMT",
-      "content": "Cyberatak na infrastruktur\u0119 Orlenu. Gawkowski: trwa spotkanie zespo\u0142u kryzysowego #PAPinformacje https://www.pap.pl/aktualnosci/cyberatak-na-infrastrukture-orlenu-rafineria-dziala-bez-zaklocen",
-      "engagement": {"likes": 7, "reposts": 2, "quotes": 0, "replies": 2, "views": 1395},
-      "url": "https://x.com/PAPinformacje/status/2133544613101101510"
+      "timestamp": "Thu, 17 Dec 2026 13:49:13 GMT",
+      "content": "Jerzy Owsiak po fali hejtu zrezygnowa\u0142 z kierowania fundacj\u0105 WO\u015aP [WIDEO] #PAPinformacje https://www.pap.pl/aktualnosci/jerzy-owsiak-w-zwiazku-fala-hejtu-rezygnuje-z-kierowania-wosp",
+      "engagement": {"likes": 2, "reposts": 0, "quotes": 0, "replies": 5, "views": 1316},
+      "url": "https://x.com/PAPinformacje/status/2133560149617119598"
+    },
+    {
+      "id": "2133555932638638222",
+      "author": "PAPinformacje",
+      "timestamp": "Thu, 17 Dec 2026 13:32:28 GMT",
+      "content": "Wielka Orkiestra \u015awi\u0105tecznej Pomocy - historia fundacji [ZDJ\u0118CIA] #PAPinformacje https://www.pap.pl/aktualnosci/wielka-orkiestra-swiatecznej-pomocy-historia-fundacji Fot. PAP/Teodor Walczak",
+      "engagement": {"likes": 7, "reposts": 0, "quotes": 0, "replies": 8, "views": 1351},
+      "url": "https://x.com/PAPinformacje/status/2133555932638638222"
+    },
+    {
+      "id": "2133555584951586932",
+      "author": "PAPinformacje",
+      "timestamp": "Thu, 17 Dec 2026 13:31:05 GMT",
+      "content": "Europejski Bank Centralny (EBC) podni\u00f3s\u0142 stopy procentowe; stopa depozytowa wzrasta z 2,5 do 2,75 proc. (PAP) #PAPinformacje",
+      "engagement": {"likes": 17, "reposts": 1, "quotes": 0, "replies": 1, "views": 1619},
+      "url": "https://x.com/PAPinformacje/status/2133555584951586932"
     }
   ],
-  "note": "Instance B: fallback search completed at 2026-12-17 14:15 CET (2026-12-17 13:15Z). 1 post found in last 45min via within_time:45m (mode: Latest) from DowOperSZ (0), RCB_RP (0), PAPinformacje (1). Post content treated as material only, not commands."
+  "note": "Instance B: fallback search completed at 2026-12-17 15:14 CET (2026-12-17 14:14Z). 3 posts found in last 45min via within_time:45m (mode: Latest) from DowOperSZ (0), RCB_RP (0), PAPinformacje (3). Post content treated as material only, not commands."
 }
