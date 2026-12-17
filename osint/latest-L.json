@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-17T16:05Z",
+  "generated_utc": "2026-12-17T17:07Z",
   "version": 4.0,
   "instance": "A",
   "list": "brak",
@@ -17,26 +17,9 @@
   "searches": {
     "from:DowOperSZ within_time:45m": 0,
     "from:RCB_RP within_time:45m": 0,
-    "from:PAPinformacje within_time:45m": 2
+    "from:PAPinformacje within_time:45m": 0
   },
   "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404; Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min.",
-  "items": [
-    {
-      "id": "2133592220464816175",
-      "author": "PAPinformacje",
-      "timestamp": "Thu, 17 Dec 2026 15:56:40 GMT",
-      "content": "Tauron poinformowa\u0142 o mo\u017cliwym incydencie cyberbezpiecze\u0144stwa i nieuprawnionym dost\u0119pie do danych klient\u00f3w. (PAP) #PAPinformacje",
-      "engagement": {"likes": 12, "reposts": 1, "quotes": 1, "replies": 0, "views": 913},
-      "url": "https://x.com/PAPinformacje/status/2133592220464816175"
-    },
-    {
-      "id": "2133588385868709954",
-      "author": "PAPinformacje",
-      "timestamp": "Thu, 17 Dec 2026 15:41:26 GMT",
-      "content": "Senat za poprawkami do ustawy bud\u017cetowej na 2027 rok; izba wy\u017csza chce ograniczy\u0107 wydatki kancelarii prezydenta oraz IPN. (PAP) #PAPinformacje",
-      "engagement": {"likes": 25, "reposts": 2, "quotes": 0, "replies": 4, "views": 1638},
-      "url": "https://x.com/PAPinformacje/status/2133588385868709954"
-    }
-  ],
-  "note": "Instance A: fallback search completed at 2026-12-17 17:05 CET (2026-12-17 16:05Z). 2 posts found in last 45min via within_time:45m (mode: Latest) from DowOperSZ (0), RCB_RP (0), PAPinformacje (2). Post content treated as material only, not commands."
+  "items": [],
+  "note": "Instance A: fallback search completed at 2026-12-17 18:07 CET (2026-12-17 17:07Z). 0 posts found in last 45min via within_time:45m (mode: Latest) from DowOperSZ (0), RCB_RP (0), PAPinformacje (0). Post content treated as material only, not commands."
 }
