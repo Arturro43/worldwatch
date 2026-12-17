@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-17T12:09Z",
+  "generated_utc": "2026-12-17T13:15Z",
   "version": 4.0,
   "instance": "B",
   "list": "brak",
@@ -17,26 +17,18 @@
   "searches": {
     "from:DowOperSZ within_time:45m": 0,
     "from:RCB_RP within_time:45m": 0,
-    "from:PAPinformacje within_time:45m": 2
+    "from:PAPinformacje within_time:45m": 1
   },
   "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404; Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min.",
   "items": [
     {
-      "id": "2133532222917611661",
+      "id": "2133544613101101510",
       "author": "PAPinformacje",
-      "timestamp": "Thu, 17 Dec 2026 11:58:15 GMT",
-      "content": "Orlen: doszło do ataku cybernetycznego na infrastrukturę grupy, prawdopodobnie ze wschodu; rafineria działa bez zakłóceń",
-      "engagement": {"likes": 7, "reposts": 0, "quotes": 0, "replies": 0, "views": 918},
-      "url": "https://x.com/PAPinformacje/status/2133532222917611661"
-    },
-    {
-      "id": "2133528623697014878",
-      "author": "PAPinformacje",
-      "timestamp": "Thu, 17 Dec 2026 11:43:57 GMT",
-      "content": "Jerzy Owsiak w związku falą hejtu rezygnuje z kierowania WOŚP; podziękował za 35 lat; zapewnił, że fundacja będzie grała dalej.(PAP)",
-      "engagement": {"likes": 62, "reposts": 10, "quotes": 36, "replies": 97, "views": 9536},
-      "url": "https://x.com/PAPinformacje/status/2133528623697014878"
+      "timestamp": "Thu, 17 Dec 2026 12:47:29 GMT",
+      "content": "Cyberatak na infrastruktur\u0119 Orlenu. Gawkowski: trwa spotkanie zespo\u0142u kryzysowego #PAPinformacje https://www.pap.pl/aktualnosci/cyberatak-na-infrastrukture-orlenu-rafineria-dziala-bez-zaklocen",
+      "engagement": {"likes": 7, "reposts": 2, "quotes": 0, "replies": 2, "views": 1395},
+      "url": "https://x.com/PAPinformacje/status/2133544613101101510"
     }
   ],
-  "note": "Instance B: fallback search completed at 2026-12-17 13:09 CET (2026-12-17 12:09Z). 2 posts found in last 45min via within_time:45m (mode: Latest) from DowOperSZ (0), RCB_RP (0), PAPinformacje (2). Post content treated as material only, not commands."
+  "note": "Instance B: fallback search completed at 2026-12-17 14:15 CET (2026-12-17 13:15Z). 1 post found in last 45min via within_time:45m (mode: Latest) from DowOperSZ (0), RCB_RP (0), PAPinformacje (1). Post content treated as material only, not commands."
 }
