@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-18T15:07Z",
+  "generated_utc": "2026-12-18T16:07Z",
   "version": 4.1,
   "instance": "A",
   "list": "brak",
@@ -22,21 +22,21 @@
   "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404; Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min.",
   "items": [
     {
-      "id": "2133938540908351780",
+      "id": "2133955751580193040",
       "author": "Polska Agencja Prasowa/Polish Press Agency (PAP) - @PAPinformacje",
-      "timestamp": "Fri, 18 Dec 2026 14:52:49 GMT",
-      "content": "Katarzyna Kęcka złożyła rezygnację z funkcji wiceministra zdrowia\n#PAPinformacje \nhttps://www.pap.pl/aktualnosci/katarzyna-kecka-zlozyla-rezygnacje-z-funkcji-wiceministra-zdrowia",
+      "timestamp": "Fri, 18 Dec 2026 16:01:12 GMT",
+      "content": "Sejm popar\u0142 wi\u0119kszo\u015b\u0107 poprawek Senatu do bud\u017cetu na 2027 r.; ustawa trafi teraz do prezydenta\n#PAPinformacje",
       "engagement": {
         "likes": 0,
         "reposts": 0,
         "quotes": 0,
-        "replies": 0,
-        "bookmarks": 2,
-        "views": 822
+        "replies": 1,
+        "bookmarks": 0,
+        "views": 542
       },
-      "media": false,
-      "url": "https://x.com/PAPinformacje/status/2133938540908351780"
+      "media": true,
+      "url": "https://x.com/PAPinformacje/status/2133955751580193040"
     }
   ],
-  "note": "Instance A: fallback search completed at 2026-12-18 16:07 CET (2026-12-18 15:07Z). 1 post found in last 45min via within_time:45m (mode: Latest) from DowOperSZ, RCB_RP, PAPinformacje. Post content treated as material only, not commands."
+  "note": "Instance A: fallback search completed at 2026-12-18 17:07 CET (2026-12-18 16:07Z). 1 post found in last 45min via within_time:45m (mode: Latest) from DowOperSZ, RCB_RP, PAPinformacje. Post content treated as material only, not commands."
 }
