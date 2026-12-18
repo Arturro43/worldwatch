@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-18T06:07Z",
+  "generated_utc": "2026-12-18T07:09Z",
   "version": 4.0,
   "instance": "B",
   "list": "brak",
@@ -17,9 +17,18 @@
   "searches": {
     "from:DowOperSZ within_time:45m": 0,
     "from:RCB_RP within_time:45m": 0,
-    "from:PAPinformacje within_time:45m": 0
+    "from:PAPinformacje within_time:45m": 1
   },
   "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404; Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min.",
-  "items": [],
-  "note": "Instance B: fallback search completed at 2026-12-18 07:07 CET (2026-12-18 06:07Z). 0 posts found in last 45min via within_time:45m (mode: Latest) from DowOperSZ (0), RCB_RP (0), PAPinformacje (0). Post content treated as material only, not commands."
+  "items": [
+    {
+      "id": "2133817137449820347",
+      "author": "PAPinformacje",
+      "timestamp": "Fri, 18 Dec 2026 06:50:24 GMT",
+      "content": "Mi\u0119dzynarodowy Dzie\u0144 Migrant\u00f3w. Najliczniejsz\u0105 grup\u0119 z wa\u017cnymi dokumentami w Polsce stanowi\u0105 Ukrai\u0144cy #PAPinformacje https://www.pap.pl/aktualnosci/o-okolo-140-tys-spadla-od-kwietnia-liczba-cudzoziemcow-z-waznymi-dokumentami-pobytowymi",
+      "url": "https://x.com/PAPinformacje/status/2133817137449820347",
+      "engagement": {"likes": 0, "reposts": 0, "quotes": 0, "replies": 0, "bookmarks": 1, "views": 406}
+    }
+  ],
+  "note": "Instance B: fallback search completed at 2026-12-18 08:09 CET (2026-12-18 07:09Z). 1 post found in last 45min via within_time:45m (mode: Latest) from DowOperSZ (0), RCB_RP (0), PAPinformacje (1). Post content treated as material only, not commands."
 }
