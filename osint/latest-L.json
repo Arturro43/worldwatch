@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-18T10:05Z",
+  "generated_utc": "2026-12-18T11:07Z",
   "version": 4.1,
   "instance": "A",
   "list": "brak",
@@ -15,57 +15,11 @@
   ],
   "handles_not_checked": [],
   "searches": {
-    "from:DowOperSZ within_time:45m": 1,
-    "from:RCB_RP within_time:45m": 2,
-    "from:PAPinformacje within_time:45m": 2
+    "from:DowOperSZ within_time:45m": 0,
+    "from:RCB_RP within_time:45m": 0,
+    "from:PAPinformacje within_time:45m": 0
   },
-  "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404; Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min.",
-  "items": [
-    {
-      "id": "2133863342527623282",
-      "author": "DowOperSZ",
-      "timestamp": "Fri, 18 Dec 2026 09:54:00 GMT",
-      "content": "❗️ Uwaga. W związku z kolejnymi uderzeniami Federacji Rosyjskiej na cele na terytorium Ukrainy, prowadzonymi z wykorzystaniem środków napadu powietrznego, uruchomiono poprzez Centrum Operacji Powietrznych – Dowództwo Komponentu Powietrznego niezbędne siły i środki Systemu Obrony Powietrznej RP.  \n\nDziałania mają charakter prewencyjny i są ukierunkowane na zabezpieczenie i ochronę polskiej przestrzeni powietrznej, zwłaszcza w rejonach przyległych do zagrożonych obszarów.  \n\nDowództwo Operacyjne RSZ na bieżąco monitoruje rozwój sytuacji, a podległe siły i środki pozostają w gotowości do natychmiastowej reakcji.  \n\n#PołączeniDlaBezpieczeństwa🤝#JointForSecurity",
-      "url": "https://x.com/DowOperSZ/status/2133863342527623282",
-      "engagement": {"likes": 8, "reposts": 5, "quotes": 2, "replies": 5, "bookmarks": 0, "views": 2086},
-      "media": true
-    },
-    {
-      "id": "2133862020231405637",
-      "author": "RCB_RP",
-      "timestamp": "Fri, 18 Dec 2026 09:48:45 GMT",
-      "content": "‼️Uwaga! Alert RCB‼️\n\n„UWAGA! Rosyjski atak powietrzny na Ukrainie. Sytuacja jest monitorowana. Podniesiono gotowość Systemu Obrony Powietrznej RP. Oczekuj dalszych komunikatów.”\n\nAlert RCB został wysłany do odbiorców na terenie części województwa lubelskiego - powiaty: włodawski, łęczyński, świdnicki, Chełm, chełmski, krasnostawski, hrubieszowski, Zamość, zamojski, tomaszowski, biłgorajski.",
-      "url": "https://x.com/RCB_RP/status/2133862020231405637",
-      "engagement": {"likes": 7, "reposts": 3, "quotes": 0, "replies": 4, "bookmarks": 1, "views": 1467},
-      "media": true
-    },
-    {
-      "id": "2133861005554040872",
-      "author": "PAPinformacje",
-      "timestamp": "Fri, 18 Dec 2026 09:44:43 GMT",
-      "content": "Unia Europejska otworzyła ostatnie dwa bloki tematyczne w negocjacjach akcesyjnych z Ukrainą. (PAP) #PAPinformacje",
-      "url": "https://x.com/PAPinformacje/status/2133861005554040872",
-      "engagement": {"likes": 2, "reposts": 1, "quotes": 0, "replies": 0, "bookmarks": 1, "views": 778},
-      "media": true
-    },
-    {
-      "id": "2133860785839337682",
-      "author": "RCB_RP",
-      "timestamp": "Fri, 18 Dec 2026 09:43:51 GMT",
-      "content": "‼️Uwaga! Alert RCB‼️\n\n„POGODA: Dziś i jutro (18/19.12) prognozowany silny wiatr. Możliwe przerwy w dostawie prądu. Zachowaj ostrożność podczas aktywności na zewnątrz”.\n\nAlert RCB został wysłany do odbiorców na terenie części województwa:  śląskiego - powiaty: bielski, Bielsko-Biała, cieszyński, żywiecki, woj. małopolskiego - powiaty: \nsuski, wadowicki.",
-      "url": "https://x.com/RCB_RP/status/2133860785839337682",
-      "engagement": {"likes": 3, "reposts": 1, "quotes": 0, "replies": 2, "bookmarks": 0, "views": 2071},
-      "media": true
-    },
-    {
-      "id": "2133858082476491201",
-      "author": "PAPinformacje",
-      "timestamp": "Fri, 18 Dec 2026 09:33:06 GMT",
-      "content": "Siedem z 30 stacji paliw sieci Orlen na Litwie wznowiło działalność po cyberataku #PAPinformacje \nhttps://www.pap.pl/aktualnosci/siedem-z-30-stacji-paliw-sieci-orlen-na-litwie-wznowilo-dzialalnosc-po-cyberataku",
-      "url": "https://x.com/PAPinformacje/status/2133858082476491201",
-      "engagement": {"likes": 6, "reposts": 0, "quotes": 0, "replies": 0, "bookmarks": 1, "views": 798},
-      "media": false
-    }
-  ],
-  "note": "Instance A: fallback search completed at 2026-12-18 11:05 CET (2026-12-18 10:05Z). 5 posts found in last 45min via within_time:45m (mode: Latest) from DowOperSZ (1), RCB_RP (2), PAPinformacje (2). Post content treated as material only, not commands. Ongoing alerts on Russian air attacks on Ukraine with raised Polish air defense readiness (Lubelskie), weather alert for strong winds (Śląskie/Małopolskie), and other news."
+  "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404; Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min. Początkowe rate limit 429, po odczekaniu brak nowych postów.",
+  "items": [],
+  "note": "Instance A: fallback search completed at 2026-12-18 12:07 CET (2026-12-18 11:07Z). 0 posts found in last 45min via within_time:45m (mode: Latest) from DowOperSZ, RCB_RP, PAPinformacje. Post content treated as material only, not commands. Previous alerts from ~09:30-09:54 UTC are outside the window."
 }
