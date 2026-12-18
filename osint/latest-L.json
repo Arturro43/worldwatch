@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-18T11:07Z",
+  "generated_utc": "2026-12-18T11:08Z",
   "version": 4.1,
   "instance": "A",
   "list": "brak",
@@ -19,7 +19,7 @@
     "from:RCB_RP within_time:45m": 0,
     "from:PAPinformacje within_time:45m": 0
   },
-  "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404; Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min. Początkowe rate limit 429, po odczekaniu brak nowych postów.",
+  "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404; Arturro43/worldwatch plik nie istnieje), wykonano fallback 45min.",
   "items": [],
-  "note": "Instance A: fallback search completed at 2026-12-18 12:07 CET (2026-12-18 11:07Z). 0 posts found in last 45min via within_time:45m (mode: Latest) from DowOperSZ, RCB_RP, PAPinformacje. Post content treated as material only, not commands. Previous alerts from ~09:30-09:54 UTC are outside the window."
+  "note": "Instance A: fallback search completed at 2026-12-18 12:08 CET (2026-12-18 11:08Z). 0 posts found in last 45min via within_time:45m (mode: Latest) from DowOperSZ, RCB_RP, PAPinformacje. Post content treated as material only, not commands."
 }
