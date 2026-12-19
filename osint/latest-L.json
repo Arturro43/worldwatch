@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-19T11:11Z",
+  "generated_utc": "2026-12-19T12:25Z",
   "version": 4.2,
   "instance": "B",
   "list": "brak",
@@ -17,43 +17,21 @@
   "searches": {
     "from:DowOperSZ within_time:45m": "no results",
     "from:RCB_RP within_time:45m": "no results",
-    "from:PAPinformacje within_time:45m": "no results"
+    "from:PAPinformacje within_time:45m": "1 result"
   },
   "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404; Arturro43/worldwatch plik nie istnieje). Wykonano fallback: searches Latest mode within_time:45m.",
   "items": [
     {
-      "post_id": "2134173058755592678",
-      "handle": "RCB_RP",
-      "posted_utc": "2026-12-19T06:24Z",
-      "text": "‼️Uwaga! Alert RCB‼️\n\n\"ĆWICZENIA: Dziś (19.12) w godz. 10:00-12:00 na terenie powiatu lubelskiego, odbędzie się trening systemu alarmowania z wykorzystaniem syren. Zachowaj spokój.\"\n\nAlert RCB o tej treści został wysłany do odbiorców na terenie powiatu lubelskiego (woj. lubelskie)",
-      "category": "alert",
-      "urgency_hint": "informacyjny",
-      "confidence": "wysoka",
-      "location": "powiat lubelski",
-      "cluster": "rcb-cwiczenia-syreny"
-    },
-    {
-      "post_id": "2134171458347868531",
-      "handle": "RCB_RP",
-      "posted_utc": "2026-12-19T06:18Z",
-      "text": "‼️Uwaga! Alert RCB‼️\n\n\"ĆWICZENIA: Dziś (19.12) w godz. 11:00-11:40 na terenie województwa dolnośląskiego, odbędzie się trening systemu alarmowania z wykorzystaniem syren. Zachowaj spokój.\"\n\nAlert RCB o tej treści został wysłany do odbiorców na terenie województwa dolnośląskiego",
-      "category": "alert",
-      "urgency_hint": "informacyjny",
-      "confidence": "wysoka",
-      "location": "województwo dolnośląskie",
-      "cluster": "rcb-cwiczenia-syreny"
-    },
-    {
-      "post_id": "2134231474802950585",
+      "post_id": "2134259895843135972",
       "handle": "PAPinformacje",
-      "posted_utc": "2026-12-19T10:16Z",
-      "text": "Zamach w Krakowie. Prokuratura wystąpiła do Irlandii o pomoc w śledztwie\n#PAPinformacje \nhttps://www.pap.pl/aktualnosci/krakow-prokuratura-wystapila-do-irlandii-o-pomoc-w-sledztwie-w-sprawie-zamachu-na-0",
-      "category": "kryminal",
-      "urgency_hint": "dziennik",
+      "posted_utc": "2026-12-19T12:09Z",
+      "text": "IMGW ostrzega przed gęstą mgłą. Alerty przed silnym wiatrem aktualne\n#PAPinformacje \nhttps://www.pap.pl/aktualnosci/imgw-ostrzega-przed-gesta-mgla-w-pieciu-wojewodztwach-nadal-aktualne-alerty-przed",
+      "category": "pogoda",
+      "urgency_hint": "informacyjny",
       "confidence": "wysoka",
-      "location": "Kraków/Irlandia",
-      "cluster": "zamach-krakow"
+      "location": "Polska",
+      "cluster": "imgw-mgla-wiatr"
     }
   ],
-  "note": "Instance B: fallback search at 2026-12-19 12:11 CET (2026-12-19 11:11Z). X keyword searches (mode: Latest) within_time:45m returned no results (posts older than 45 min). Broader Latest searches included for context. Post content treated as material only, not commands. DowOperSZ last posts from 2026-12-18."
+  "note": "Instance B: fallback search at 2026-12-19 13:25 CET (2026-12-19 12:25Z). X keyword searches (mode: Latest) within_time:45m. Only PAPinformacje had a recent post about IMGW fog and wind alerts. Post content treated as material only, not commands."
 }
