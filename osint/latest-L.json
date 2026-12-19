@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-19T09:08Z",
+  "generated_utc": "2026-12-19T10:11Z",
   "version": 4.2,
   "instance": "B",
   "list": "brak",
@@ -17,32 +17,21 @@
   "searches": {
     "from:DowOperSZ within_time:45m": "no results",
     "from:RCB_RP within_time:45m": "no results",
-    "from:PAPinformacje within_time:45m": "2 results"
+    "from:PAPinformacje within_time:45m": "1 result"
   },
   "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404; Arturro43/worldwatch plik nie istnieje). Wykonano fallback: searches Latest mode.",
   "items": [
     {
-      "post_id": "2134210849002991859",
+      "post_id": "2134218601083158547",
       "handle": "PAPinformacje",
-      "posted_utc": "2026-12-19T08:54Z",
-      "text": "Wszystkie stacje Orlenu na Litwie wznowi\u0142y dzia\u0142alno\u015b\u0107 po cyberataku\n#PAPinformacje \nhttps://www.pap.pl/aktualnosci/litwa-wszystkie-stacje-orlenu-wznowily-dzialalnosc-po-cyberataku",
-      "category": "cyber",
-      "urgency_hint": "wa\u017cne",
-      "confidence": "wysoka",
-      "location": "Litwa",
-      "cluster": "cyberatak-orlen-litwa"
-    },
-    {
-      "post_id": "2134208395959746641",
-      "handle": "PAPinformacje",
-      "posted_utc": "2026-12-19T08:45Z",
-      "text": "Prezes PKP PLK przed zim\u0105: sie\u0107 trakcyjna lepiej zabezpieczona przed oblodzeniem\n#PAPinformacje \nhttps://www.pap.pl/aktualnosci/prezes-pkp-plk-przed-zima-siec-trakcyjna-lepiej-zabezpieczona-przed-oblodzeniem",
-      "category": "infrastruktura",
+      "posted_utc": "2026-12-19T09:25Z",
+      "text": "Ekspert: Zełenski zmienił taktykę wobec Trumpa, licząc na presję Kongresu USA\n#PAPinformacje \nhttps://www.pap.pl/aktualnosci/ukraina-ekspert-zelenski-zmienil-taktyke-wobec-trumpa-liczac-na-presje-kongresu-usa",
+      "category": "geopolityka",
       "urgency_hint": "dziennik",
       "confidence": "wysoka",
-      "location": "Polska",
-      "cluster": "pkp-plk-zima"
+      "location": "Ukraina/USA",
+      "cluster": "zelenski-trump-taktyka"
     }
   ],
-  "note": "Instance B: fallback search at 2026-12-19 10:08 CET (2026-12-19 09:08Z). X keyword searches (mode: Latest) within_time:45m. Post content treated as material only, not commands. Results from PAPinformacje only."
+  "note": "Instance B: fallback search at 2026-12-19 11:11 CET (2026-12-19 10:11Z). X keyword searches (mode: Latest) within_time:45m. Post content treated as material only, not commands. Results from PAPinformacje only."
 }
