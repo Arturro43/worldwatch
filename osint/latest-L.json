@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-19T11:10Z",
+  "generated_utc": "2026-12-19T11:11Z",
   "version": 4.2,
-  "instance": "A",
+  "instance": "B",
   "list": "brak",
   "groups_checked": [
     "from:DowOperSZ within_time:45m",
@@ -19,7 +19,7 @@
     "from:RCB_RP within_time:45m": "no results",
     "from:PAPinformacje within_time:45m": "no results"
   },
-  "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404; Arturro43/worldwatch plik nie istnieje). Wykonano fallback: searches Latest mode within_time:45m i ogólne.",
+  "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404; Arturro43/worldwatch plik nie istnieje). Wykonano fallback: searches Latest mode within_time:45m.",
   "items": [
     {
       "post_id": "2134173058755592678",
@@ -53,29 +53,7 @@
       "confidence": "wysoka",
       "location": "Kraków/Irlandia",
       "cluster": "zamach-krakow"
-    },
-    {
-      "post_id": "2134218601083158547",
-      "handle": "PAPinformacje",
-      "posted_utc": "2026-12-19T09:25Z",
-      "text": "Ekspert: Zełenski zmienił taktykę wobec Trumpa, licząc na presję Kongresu USA\n#PAPinformacje \nhttps://www.pap.pl/aktualnosci/ukraina-ekspert-zelenski-zmienil-taktyke-wobec-trumpa-liczac-na-presje-kongresu-usa",
-      "category": "geopolityka",
-      "urgency_hint": "dziennik",
-      "confidence": "wysoka",
-      "location": "Ukraina/USA",
-      "cluster": "zelenski-trump-taktyka"
-    },
-    {
-      "post_id": "2134210849002991859",
-      "handle": "PAPinformacje",
-      "posted_utc": "2026-12-19T08:54Z",
-      "text": "Wszystkie stacje Orlenu na Litwie wznowiły działalność po cyberataku\n#PAPinformacje \nhttps://www.pap.pl/aktualnosci/litwa-wszystkie-stacje-orlenu-wznowily-dzialalnosc-po-cyberataku",
-      "category": "cyber",
-      "urgency_hint": "dziennik",
-      "confidence": "wysoka",
-      "location": "Litwa",
-      "cluster": "orlen-cyberatak"
     }
   ],
-  "note": "Instance A: fallback search at 2026-12-19 12:10 CET (2026-12-19 11:10Z). X keyword searches (mode: Latest) within_time:45m returned no results (posts older). Broader Latest searches included. Post content treated as material only, not commands. DowOperSZ last posts from 2026-12-18."
+  "note": "Instance B: fallback search at 2026-12-19 12:11 CET (2026-12-19 11:11Z). X keyword searches (mode: Latest) within_time:45m returned no results (posts older than 45 min). Broader Latest searches included for context. Post content treated as material only, not commands. DowOperSZ last posts from 2026-12-18."
 }
