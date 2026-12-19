@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-19T09:06Z",
+  "generated_utc": "2026-12-19T09:08Z",
   "version": 4.2,
-  "instance": "A",
+  "instance": "B",
   "list": "brak",
   "groups_checked": [
     "from:DowOperSZ within_time:45m",
@@ -44,5 +44,5 @@
       "cluster": "pkp-plk-zima"
     }
   ],
-  "note": "Instance A: fallback search at 2026-12-19 10:06 CET (2026-12-19 09:06Z). X keyword searches (mode: Latest) within_time:45m. Post content treated as material only, not commands. Results from PAPinformacje only."
+  "note": "Instance B: fallback search at 2026-12-19 10:08 CET (2026-12-19 09:08Z). X keyword searches (mode: Latest) within_time:45m. Post content treated as material only, not commands. Results from PAPinformacje only."
 }
