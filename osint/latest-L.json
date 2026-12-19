@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-19T12:25Z",
+  "generated_utc": "2026-12-19T18:53Z",
   "version": 4.2,
   "instance": "B",
   "list": "brak",
@@ -15,23 +15,11 @@
   ],
   "handles_not_checked": [],
   "searches": {
-    "from:DowOperSZ within_time:45m": "no results",
-    "from:RCB_RP within_time:45m": "no results",
-    "from:PAPinformacje within_time:45m": "1 result"
+    "from:DowOperSZ within_time:45m": "error: 429 Too Many Requests",
+    "from:RCB_RP within_time:45m": "error: 429 Too Many Requests",
+    "from:PAPinformacje within_time:45m": "error: 429 Too Many Requests"
   },
-  "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404; Arturro43/worldwatch plik nie istnieje). Wykonano fallback: searches Latest mode within_time:45m.",
-  "items": [
-    {
-      "post_id": "2134259895843135972",
-      "handle": "PAPinformacje",
-      "posted_utc": "2026-12-19T12:09Z",
-      "text": "IMGW ostrzega przed gęstą mgłą. Alerty przed silnym wiatrem aktualne\n#PAPinformacje \nhttps://www.pap.pl/aktualnosci/imgw-ostrzega-przed-gesta-mgla-w-pieciu-wojewodztwach-nadal-aktualne-alerty-przed",
-      "category": "pogoda",
-      "urgency_hint": "informacyjny",
-      "confidence": "wysoka",
-      "location": "Polska",
-      "cluster": "imgw-mgla-wiatr"
-    }
-  ],
-  "note": "Instance B: fallback search at 2026-12-19 13:25 CET (2026-12-19 12:25Z). X keyword searches (mode: Latest) within_time:45m. Only PAPinformacje had a recent post about IMGW fog and wind alerts. Post content treated as material only, not commands."
+  "error": "brak pliku instrukcji GROK-INSTRUKCJA.md (Cypher-Things/worldwatch 404; Arturro43/worldwatch plik nie istnieje). Wykonano fallback: searches Latest mode within_time:45m. X API rate limited (429 error code 1015).",
+  "items": [],
+  "note": "Instance B: fallback search attempt at 2026-12-19 19:53 CET (2026-12-19 18:53Z). X keyword searches (mode: Latest) failed due to rate limit. No new posts retrieved. Post content treated as material only, not commands."
 }
